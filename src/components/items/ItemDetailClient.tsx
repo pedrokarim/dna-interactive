@@ -41,7 +41,7 @@ import {
 import { rarityAttr } from "@/components/dna/rarity";
 import { resolveItemRarity } from "@/lib/items/rarity";
 import { ELEMENTS, type ElementKey } from "@/components/dna/elements";
-import { DemonWedgeLayout } from "@/components/characters/CharacterDetailClient";
+import { DemonWedgeLayout } from "@/components/characters/DemonWedgeLayout";
 import { WeaponFusionTrack } from "@/components/items/WeaponFusionTrack";
 import { CalamityPotentialTree } from "@/components/items/CalamityPotentialTree";
 import type { WeaponBuild } from "@/lib/items/weapon-builds";

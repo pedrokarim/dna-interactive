@@ -44,7 +44,8 @@ interface RawWeaponEntry {
 
 interface RawDemonWedgeSlot {
   position: number;
-  itemId: string;
+  /** `null` : case laissée vide exprès (build à moins de 8 pièces). */
+  itemId: string | null;
   track?: number | null;
 }
 
@@ -366,7 +367,7 @@ export function getCharacterBuilds(
       demonWedges: {
         slots: (raw.demonWedges?.slots ?? []).map((s) => ({
           position: s.position,
-          item: resolveBuildItemRef("mods", s.itemId, lang),
+          item: s.itemId ? resolveBuildItemRef("mods", s.itemId, lang) : null,
           track: s.track ?? null,
         })),
         centerItem: raw.demonWedges?.centerItemId

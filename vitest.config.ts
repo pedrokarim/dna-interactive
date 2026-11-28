@@ -37,6 +37,9 @@ export default defineConfig({
             headless: true,
             provider: playwright({}),
             instances: [{ browser: 'chromium' }],
+            // shortcut: Vite met ~5 min à préparer les dépendances de Storybook sur ce PC, au-delà
+            // de l'attente par défaut (60 s) ; à baisser quand ce démarrage sera accéléré.
+            connectTimeout: 480_000,
           },
         },
       },

@@ -7,6 +7,7 @@ import { toPng } from "html-to-image";
 import { toBustCardSrc } from "@/lib/characters/bust-card";
 import { Download, Sparkles, Swords, Target, X } from "lucide-react";
 import { getTrackIcon, TRACK_SHIFT_ICON } from "@/lib/characters/build-assets";
+import { wedgeSlotAt } from "@/lib/characters/wedge-slots";
 import type {
   BuildDemonWedgeSlot,
   CharacterBuild,
@@ -401,8 +402,7 @@ function WedgeLayout({
   rgb: string;
   scale: WedgeScale;
 }) {
-  const at = (pos: number): BuildDemonWedgeSlot =>
-    slots.find((s) => s.position === pos) ?? { position: pos, item: null, track: null };
+  const at = (pos: number): BuildDemonWedgeSlot => wedgeSlotAt(slots, pos);
   const d = WEDGE_DIMS[scale];
   return (
     <div className={`flex items-center justify-center ${d.gapCols}`}>
