@@ -20,6 +20,9 @@ describe("seriesFromTitle", () => {
     ["Secret Letter Shop : Zhiliu & Eternal Farewell", "Secret Letter Shop"],
     ["Immersive Theatre : Ensemble Act (1.7)", "Immersive Theatre : Ensemble Act"],
     ["Immersive Theatre : « Falsi »", "Immersive Theatre : personnage"],
+    // Espaces insécables de la typographie française autour du deux-points.
+    ["Immersive Theatre : Ensemble Act (1.8)", "Immersive Theatre : Ensemble Act"],
+    ["Bard's Tome : Song of Bronze", "Bard's Tome"],
     ["As Tomorrow Nears – connexion", "Récompense de connexion"],
     ["Where the Long Road Leads – skin de Falsi", "Where the Long Road Leads"],
   ])("%s → %s", (title, series) => {
