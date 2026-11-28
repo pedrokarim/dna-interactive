@@ -6,7 +6,7 @@ import { DemonWedgeLayout } from "./DemonWedgeLayout";
 
 // Pièces réelles, recopiées du catalogue pour ne pas charger tout mods.items.json
 // dans Storybook. Les 4★ et 5★ d'une même famille partagent souvent l'icône :
-// seule la lueur les distingue.
+// seul le halo derrière l’icône les distingue.
 const piece = (itemId: string, name: string, icon: string, rarity: number, polarity: number): ResolvedItemRef => ({
   itemId,
   modId: Number(itemId.replace("mods-", "")),
@@ -67,7 +67,7 @@ const meta = {
     docs: {
       description: {
         component:
-          "Table de Demon Wedges d’un build, en lecture : fiches perso, fiches arme, builds communautaires. Les huit cases sont toujours dessinées ; une case sans pièce reste vide à sa place. La case garde la couleur de l’élément, la rareté de la pièce se lit dans la lueur (violet 4★, or 5★).",
+          "Table de Demon Wedges d’un build, en lecture : fiches perso, fiches arme, builds communautaires. Les huit cases sont toujours dessinées ; une case sans pièce reste vide à sa place. La case garde la couleur de l’élément, la rareté de la pièce se lit dans un halo derrière son icône (violet 4★, or 5★).",
       },
     },
   },

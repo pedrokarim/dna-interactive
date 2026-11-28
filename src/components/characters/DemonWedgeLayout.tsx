@@ -65,49 +65,51 @@ function DemonWedgeSlotCard({
   const topSide = side === "left" ? "right-1.5" : "left-1.5";
   const bottomSide = side === "left" ? "left-1.5" : "right-1.5";
 
-  // La case garde la couleur de l'élément ; la rareté se lit dans la lueur
-  // autour (violet 4★, or 5★), posée sur un conteneur pour suivre la découpe.
+  // La case garde la couleur de l'élément ; la rareté se lit dans un halo rond
+  // derrière l'icône de la pièce (violet 4★, or 5★).
   const card = (
-    <div data-rarity={rarityAttr(toRarityLevel(slot.item?.rarity))} className="dna-rarity-glow">
+    <div
+      className={`relative h-36 w-[6.5rem] border-2 shadow-lg sm:h-44 sm:w-32 ${borderColor}`}
+      style={{
+        clipPath: clip,
+        background: "linear-gradient(135deg, rgba(15,23,42,0.9), rgba(30,41,59,0.95))",
+      }}
+    >
       <div
-        className={`relative h-36 w-[6.5rem] border-2 shadow-lg sm:h-44 sm:w-32 ${borderColor}`}
-        style={{
-          clipPath: clip,
-          background: "linear-gradient(135deg, rgba(15,23,42,0.9), rgba(30,41,59,0.95))",
-        }}
+        className={`absolute inset-0 bg-gradient-to-b ${glowColor}`}
+        style={{ clipPath: clip }}
+      />
+      <div
+        data-rarity={rarityAttr(toRarityLevel(slot.item?.rarity))}
+        className="absolute inset-0 flex items-center justify-center"
       >
-        <div
-          className={`absolute inset-0 bg-gradient-to-b ${glowColor}`}
-          style={{ clipPath: clip }}
+        <span aria-hidden="true" className="dna-rarity-halo absolute h-24 w-24 rounded-full sm:h-28 sm:w-28" />
+        <img loading="lazy" decoding="async"
+          src={icon}
+          alt={name}
+          width={64}
+          height={64}
+          className="relative h-16 w-16 object-contain drop-shadow-lg sm:h-20 sm:w-20"
         />
-        <div className="absolute inset-0 flex items-center justify-center">
-          <img loading="lazy" decoding="async"
-            src={icon}
-            alt={name}
-            width={64}
-            height={64}
-            className="h-16 w-16 object-contain drop-shadow-lg sm:h-20 sm:w-20"
-          />
-        </div>
-        {polarityIconSrc && (
-          <img loading="lazy" decoding="async"
-            src={polarityIconSrc}
-            alt=""
-            width={20}
-            height={20}
-            className={`absolute top-1.5 h-5 w-5 object-contain opacity-80 sm:h-6 sm:w-6 ${topSide}`}
-          />
-        )}
-        {showTrackAdjust && slot.track !== null && (
-          <div className={`absolute bottom-2 flex h-6 w-6 items-center justify-center rounded border border-gold/50 bg-panel/90 sm:h-7 sm:w-7 ${bottomSide}`}>
-            {trackAdjustIconSrc ? (
-              <img loading="lazy" decoding="async" src={trackAdjustIconSrc} alt="" width={16} height={16} className="h-4 w-4 object-contain sm:h-5 sm:w-5" />
-            ) : (
-              <span className="text-xs text-crimson-bright">✖</span>
-            )}
-          </div>
-        )}
       </div>
+      {polarityIconSrc && (
+        <img loading="lazy" decoding="async"
+          src={polarityIconSrc}
+          alt=""
+          width={20}
+          height={20}
+          className={`absolute top-1.5 h-5 w-5 object-contain opacity-80 sm:h-6 sm:w-6 ${topSide}`}
+        />
+      )}
+      {showTrackAdjust && slot.track !== null && (
+        <div className={`absolute bottom-2 flex h-6 w-6 items-center justify-center rounded border border-gold/50 bg-panel/90 sm:h-7 sm:w-7 ${bottomSide}`}>
+          {trackAdjustIconSrc ? (
+            <img loading="lazy" decoding="async" src={trackAdjustIconSrc} alt="" width={16} height={16} className="h-4 w-4 object-contain sm:h-5 sm:w-5" />
+          ) : (
+            <span className="text-xs text-crimson-bright">✖</span>
+          )}
+        </div>
+      )}
     </div>
   );
 
@@ -182,7 +184,7 @@ function DemonWedgeCenterSlot({
 
   const circle = (
     <div className="relative h-28 w-28 sm:h-32 sm:w-32" data-rarity={rarityAttr(toRarityLevel(centerItem?.rarity))}>
-      <div aria-hidden="true" className="dna-rarity-halo absolute -inset-3 rounded-full" />
+      <div aria-hidden="true" className="dna-rarity-halo absolute inset-[8%] rounded-full" />
       <img loading="lazy" decoding="async" src={circleSrc} alt="" width={128} height={128} className="absolute inset-0 h-full w-full object-contain opacity-60" />
       <img loading="lazy" decoding="async" src={ARMORY_MOD_GLOW} alt="" width={128} height={128} className="absolute inset-0 h-full w-full object-contain opacity-30" />
       <img loading="lazy" decoding="async" src={icon} alt={name ?? ""} width={96} height={96} className="absolute inset-[12%] h-[76%] w-[76%] object-contain drop-shadow-lg" />

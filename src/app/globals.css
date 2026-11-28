@@ -787,27 +787,24 @@ body:has(.map-page) .grecaptcha-badge {
   background-color: rgb(var(--rarity-rgb) / 0.12);
 }
 
-/* Lueur de rareté autour d'une pièce de build de Demon Wedges. La case reste
-   teintée par l'élément du perso ; la rareté passe derrière, en lueur.
+/* Halo de rareté derrière l'icône d'une pièce de build de Demon Wedges. La case
+   garde la couleur de l'élément du perso ; seule l'icône a sa lueur.
    --rarity-glow est plus vif que --rarity-rgb : en lueur, le violet et l'or
    poudrés du jeu se confondaient sur fond sombre. */
 [data-rarity] { --rarity-glow: rgb(var(--rarity-rgb)); }
 [data-rarity="4"] { --rarity-glow: #c27ad0; }
 [data-rarity="5"] { --rarity-glow: #f0b65a; }
 
-/* Sur le conteneur d'une case découpée (clip-path) : drop-shadow suit la
-   découpe, là où un box-shadow serait coupé. */
-.dna-rarity-glow {
-  filter:
-    drop-shadow(0 0 4px color-mix(in srgb, var(--rarity-glow) 90%, transparent))
-    drop-shadow(0 0 12px color-mix(in srgb, var(--rarity-glow) 55%, transparent));
-}
-/* Halo rond, pour le centre de la table. */
 .dna-rarity-halo {
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--rarity-glow) 55%, transparent) 62%, transparent);
+  pointer-events: none;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--rarity-glow) 75%, transparent) 0%,
+    color-mix(in srgb, var(--rarity-glow) 40%, transparent) 45%,
+    transparent 100%
+  );
 }
-[data-rarity="none"].dna-rarity-glow,
-[data-rarity="none"] > .dna-rarity-halo { filter: none; background: none; }
+[data-rarity="none"] .dna-rarity-halo { background: none; }
 
 /* Respect de prefers-reduced-motion : neutralise animations/transitions CSS
    (spinners, pulse, kenBurns, ping…). framer-motion est géré via MotionConfig. */
