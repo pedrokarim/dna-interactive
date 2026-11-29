@@ -4098,29 +4098,29 @@
       "quantity": 1,
       "sourceCategory": "unknown",
       "href": null,
-      "rarity": null,
+      "rarity": 5,
       "names": {
-        "DE": "IronTicket #1001",
-        "EN": "IronTicket #1001",
-        "ES": "IronTicket #1001",
-        "FR": "IronTicket #1001",
-        "JP": "IronTicket #1001",
-        "KR": "IronTicket #1001",
-        "TC": "IronTicket #1001"
+        "DE": "Abgrundkompass: Expedition",
+        "EN": "Abyssal Compass: Expedition",
+        "ES": "Brújula Abisal · Exploración",
+        "FR": "Compas abyssal : Expédition",
+        "JP": "深境コンパス・探検",
+        "KR": "심층 나침반·탐험",
+        "TC": "深境羅盤·探險"
       },
       "descriptions": {
-        "DE": null,
-        "EN": null,
-        "ES": null,
-        "FR": null,
-        "JP": null,
-        "KR": null,
-        "TC": null
+        "DE": "Folge den Spuren des Unheils, suche die Macht, die Welt umzustürzen, und lass dich vom Kompass leiten.\nErmöglicht den Zugang zu den Abgrundaufträgen.",
+        "EN": "Follow in Calamity's wake, seek the power to overturn the world, and let the compass lead you onward.\nCan be used to enter Abyssal Commissions.",
+        "ES": "Sigue el rastro de la calamidad, busca el poder capaz de trastocar el mundo y deja que la brújula te guíe.\nPermite acceder a los Encargos abisales.",
+        "FR": "Suivez les traces de la calamité, cherchez le pouvoir capable de renverser le monde, et laissez le compas vous guider vers l’avant.\nPermet d’accéder aux Missions abyssales.",
+        "JP": "災厄の足跡を追い、世界を覆す力を求め、羅針盤の導きに従って進む。\n 深境依頼に入るために使用できる。",
+        "KR": "재앙의 발자취를 따라가, 세상을 뒤엎을 힘을 탐색하고, 나침반이 가리키는 방향으로 나아간다.\n심층 의뢰에 진입할 때 사용할 수 있다.",
+        "TC": "追隨災厄的腳步，尋覓傾覆世界的力量，以羅盤指引前進的方向。\n可用於進入深境委託。"
       },
       "icon": {
-        "gamePath": null,
-        "publicPath": null,
-        "placeholderPath": "/marker-default.svg"
+        "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Coin_Zaie",
+        "publicPath": "/assets/items/drafts/T_Resource_Coin_Zaie.png",
+        "placeholderPath": null
       },
       "metadata": {}
     },
@@ -4208,29 +4208,29 @@
       "quantity": 1,
       "sourceCategory": "unknown",
       "href": null,
-      "rarity": null,
+      "rarity": 5,
       "names": {
-        "DE": "IronTicket #1002",
-        "EN": "IronTicket #1002",
-        "ES": "IronTicket #1002",
-        "FR": "IronTicket #1002",
-        "JP": "IronTicket #1002",
-        "KR": "IronTicket #1002",
-        "TC": "IronTicket #1002"
+        "DE": "Abgrundkompass: Verteidigung",
+        "EN": "Abyssal Compass: Defence",
+        "ES": "Brújula Abisal · Defensa",
+        "FR": "Compas abyssal : Défense",
+        "JP": "深境コンパス・ガード",
+        "KR": "심층 나침반·방어",
+        "TC": "深境羅盤·扼守"
       },
       "descriptions": {
-        "DE": null,
-        "EN": null,
-        "ES": null,
-        "FR": null,
-        "JP": null,
-        "KR": null,
-        "TC": null
+        "DE": "Folge den Spuren des Unheils, suche die Macht, die Welt umzustürzen, und lass dich vom Kompass leiten.\nErmöglicht den Zugang zu den Abgrundaufträgen.",
+        "EN": "Follow in Calamity's wake, seek the power to overturn the world, and let the compass lead you onward.\nCan be used to enter Abyssal Commissions.",
+        "ES": "Sigue el rastro de la calamidad, busca el poder capaz de trastocar el mundo y deja que la brújula te guíe.\nPermite acceder a los Encargos abisales.",
+        "FR": "Suivez les traces de la calamité, cherchez le pouvoir capable de renverser le monde, et laissez le compas vous guider vers l’avant.\nPermet d’accéder aux Missions abyssales.",
+        "JP": "災厄の足跡を追い、世界を覆す力を求め、羅針盤の導きに従って進む。\n 深境依頼に入るために使用できる。",
+        "KR": "재앙의 발자취를 따라가, 세상을 뒤엎을 힘을 탐색하고, 나침반이 가리키는 방향으로 나아간다.\n심층 의뢰에 진입할 때 사용할 수 있다.",
+        "TC": "追隨災厄的腳步，尋覓傾覆世界的力量，以羅盤指引前進的方向。\n可用於進入深境委託。"
       },
       "icon": {
-        "gamePath": null,
-        "publicPath": null,
-        "placeholderPath": "/marker-default.svg"
+        "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Coin_Zaie01",
+        "publicPath": "/assets/items/drafts/T_Resource_Coin_Zaie01.png",
+        "placeholderPath": null
       },
       "metadata": {}
     },
@@ -4318,29 +4318,29 @@
       "quantity": 1,
       "sourceCategory": "unknown",
       "href": null,
-      "rarity": null,
+      "rarity": 5,
       "names": {
-        "DE": "IronTicket #1002",
-        "EN": "IronTicket #1002",
-        "ES": "IronTicket #1002",
-        "FR": "IronTicket #1002",
-        "JP": "IronTicket #1002",
-        "KR": "IronTicket #1002",
-        "TC": "IronTicket #1002"
+        "DE": "Abgrundkompass: Verteidigung",
+        "EN": "Abyssal Compass: Defence",
+        "ES": "Brújula Abisal · Defensa",
+        "FR": "Compas abyssal : Défense",
+        "JP": "深境コンパス・ガード",
+        "KR": "심층 나침반·방어",
+        "TC": "深境羅盤·扼守"
       },
       "descriptions": {
-        "DE": null,
-        "EN": null,
-        "ES": null,
-        "FR": null,
-        "JP": null,
-        "KR": null,
-        "TC": null
+        "DE": "Folge den Spuren des Unheils, suche die Macht, die Welt umzustürzen, und lass dich vom Kompass leiten.\nErmöglicht den Zugang zu den Abgrundaufträgen.",
+        "EN": "Follow in Calamity's wake, seek the power to overturn the world, and let the compass lead you onward.\nCan be used to enter Abyssal Commissions.",
+        "ES": "Sigue el rastro de la calamidad, busca el poder capaz de trastocar el mundo y deja que la brújula te guíe.\nPermite acceder a los Encargos abisales.",
+        "FR": "Suivez les traces de la calamité, cherchez le pouvoir capable de renverser le monde, et laissez le compas vous guider vers l’avant.\nPermet d’accéder aux Missions abyssales.",
+        "JP": "災厄の足跡を追い、世界を覆す力を求め、羅針盤の導きに従って進む。\n 深境依頼に入るために使用できる。",
+        "KR": "재앙의 발자취를 따라가, 세상을 뒤엎을 힘을 탐색하고, 나침반이 가리키는 방향으로 나아간다.\n심층 의뢰에 진입할 때 사용할 수 있다.",
+        "TC": "追隨災厄的腳步，尋覓傾覆世界的力量，以羅盤指引前進的方向。\n可用於進入深境委託。"
       },
       "icon": {
-        "gamePath": null,
-        "publicPath": null,
-        "placeholderPath": "/marker-default.svg"
+        "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Coin_Zaie01",
+        "publicPath": "/assets/items/drafts/T_Resource_Coin_Zaie01.png",
+        "placeholderPath": null
       },
       "metadata": {}
     },

@@ -959,6 +959,13 @@
     "zoomDraftIcon": "放大圖紙 {id} 的圖示",
     "recipeLabel": "配方"
   },
+  "draftTypes": {
+    "Weapon": "武器",
+    "Mod": "魔之楔",
+    "Resource": "材料",
+    "CharAccessory": "裝飾",
+    "IronTicket": "深境羅盤"
+  },
   "draftDetail": {
     "productLabel": "產品 {type} x{quantity}",
     "rarityLabel": "稀有度 {rarity}",

@@ -959,6 +959,13 @@
     "zoomDraftIcon": "Ampliar icono del plano {id}",
     "recipeLabel": "Receta"
   },
+  "draftTypes": {
+    "Weapon": "Arma",
+    "Mod": "Cuña Demoníaca",
+    "Resource": "Material",
+    "CharAccessory": "Accesorio",
+    "IronTicket": "Brújula abisal"
+  },
   "draftDetail": {
     "productLabel": "Producto {type} x{quantity}",
     "rarityLabel": "Rareza {rarity}",

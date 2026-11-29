@@ -959,6 +959,13 @@
     "zoomDraftIcon": "Icon für Entwurf {id} vergrößern",
     "recipeLabel": "Rezept"
   },
+  "draftTypes": {
+    "Weapon": "Waffe",
+    "Mod": "Dämonenkeil",
+    "Resource": "Material",
+    "CharAccessory": "Accessoire",
+    "IronTicket": "Abgrundkompass"
+  },
   "draftDetail": {
     "productLabel": "Produkt {type} x{quantity}",
     "rarityLabel": "Seltenheit {rarity}",

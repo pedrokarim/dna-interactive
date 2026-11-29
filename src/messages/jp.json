@@ -959,6 +959,13 @@
     "zoomDraftIcon": "設計図{id}のアイコンを拡大",
     "recipeLabel": "レシピ"
   },
+  "draftTypes": {
+    "Weapon": "武器",
+    "Mod": "魔の楔",
+    "Resource": "素材",
+    "CharAccessory": "装飾",
+    "IronTicket": "深境コンパス"
+  },
   "draftDetail": {
     "productLabel": "製品 {type} x{quantity}",
     "rarityLabel": "レアリティ {rarity}",

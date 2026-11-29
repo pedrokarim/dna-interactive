@@ -959,6 +959,13 @@
     "zoomDraftIcon": "설계도 {id}의 아이콘 확대",
     "recipeLabel": "레시피"
   },
+  "draftTypes": {
+    "Weapon": "무기",
+    "Mod": "악마의 쐐기",
+    "Resource": "재료",
+    "CharAccessory": "장식",
+    "IronTicket": "심층 나침반"
+  },
   "draftDetail": {
     "productLabel": "제품 {type} x{quantity}",
     "rarityLabel": "레어리티 {rarity}",

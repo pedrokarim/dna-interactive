@@ -2,6 +2,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
+import { useDraftTypeLabel } from "@/components/items/useDraftTypeLabel";
 import { toIntlLocale } from "@/lib/intl-locale";
 import { useMemo } from "react";
 import { ArrowLeft, Clock3, ExternalLink } from "lucide-react";
@@ -98,6 +99,7 @@ type RecipeNodeProps = {
 function RecipeNode({ item, selectedLanguage, fallbackLanguages, primary = false }: RecipeNodeProps) {
   const td = useTranslations('draftDetail');
   const tc = useTranslations('common');
+  const typeLabel = useDraftTypeLabel();
   const iconSrc = item.icon.publicPath ?? item.icon.placeholderPath;
   const name = resolveDraftItemName(item, selectedLanguage, fallbackLanguages);
   const description = resolveDraftItemDescription(item, selectedLanguage, fallbackLanguages);
@@ -144,7 +146,7 @@ function RecipeNode({ item, selectedLanguage, fallbackLanguages, primary = false
             {td(sourceCategoryLabelKey(item.sourceCategory))}
           </span>
           <span className="rounded-sm border border-white/10 px-2 py-0.5 text-parch">
-            {item.type}
+            {typeLabel(item.type)}
           </span>
           {typeof item.rarity === "number" ? (
             <span className="rounded-sm border border-white/10 px-2 py-0.5 text-parch">
@@ -186,6 +188,7 @@ function RecipeNode({ item, selectedLanguage, fallbackLanguages, primary = false
 export default function DraftDetailClient({ recipe, availableLanguages }: DraftDetailClientProps) {
   const t = useTranslations('draftDetail');
   const tc = useTranslations('common');
+  const typeLabel = useDraftTypeLabel();
   // Langue de la page par défaut, pour que le rendu serveur soit dans la langue de l'URL.
   const locale = useLocale();
   const preferredLanguage = normalizeLanguageCodes([locale, "EN"], availableLanguages, ["EN", "FR"])[0];
@@ -257,7 +260,7 @@ export default function DraftDetailClient({ recipe, availableLanguages }: DraftD
             DRAFT #{recipe.draftId}
           </span>
           <span className="rounded-sm border border-white/10 px-3 py-1 text-parch/85">
-            {t('productLabel', { type: recipe.product.type, quantity: recipe.productQuantity })}
+            {t('productLabel', { type: typeLabel(recipe.product.type), quantity: recipe.productQuantity })}
           </span>
           {typeof recipe.product.rarity === "number" ? (
             <span className="rounded-sm border border-white/10 px-3 py-1 text-parch/85">
@@ -324,7 +327,7 @@ export default function DraftDetailClient({ recipe, availableLanguages }: DraftD
                 <p className="font-caps text-[0.6rem] uppercase tracking-[0.22em] text-gold/90">{t('resultLabel')}</p>
                 <h1 className="dna-rarity-name mt-1 font-display text-xl">{productName}</h1>
                 <p className="text-xs text-muted">
-                  {recipe.product.type} x{recipe.productQuantity}
+                  {typeLabel(recipe.product.type)} x{recipe.productQuantity}
                 </p>
               </div>
             </div>
@@ -365,7 +368,7 @@ export default function DraftDetailClient({ recipe, availableLanguages }: DraftD
                 </div>
                 <div className="flex items-center justify-between gap-3">
                   <dt>{t("productTypeLabel")}</dt>
-                  <dd>{recipe.productType}</dd>
+                  <dd>{typeLabel(recipe.productType)}</dd>
                 </div>
                 <div className="flex items-center justify-between gap-3">
                   <dt>{t("ingredientsLabel")}</dt>
@@ -452,7 +455,7 @@ export default function DraftDetailClient({ recipe, availableLanguages }: DraftD
                         {t(sourceCategoryLabelKey(ingredient.sourceCategory))}
                       </span>
                       <span className="rounded-sm border border-white/10 px-2 py-0.5 text-parch/85">
-                        {ingredient.type}
+                        {typeLabel(ingredient.type)}
                       </span>
                       {typeof ingredient.rarity === "number" ? (
                         <span className="dna-rarity-chip rounded-sm border px-2 py-0.5">

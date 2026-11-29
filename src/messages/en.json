@@ -959,6 +959,13 @@
     "zoomDraftIcon": "Enlarge icon for draft {id}",
     "recipeLabel": "Recipe"
   },
+  "draftTypes": {
+    "Weapon": "Weapon",
+    "Mod": "Demon Wedge",
+    "Resource": "Material",
+    "CharAccessory": "Accessory",
+    "IronTicket": "Abyssal Compass"
+  },
   "draftDetail": {
     "productLabel": "Product {type} x{quantity}",
     "rarityLabel": "Rarity {rarity}",

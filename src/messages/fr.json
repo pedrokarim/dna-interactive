@@ -959,13 +959,20 @@
     "zoomDraftIcon": "Agrandir l'icône du plan {id}",
     "recipeLabel": "Recette"
   },
+  "draftTypes": {
+    "Weapon": "Arme",
+    "Mod": "Demon Wedge",
+    "Resource": "Matériau",
+    "CharAccessory": "Accessoire",
+    "IronTicket": "Compas abyssal"
+  },
   "draftDetail": {
     "productLabel": "Produit {type} x{quantity}",
     "rarityLabel": "Rareté {rarity}",
-    "forgeProcessTitle": "Procede de forge",
-    "forgeProcessHint": "Survole un node pour voir nom, description et lien vers la fiche.",
-    "resultLabel": "Resultat",
-    "forgeSummaryTitle": "Synthese forge",
+    "forgeProcessTitle": "Procédé de forge",
+    "forgeProcessHint": "Survole un élément pour voir son nom, sa description et le lien vers sa fiche.",
+    "resultLabel": "Résultat",
+    "forgeSummaryTitle": "Synthèse de forge",
     "timeLabel": "Temps",
     "openItem": "Ouvrir la fiche {name}",
     "sourceDemonWedge": "Demon Wedge",

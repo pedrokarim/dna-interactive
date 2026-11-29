@@ -17,6 +17,7 @@ import { resolveDraftItemName } from "@/lib/items/drafts";
 import FilterChips from "@/components/list/FilterChips";
 import ViewModeToggle from "@/components/list/ViewModeToggle";
 import ListPagination from "@/components/list/ListPagination";
+import { useDraftTypeLabel } from "@/components/items/useDraftTypeLabel";
 import LanguageFilterRow from "@/components/list/LanguageFilterRow";
 import {
   FiltersToggleButton,
@@ -118,6 +119,7 @@ export default function DraftsGridClient({
   const t = useTranslations('drafts');
   const td = useTranslations('draftDetail');
   const tc = useTranslations('common');
+  const typeLabel = useDraftTypeLabel();
   const locale = useLocale();
   // La langue du visiteur prime ; la valeur passée par la page sert de repli.
   const normalizedDefaultLanguages = normalizeLanguageCodes(
@@ -325,10 +327,10 @@ export default function DraftsGridClient({
   // Filtres actifs, rappelés en étiquettes quand le panneau est fermé.
   const activeFilters: ActiveFilter[] = [
     productTypeFilter !== "all"
-      ? { key: "ptype", label: productTypeFilter, clear: () => updateFilters({ ptype: "all", page: 1 }) }
+      ? { key: "ptype", label: typeLabel(productTypeFilter), clear: () => updateFilters({ ptype: "all", page: 1 }) }
       : null,
     ingredientTypeFilter !== "all"
-      ? { key: "itype", label: ingredientTypeFilter, clear: () => updateFilters({ itype: "all", page: 1 }) }
+      ? { key: "itype", label: typeLabel(ingredientTypeFilter), clear: () => updateFilters({ itype: "all", page: 1 }) }
       : null,
     rarityFilter !== "all"
       ? { key: "rarity", label: `${tc("rarity")} ${rarityFilter}`, clear: () => updateFilters({ rarity: "all", page: 1 }) }
@@ -407,7 +409,7 @@ export default function DraftsGridClient({
           <FilterChips
             variant="inline"
             label={t('filterProductType')}
-            options={productTypeOptions.map((value) => ({ value, label: value }))}
+            options={productTypeOptions.map((value) => ({ value, label: typeLabel(value) }))}
             value={productTypeFilter}
             onChange={(value) => updateFilters({ ptype: value, page: 1 })}
             allLabel={tc('all')}
@@ -415,7 +417,7 @@ export default function DraftsGridClient({
           <FilterChips
             variant="inline"
             label={t('filterIngredientType')}
-            options={ingredientTypeOptions.map((value) => ({ value, label: value }))}
+            options={ingredientTypeOptions.map((value) => ({ value, label: typeLabel(value) }))}
             value={ingredientTypeFilter}
             onChange={(value) => updateFilters({ itype: value, page: 1 })}
             allLabel={tc('all')}
@@ -514,7 +516,7 @@ export default function DraftsGridClient({
                       {productNameLead}
                     </h2>
                     <p className="truncate text-xs text-muted">
-                      {td('productLabel', { type: recipe.product.type, quantity: recipe.productQuantity })}
+                      {td('productLabel', { type: typeLabel(recipe.product.type), quantity: recipe.productQuantity })}
                     </p>
                   </div>
 
@@ -575,7 +577,7 @@ export default function DraftsGridClient({
                 <div className="mt-4 flex flex-wrap gap-2 text-xs">
                   <span className="inline-flex items-center gap-1 rounded-sm border border-white/10 px-2 py-0.5 text-parch/85">
                     <Grid3X3 className="h-3.5 w-3.5 text-gold/90" />
-                    {recipe.productType}
+                    {typeLabel(recipe.productType)}
                   </span>
                   {typeof recipe.rarity === "number" ? (
                     <span className="rounded-sm border border-white/10 px-2 py-0.5 text-parch/85">
@@ -650,7 +652,7 @@ export default function DraftsGridClient({
                     <div className="mt-1 flex flex-wrap items-center gap-1.5 text-[11px]">
                       <span className="inline-flex items-center gap-1 rounded-sm border border-white/10 px-2 py-0.5 text-parch/85">
                         <Grid3X3 className="h-3 w-3 text-gold/90" />
-                        {recipe.productType}
+                        {typeLabel(recipe.productType)}
                       </span>
                       {typeof recipe.rarity === "number" ? (
                         <span className="dna-rarity-chip rounded-sm border px-2 py-0.5">
