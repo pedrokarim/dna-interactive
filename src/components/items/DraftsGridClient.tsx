@@ -25,7 +25,7 @@ import {
   ListSearchField,
   ListToolbar,
   ListToolbarRow,
-  TOOLBAR_SELECT_CLASS,
+  ToolbarSelect,
   type ActiveFilter,
 } from "@/components/list/ListToolbar";
 import { useListFiltersOpen } from "@/components/list/useListFiltersOpen";
@@ -370,18 +370,17 @@ export default function DraftsGridClient({
             onChange={(value) => updateFilters({ q: value, page: 1 })}
             placeholder={t('searchPlaceholder')}
           />
-          <select
+          <ToolbarSelect
             value={sortMode}
             onChange={(event) => updateFilters({ sort: event.target.value as DraftSortMode, page: 1 })}
             aria-label={tc('sort')}
-            className={TOOLBAR_SELECT_CLASS}
           >
             <option value="id">{t('sortById')}</option>
             <option value="rarityDesc">{t('sortRarityDesc')}</option>
             <option value="rarityAsc">{t('sortRarityAsc')}</option>
             <option value="durationAsc">{t('sortDurationAsc')}</option>
             <option value="durationDesc">{t('sortDurationDesc')}</option>
-          </select>
+          </ToolbarSelect>
           <FiltersToggleButton
             open={filtersOpen}
             onToggle={toggleFilters}

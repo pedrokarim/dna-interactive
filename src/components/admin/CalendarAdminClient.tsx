@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { DnaSelect } from "@/components/dna/Select";
 import { CalendarDays, Pencil, Plus, Trash2, X } from "lucide-react";
 import { cn, useConfirm } from "@/components/dna";
 import { seriesFromTitle } from "@/lib/events/calendar";
@@ -222,9 +223,10 @@ export function CalendarAdminClient() {
               <label className={labelClass} htmlFor="cal-category">
                 Catégorie
               </label>
-              <select
+              <DnaSelect
                 id="cal-category"
-                className={cn(inputClass, FIELD_WIDTH.short)}
+                wrapClassName={cn("w-full", FIELD_WIDTH.short)}
+                className={inputClass}
                 value={form.category}
                 onChange={(e) => set("category", e.target.value as Category)}
               >
@@ -233,7 +235,7 @@ export function CalendarAdminClient() {
                     {c}
                   </option>
                 ))}
-              </select>
+              </DnaSelect>
             </div>
 
             <div>

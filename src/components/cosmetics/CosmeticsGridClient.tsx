@@ -32,7 +32,8 @@ import {
   ListSearchField,
   ListToolbar,
   ListToolbarRow,
-  TOOLBAR_SELECT_CLASS,
+  PanelSelect,
+  ToolbarSelect,
   type ActiveFilter,
 } from "@/components/list/ListToolbar";
 import { useListFiltersOpen } from "@/components/list/useListFiltersOpen";
@@ -274,16 +275,15 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
             onChange={(value) => update({ q: value, page: 1 })}
             placeholder={t("searchPlaceholder")}
           />
-          <select
+          <ToolbarSelect
             value={sortMode}
             onChange={(event) => update({ sort: event.target.value as SortMode, page: 1 })}
             aria-label={tc("sort")}
-            className={TOOLBAR_SELECT_CLASS}
           >
             <option value="default">{t("sortDefault")}</option>
             <option value="name">{t("sortName")}</option>
             <option value="rarity">{t("sortRarity")}</option>
-          </select>
+          </ToolbarSelect>
           {hasFilterRows ? (
             <FiltersToggleButton
               open={filtersOpen}
@@ -343,11 +343,10 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
           ) : null}
           {characterOptions.length > 1 ? (
             <FilterRow label={t("filterCharacter")} icon={<Users className="h-3.5 w-3.5 text-gold/80" />}>
-              <select
+              <PanelSelect
                 value={characterFilter}
                 onChange={(event) => update({ char: event.target.value, page: 1 })}
                 aria-label={t("filterCharacter")}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1 text-sm text-parch sm:w-64"
               >
                 <option value="all">{tc("all")}</option>
                 {characterOptions.map((character) => (
@@ -355,7 +354,7 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
                     {character.name}
                   </option>
                 ))}
-              </select>
+              </PanelSelect>
             </FilterRow>
           ) : null}
         </ListFilters>

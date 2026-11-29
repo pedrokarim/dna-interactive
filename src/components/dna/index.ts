@@ -7,6 +7,7 @@ export * from "./rarity";
 export { DnaButton } from "./Button";
 export { DnaChip } from "./Chip";
 export { DnaField } from "./Field";
+export { DnaSelect } from "./Select";
 export { DnaKey } from "./KeyCap";
 export { DnaSwitch } from "./Switch";
 export { DnaStepper } from "./Stepper";

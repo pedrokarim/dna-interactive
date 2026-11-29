@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { DnaSelect } from "@/components/dna/Select";
 import { BellRing, Loader2, Mail, Megaphone, Pencil, Pin, Plus, Send, Trash2, X } from "lucide-react";
 import { cn, useConfirm } from "@/components/dna";
 import { ANNOUNCEMENT_AUDIENCES, ANNOUNCEMENT_KINDS, KIND_LABELS } from "@/lib/notifications/types";
@@ -614,13 +615,13 @@ function SelectField({
       <label className={adminLabelClass} htmlFor={id}>
         {label}
       </label>
-      <select id={id} className={cn(adminInputClass, FIELD_WIDTH[width])} value={value} onChange={(event) => onChange(event.target.value)}>
+      <DnaSelect id={id} wrapClassName={cn("w-full", FIELD_WIDTH[width])} className={adminInputClass} value={value} onChange={(event) => onChange(event.target.value)}>
         {options.map((option) => (
           <option key={option.value} value={option.value} className="bg-admin-surface">
             {option.label}
           </option>
         ))}
-      </select>
+      </DnaSelect>
     </div>
   );
 }

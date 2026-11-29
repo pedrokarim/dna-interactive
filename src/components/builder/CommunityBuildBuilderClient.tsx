@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ChangeEvent } from "react";
+import { DnaSelect } from "@/components/dna/Select";
 import { useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { toGameDataLangCode, toLocale } from "@/i18n/config";
@@ -1406,21 +1407,23 @@ export function CommunityBuildBuilderClient({
                 <span className="line-clamp-2 min-h-[2.1em] font-sans text-[0.72rem] leading-tight text-parch">
                   {member.character.name}
                 </span>
-                <select
+                <DnaSelect
                   value={member.role}
                   onChange={(event) => {
                     const role = event.target.value as TeamRole;
                     setTeam((current) => current.map((m, i) => (i === index ? { ...m, role } : m)));
                   }}
                   aria-label={t("roleLabel")}
-                  className="w-full border border-white/15 bg-ink/70 px-1.5 py-1 font-sans text-[0.7rem] text-parch outline-none focus:border-gold"
+                  density="sm"
+                  wrapClassName="w-full"
+                  className="border border-white/15 bg-ink/70 py-1 pl-1.5 font-sans text-[0.7rem] text-parch outline-none focus:border-gold"
                 >
                   {TEAM_ROLES.map((role) => (
                     <option key={role} value={role}>
                       {roleLabel(role)}
                     </option>
                   ))}
-                </select>
+                </DnaSelect>
               </div>
             ))}
             {team.length < 3 ? (

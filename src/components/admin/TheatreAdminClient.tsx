@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { DnaSelect } from "@/components/dna/Select";
 import { Drama, Pencil, Plus, Trash2, X } from "lucide-react";
 import { cn, useConfirm } from "@/components/dna";
 import { rotationStatus, theatreOverview, type TheatreFeaturedKind } from "@/lib/theatre/rotations";
@@ -233,9 +234,10 @@ export function TheatreAdminClient() {
               <label className={adminLabelClass} htmlFor="theatre-kind">
                 En vedette
               </label>
-              <select
+              <DnaSelect
                 id="theatre-kind"
-                className={cn(adminInputClass, FIELD_WIDTH.short)}
+                wrapClassName={cn("w-full", FIELD_WIDTH.short)}
+                className={adminInputClass}
                 value={form.featuredKind}
                 onChange={(e) => set("featuredKind", e.target.value as TheatreFeaturedKind)}
               >
@@ -244,7 +246,7 @@ export function TheatreAdminClient() {
                     {KIND_LABEL[kind]}
                   </option>
                 ))}
-              </select>
+              </DnaSelect>
             </div>
 
             <div>

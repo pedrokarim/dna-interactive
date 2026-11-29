@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { DnaSelect } from "@/components/dna/Select";
 import { useGoogleReCaptcha } from "react-google-recaptcha-v3";
 import { CONTACT_INFO } from "@/lib/constants";
 import { DnaPanel } from "@/components/dna/Panel";
@@ -153,14 +154,14 @@ export default function ContactPage() {
                   largeur de la colonne : la taille du champ annonce ce qu'on
                   attend dedans. `max-w` seulement, donc il se réduit tout seul
                   sur un écran étroit. */}
-              <select id="subject" name="subject" value={formData.subject} onChange={handleChange} className={`${INPUT_CLASS} max-w-sm`} required>
+              <DnaSelect id="subject" name="subject" value={formData.subject} onChange={handleChange} wrapClassName="w-full max-w-sm" className={INPUT_CLASS} required>
                 <option value="">{t("placeholderSubject")}</option>
                 <option value="bug">{t("subjectBug")}</option>
                 <option value="suggestion">{t("subjectSuggestion")}</option>
                 <option value="question">{t("subjectQuestion")}</option>
                 <option value="partnership">{t("subjectPartnership")}</option>
                 <option value="other">{t("subjectOther")}</option>
-              </select>
+              </DnaSelect>
             </div>
 
             <div>

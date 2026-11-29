@@ -4,6 +4,7 @@ import BUILD_DATES from "@/data/characters/build-dates.json";
 import { toIntlLocale } from "@/lib/cosmetics/format";
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
+import { DnaSelect } from "@/components/dna/Select";
 import { useConfirm } from "@/components/dna/ConfirmProvider";
 import { TraitTooltip } from "@/components/genimons/TraitTooltip";
 import { type ComponentType, type CSSProperties, type ReactNode, type PointerEvent as ReactPointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -2595,10 +2596,11 @@ export default function CharacterDetailClient({
 
             <div className="flex items-center gap-2 border border-white/10 bg-ink/60 px-3 py-2">
               <Languages className="h-4 w-4 text-gold/80" />
-              <select
+              <DnaSelect
                 value={selectedLanguage}
                 onChange={(event) => setSelectedLanguage(event.target.value)}
                 aria-label={tc("language")}
+                variant="bare"
                 className="bg-transparent text-sm text-parch outline-none"
               >
                 {catalog.availableLanguages.map((code) => (
@@ -2606,7 +2608,7 @@ export default function CharacterDetailClient({
                     {getLanguageLabel(code)}
                   </option>
                 ))}
-              </select>
+              </DnaSelect>
             </div>
           </div>
         </div>

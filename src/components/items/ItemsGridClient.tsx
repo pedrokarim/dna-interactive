@@ -53,7 +53,8 @@ import {
   ListSearchField,
   ListToolbar,
   ListToolbarRow,
-  TOOLBAR_SELECT_CLASS,
+  PanelSelect,
+  ToolbarSelect,
   ToolbarLink,
   type ActiveFilter,
 } from "@/components/list/ListToolbar";
@@ -803,16 +804,15 @@ export default function ItemsGridClient({
             onChange={(value) => updateQueryFilters({ q: value, page: 1 })}
             placeholder={isModsCategory ? t('searchModsPlaceholder') : t('searchDefaultPlaceholder')}
           />
-          <select
+          <ToolbarSelect
             value={sortMode}
             onChange={(event) => updateQueryFilters({ sort: event.target.value as SortMode, page: 1 })}
             aria-label={tc('sort')}
-            className={TOOLBAR_SELECT_CLASS}
           >
             <option value="id">{t('sortById')}</option>
             <option value="rarityAsc">{t('sortRarityAsc')}</option>
             <option value="rarityDesc">{t('sortRarityDesc')}</option>
-          </select>
+          </ToolbarSelect>
           <FiltersToggleButton
             open={filtersOpen}
             onToggle={toggleFilters}
@@ -899,11 +899,10 @@ export default function ItemsGridClient({
           ) : null}
           {seriesOptions.length > 1 ? (
             <FilterRow label={tc('series')}>
-              <select
+              <PanelSelect
                 value={seriesFilter}
                 onChange={(event) => updateQueryFilters({ series: event.target.value, page: 1 })}
                 aria-label={tc('series')}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1 text-sm text-parch sm:w-64"
               >
                 <option value="all">{tc('allFeminine')}</option>
                 {seriesOptions.map((value) => (
@@ -911,7 +910,7 @@ export default function ItemsGridClient({
                     {seriesLabel(value)}
                   </option>
                 ))}
-              </select>
+              </PanelSelect>
             </FilterRow>
           ) : null}
           {showTypeRow ? (

@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { DnaSelect } from "@/components/dna/Select";
 import { Eye, EyeOff, Loader2, Pencil, Plus, ScrollText, Trash2, X } from "lucide-react";
 import { cn, useConfirm } from "@/components/dna";
 import { CHANGELOG_TYPES, isValidVersion, type ChangelogType } from "@/lib/changelog/types";
@@ -271,9 +272,10 @@ export function ChangelogAdminClient() {
               <label className={adminLabelClass} htmlFor="cl-type">
                 Catégorie
               </label>
-              <select
+              <DnaSelect
                 id="cl-type"
-                className={cn(adminInputClass, FIELD_WIDTH.short)}
+                wrapClassName={cn("w-full", FIELD_WIDTH.short)}
+                className={adminInputClass}
                 value={draft.type}
                 onChange={(e) => setDraft((d) => (d ? { ...d, type: e.target.value as ChangelogType } : d))}
               >
@@ -282,7 +284,7 @@ export function ChangelogAdminClient() {
                     {TYPE_LABELS[type]}
                   </option>
                 ))}
-              </select>
+              </DnaSelect>
             </div>
 
             {/* Onglets de langue : une marque sur la langue par défaut et sur les

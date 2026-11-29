@@ -1,10 +1,11 @@
 "use client";
 
-import type { ReactNode } from "react";
+import type { ReactNode, SelectHTMLAttributes } from "react";
 import { useTranslations } from "next-intl";
 import { ChevronDown, Heart, Search, SlidersHorizontal, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/components/dna/cn";
+import { DnaSelect } from "@/components/dna/Select";
 import { DnaSwitch } from "@/components/dna/Switch";
 
 // Barre d'outils des listes (personnages, objets, cosmétiques, plans) : une
@@ -14,11 +15,26 @@ import { DnaSwitch } from "@/components/dna/Switch";
 /** Filtre actif, rappelé en étiquette quand le panneau est fermé. */
 export type ActiveFilter = { key: string; label: string; clear: () => void };
 
-export const TOOLBAR_SELECT_CLASS =
-  "min-w-0 max-w-full shrink-0 rounded-sm border border-white/10 bg-ink/60 px-2 py-2 text-sm text-parch";
+const TOOLBAR_SELECT_CLASS = "rounded-sm border border-white/10 bg-ink/60 py-2 pl-3 text-sm text-parch";
 
 const TOOLBAR_BUTTON_CLASS =
   "inline-flex shrink-0 items-center gap-2 rounded-sm border px-3 py-2 text-sm transition-colors";
+
+/** Liste déroulante de la barre (tri) : même hauteur et même chevron que le bouton « Filtres ». */
+export function ToolbarSelect(props: SelectHTMLAttributes<HTMLSelectElement>) {
+  return <DnaSelect wrapClassName="shrink-0" className={TOOLBAR_SELECT_CLASS} {...props} />;
+}
+
+/** Liste déroulante d'une rangée du panneau de filtres (série, personnage). */
+export function PanelSelect(props: SelectHTMLAttributes<HTMLSelectElement>) {
+  return (
+    <DnaSelect
+      wrapClassName="w-full sm:w-64"
+      className="rounded-sm border border-white/10 bg-panel py-1 pl-2.5 text-sm text-parch"
+      {...props}
+    />
+  );
+}
 
 export function ListToolbar({ children }: { children: ReactNode }) {
   return (

@@ -2,6 +2,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
+import { DnaSelect } from "@/components/dna/Select";
 import { useDraftTypeLabel } from "@/components/items/useDraftTypeLabel";
 import { toIntlLocale } from "@/lib/intl-locale";
 import { useMemo } from "react";
@@ -240,10 +241,11 @@ export default function DraftDetailClient({ recipe, availableLanguages }: DraftD
 
           <div className="flex items-center gap-2 rounded-sm border border-white/10 bg-ink/60 px-3 py-2">
             <GlyphIcons.language className="h-4 w-4 text-gold/90" />
-            <select
+            <DnaSelect
               value={selectedLanguage}
               onChange={(event) => setSelectedLanguage(event.target.value)}
               aria-label={tc("language")}
+              variant="bare"
               className="bg-transparent text-sm text-parch outline-none"
             >
               {availableLanguages.map((code) => (
@@ -251,7 +253,7 @@ export default function DraftDetailClient({ recipe, availableLanguages }: DraftD
                   {getLanguageLabel(code)}
                 </option>
               ))}
-            </select>
+            </DnaSelect>
           </div>
         </div>
 

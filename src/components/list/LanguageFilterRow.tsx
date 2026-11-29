@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Languages, X } from "lucide-react";
 import { getLanguageLabel } from "@/lib/items/catalog";
+import { DnaSelect } from "@/components/dna/Select";
 import { FilterRow } from "@/components/list/ListToolbar";
 
 /** Langues affichées sur les cartes (objets, plans) : étiquettes retirables et ajout par liste. */
@@ -40,13 +41,14 @@ export default function LanguageFilterRow({
         </span>
       ))}
       {unselected.length > 0 ? (
-        <select
+        <DnaSelect
           value=""
           onChange={(event) => {
             if (event.target.value) onAdd(event.target.value);
           }}
           aria-label={tc("addLanguage")}
-          className="rounded-sm border border-white/10 bg-panel px-2 py-1 text-xs text-parch outline-none"
+          density="sm"
+          className="rounded-sm border border-white/10 bg-panel py-1 pl-2 text-xs text-parch outline-none"
         >
           <option value="">{tc("addLanguage")}</option>
           {unselected.map((code) => (
@@ -54,7 +56,7 @@ export default function LanguageFilterRow({
               {getLanguageLabel(code)}
             </option>
           ))}
-        </select>
+        </DnaSelect>
       ) : null}
     </FilterRow>
   );

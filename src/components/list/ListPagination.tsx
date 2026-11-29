@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { cn } from "@/components/dna/cn";
+import { DnaSelect } from "@/components/dna/Select";
 
 export function buildPaginationItems(currentPage: number, totalPages: number): Array<number | "..."> {
   if (totalPages <= 7) return Array.from({ length: totalPages }, (_, index) => index + 1);
@@ -49,7 +50,7 @@ export default function ListPagination({
   return (
     <nav
       aria-label={tc("pagination")}
-      className="flex flex-wrap items-center justify-center gap-3 rounded-sm border border-white/10 bg-panel/50 p-3 sm:justify-end"
+      className="flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-panel/50 p-3"
     >
       <div className="flex flex-wrap items-center gap-1">
         <button type="button" onClick={() => onPage(1)} disabled={currentPage === 1} className={BUTTON} aria-label={tc("paginationFirst")}>
@@ -108,18 +109,19 @@ export default function ListPagination({
       </div>
       <div className="flex items-center gap-2">
         <span className="text-xs uppercase tracking-[0.18em] text-muted">{tc("perPage")}</span>
-        <select
+        <DnaSelect
           value={pageSize}
           onChange={(event) => onPageSize(Number(event.target.value))}
           aria-label={tc("perPage")}
-          className="rounded-sm border border-white/10 bg-panel px-2 py-1 text-xs text-parch"
+          density="sm"
+          className="rounded-sm border border-white/10 bg-panel py-1 pl-2 text-xs text-parch"
         >
           {pageSizes.map((size) => (
             <option key={size} value={size}>
               {size}
             </option>
           ))}
-        </select>
+        </DnaSelect>
       </div>
     </nav>
   );

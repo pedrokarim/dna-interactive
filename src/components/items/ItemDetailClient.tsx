@@ -2,6 +2,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
+import { DnaSelect } from "@/components/dna/Select";
 import { getUpcomingVersion } from "@/lib/items/upcoming";
 import { formatAvailabilityDate, getPendingAvailability } from "@/lib/items/availability";
 import { toIntlLocale } from "@/lib/intl-locale";
@@ -579,12 +580,13 @@ export default function ItemDetailClient({ category, item, relatedDrafts = [], w
 
         <div className="flex items-center gap-2 border border-line/25 bg-panel/55 px-3 py-2 backdrop-blur-sm">
           <GlyphIcons.language className="h-4 w-4 text-gold/80" />
-          <select
+          <DnaSelect
             value={selectedLanguage}
             onChange={(event) => {
               setSelectedLanguage(event.target.value);
             }}
             aria-label={tc("language")}
+            variant="bare"
             className="bg-transparent text-sm text-parch outline-none"
           >
             {category.availableLanguages.map((code) => (
@@ -592,7 +594,7 @@ export default function ItemDetailClient({ category, item, relatedDrafts = [], w
                 {getLanguageLabel(code)}
               </option>
             ))}
-          </select>
+          </DnaSelect>
         </div>
       </div>
 

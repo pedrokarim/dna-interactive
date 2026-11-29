@@ -41,7 +41,7 @@ import {
   ListSwitch,
   ListToolbar,
   ListToolbarRow,
-  TOOLBAR_SELECT_CLASS,
+  ToolbarSelect,
   type ActiveFilter,
 } from "@/components/list/ListToolbar";
 import { useListFiltersOpen } from "@/components/list/useListFiltersOpen";
@@ -436,16 +436,15 @@ export default function CharactersGridClient({
             onChange={(value) => updateQueryFilters({ release: value, page: 1 })}
             label={t('sortByRelease')}
           />
-          <select
+          <ToolbarSelect
             value={sortMode}
             onChange={(event) => updateQueryFilters({ sort: event.target.value as SortMode, page: 1 })}
             aria-label={tc('sort')}
-            className={TOOLBAR_SELECT_CLASS}
           >
             <option value="name">{t('sortName')}</option>
             <option value="element">{t('sortElement')}</option>
             <option value="rarity">{t('sortRarity')}</option>
-          </select>
+          </ToolbarSelect>
           <FiltersToggleButton
             open={filtersOpen}
             onToggle={toggleFilters}
