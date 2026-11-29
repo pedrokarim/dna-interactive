@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
+  ChevronDown,
   ChevronRight,
   Heart,
   Search,
@@ -14,6 +15,7 @@ import {
 } from "lucide-react";
 import { useAtom } from "jotai";
 import {
+  parseAsBoolean,
   parseAsInteger,
   parseAsString,
   parseAsStringLiteral,
@@ -39,14 +41,18 @@ import { DnaNewTab } from "@/components/dna/Badges";
 import { DnaCornerBrackets } from "@/components/dna/CornerBrackets";
 import { useDialogA11y } from "@/components/dna/useDialogA11y";
 import { cn } from "@/components/dna/cn";
-import { isCharacterRecent, newCharacterRank } from "@/lib/characters/new-releases";
+import { DnaSwitch } from "@/components/dna/Switch";
+import { compareByRelease, isCharacterRecent } from "@/lib/characters/new-releases";
 import type { ElementKey } from "@/components/dna/elements";
 
 import { useFilterAnalytics } from "@/lib/use-filter-analytics";
 
-type SortMode = "default" | "name" | "element" | "rarity";
-const SORT_MODE_VALUES = ["default", "name", "element", "rarity"] as const;
+type SortMode = "name" | "element" | "rarity";
+// « default » vient d'anciens liens et préférences : il vaut désormais « name ».
+const SORT_MODE_VALUES = ["name", "element", "rarity", "default"] as const;
 const PAGE_SIZE_VALUES = [12, 24, 48] as const;
+// 48 : tous les persos tiennent sur une page, sans pagination.
+const DEFAULT_PAGE_SIZE = 48;
 
 const ELEMENT_COLORS: Record<string, { border: string; bg: string; text: string }> = {
   Fire: { border: "border-pyro/50", bg: "bg-pyro/15", text: "text-pyro" },
@@ -78,7 +84,7 @@ type CharactersGridClientProps = {
 };
 
 function isSortMode(value: string): value is SortMode {
-  return SORT_MODE_VALUES.includes(value as SortMode);
+  return value === "name" || value === "element" || value === "rarity";
 }
 
 function isAllowedPageSize(value: number): value is (typeof PAGE_SIZE_VALUES)[number] {
@@ -157,6 +163,7 @@ export default function CharactersGridClient({
     weapon: parseAsString,
     camp: parseAsString,
     sort: parseAsStringLiteral(SORT_MODE_VALUES),
+    release: parseAsBoolean,
     size: parseAsInteger,
     page: parseAsInteger,
   });
@@ -167,6 +174,7 @@ export default function CharactersGridClient({
     queryFilters.weapon !== null ||
     queryFilters.camp !== null ||
     queryFilters.sort !== null ||
+    queryFilters.release !== null ||
     queryFilters.size !== null ||
     queryFilters.page !== null;
 
@@ -178,11 +186,22 @@ export default function CharactersGridClient({
   const campFilter =
     queryFilters.camp ?? (hasUrlFilters ? "all" : persistedFilters.campFilter ?? "all");
   const rawSortMode =
-    queryFilters.sort ?? (hasUrlFilters ? "default" : persistedFilters.sortMode ?? "default");
-  const sortMode: SortMode = isSortMode(rawSortMode) ? rawSortMode : "default";
+    queryFilters.sort ?? (hasUrlFilters ? "name" : persistedFilters.sortMode ?? "name");
+  const sortMode: SortMode = isSortMode(rawSortMode) ? rawSortMode : "name";
+  // Par date de sortie, le plus récent d'abord ; coupé, le tri choisi s'applique seul.
+  const releaseOrder =
+    queryFilters.release ?? (hasUrlFilters ? true : persistedFilters.releaseOrder ?? true);
+  // Préférences enregistrées avant le tri par date (sans `releaseOrder`) : leurs
+  // 24 par page étaient l'ancien défaut, pas un choix ; on prend le nouveau.
+  const legacyPrefs = persistedFilters.releaseOrder === undefined;
   const rawPageSize =
-    queryFilters.size ?? (hasUrlFilters ? 24 : persistedFilters.pageSize ?? 24);
-  const pageSize = isAllowedPageSize(rawPageSize) ? rawPageSize : 24;
+    queryFilters.size ??
+    (hasUrlFilters || legacyPrefs ? DEFAULT_PAGE_SIZE : persistedFilters.pageSize ?? DEFAULT_PAGE_SIZE);
+  const pageSize = isAllowedPageSize(rawPageSize) ? rawPageSize : DEFAULT_PAGE_SIZE;
+  // Panneau des chips (élément, arme, faction) : fermé par défaut, état retenu.
+  const filtersOpen = persistedFilters.filtersOpen ?? false;
+  const setFiltersOpen = (open: boolean) =>
+    setPersistedFilters((prev) => ({ ...prev, filtersOpen: open }));
   const rawCurrentPage =
     queryFilters.page ?? (hasUrlFilters ? 1 : persistedFilters.currentPage ?? 1);
   const currentPage =
@@ -204,6 +223,7 @@ export default function CharactersGridClient({
     weapon?: string;
     camp?: string;
     sort?: SortMode;
+    release?: boolean;
     size?: number;
     page?: number;
   }): void => {
@@ -213,6 +233,7 @@ export default function CharactersGridClient({
       weapon: weaponFilter,
       camp: campFilter,
       sort: sortMode,
+      release: releaseOrder,
       size: pageSize,
       page: currentPage,
       ...overrides,
@@ -223,6 +244,7 @@ export default function CharactersGridClient({
       weapon: next.weapon,
       camp: next.camp,
       sort: next.sort,
+      release: next.release,
       size: next.size,
       page: next.page,
     });
@@ -268,37 +290,29 @@ export default function CharactersGridClient({
       })
       .map(({ character }) => character);
 
+    const nameOf = (c: CharacterRecord) =>
+      c.translations[gameLang]?.name ?? c.translations.EN?.name ?? c.internalName;
+
+    // Date de sortie d'abord si elle est active, puis le tri choisi, puis le nom :
+    // deux persos à égalité restent toujours dans l'ordre alphabétique.
     filtered.sort((a, b) => {
-      // Avec le tri par défaut, les nouveautés passent en tête. Si on a choisi
-      // un ordre (nom, élément, rareté), on le respecte.
-      if (sortMode === "default") {
-        const rankA = newCharacterRank(a.charId);
-        const rankB = newCharacterRank(b.charId);
-        if (rankA !== rankB) return rankA - rankB;
-      }
-      if (sortMode === "name") {
-        const nameA =
-          a.translations[gameLang]?.name ?? a.translations.EN?.name ?? a.internalName;
-        const nameB =
-          b.translations[gameLang]?.name ?? b.translations.EN?.name ?? b.internalName;
-        return nameA.localeCompare(nameB, locale);
+      if (releaseOrder) {
+        const byRelease = compareByRelease(a.charId, b.charId);
+        if (byRelease !== 0) return byRelease;
       }
       if (sortMode === "element") {
         const cmp = a.element.key.localeCompare(b.element.key);
         if (cmp !== 0) return cmp;
-        return (a.sortPriority ?? 9999) - (b.sortPriority ?? 9999);
       }
       if (sortMode === "rarity") {
-        const rarA = a.rarity ?? 0;
-        const rarB = b.rarity ?? 0;
-        if (rarA !== rarB) return rarB - rarA;
-        return (a.sortPriority ?? 9999) - (b.sortPriority ?? 9999);
+        const cmp = (b.rarity ?? 0) - (a.rarity ?? 0);
+        if (cmp !== 0) return cmp;
       }
-      return (a.sortPriority ?? 9999) - (b.sortPriority ?? 9999);
+      return nameOf(a).localeCompare(nameOf(b), locale);
     });
 
     return filtered;
-  }, [search, elementFilter, weaponFilter, campFilter, sortMode, searchable, gameLang, locale]);
+  }, [search, elementFilter, weaponFilter, campFilter, sortMode, releaseOrder, searchable, gameLang, locale]);
 
   // On n'envoie pas le terme cherché, seulement le fait qu'il y en ait un.
   useFilterAnalytics(
@@ -309,6 +323,7 @@ export default function CharactersGridClient({
       weapon: weaponFilter,
       camp: campFilter,
       sort: sortMode,
+      release: releaseOrder,
     },
     filteredCharacters.length,
   );
@@ -331,6 +346,7 @@ export default function CharactersGridClient({
       weaponFilter,
       campFilter,
       sortMode,
+      releaseOrder,
       pageSize,
       currentPage: safeCurrentPage,
     };
@@ -341,10 +357,12 @@ export default function CharactersGridClient({
         prev.weaponFilter === next.weaponFilter &&
         prev.campFilter === next.campFilter &&
         prev.sortMode === next.sortMode &&
+        prev.releaseOrder === next.releaseOrder &&
         prev.pageSize === next.pageSize &&
         prev.currentPage === next.currentPage;
       if (isSame) return prev;
-      return next;
+      // `...prev` garde l'ouverture du panneau de filtres, réglée à part.
+      return { ...prev, ...next };
     });
   }, [
     search,
@@ -352,6 +370,7 @@ export default function CharactersGridClient({
     weaponFilter,
     campFilter,
     sortMode,
+    releaseOrder,
     pageSize,
     safeCurrentPage,
     hasUrlFilters,
@@ -371,11 +390,29 @@ export default function CharactersGridClient({
       element: "all",
       weapon: "all",
       camp: "all",
-      sort: "default",
-      size: 24,
+      sort: "name",
+      release: true,
+      size: DEFAULT_PAGE_SIZE,
       page: 1,
     });
   };
+
+  // Filtres actifs, rappelés en étiquettes quand le panneau est fermé.
+  const activeFilters = [
+    elementFilter !== "all"
+      ? {
+          key: "element",
+          label: catalog.elements.find((el) => el.key === elementFilter)?.label ?? elementFilter,
+          clear: () => updateQueryFilters({ element: "all", page: 1 }),
+        }
+      : null,
+    weaponFilter !== "all"
+      ? { key: "weapon", label: weaponFilter, clear: () => updateQueryFilters({ weapon: "all", page: 1 }) }
+      : null,
+    campFilter !== "all"
+      ? { key: "camp", label: campFilter, clear: () => updateQueryFilters({ camp: "all", page: 1 }) }
+      : null,
+  ].filter((f): f is { key: string; label: string; clear: () => void } => f !== null);
 
   return (
     <div className="space-y-4 md:space-y-8">
@@ -402,13 +439,65 @@ export default function CharactersGridClient({
         </div>
       </div>
 
-      {/* Barre d'outils + filtres */}
-      <section className="border border-line/20 bg-panel/55 p-4 md:p-6 shadow-[0_20px_45px_rgba(0,0,0,0.45)] backdrop-blur-sm">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <p className="text-sm text-muted">
-            {t('count', { filtered: filteredCharacters.length, total: characters.length })}
-          </p>
-          <div className="flex flex-wrap items-center gap-3">
+      {/* Barre d'outils : recherche, tri, affichage sur une ligne ; les chips
+          (élément, arme, faction) se replient en dessous. */}
+      <section className="border border-line/20 bg-panel/55 p-3 shadow-[0_20px_45px_rgba(0,0,0,0.45)] backdrop-blur-sm md:p-4">
+        <div className="flex flex-wrap items-center gap-2 md:gap-3">
+          <label className="flex min-w-0 flex-1 basis-56 items-center gap-2 rounded-sm border border-white/10 bg-ink/60 px-3 py-2">
+            <Search className="h-4 w-4 shrink-0 text-gold/80" />
+            <input
+              value={search}
+              onChange={(event) => updateQueryFilters({ q: event.target.value, page: 1 })}
+              className="min-w-0 flex-1 text-ellipsis bg-transparent text-sm text-parch outline-none placeholder:text-muted-2"
+              placeholder={t('searchPlaceholder')}
+              aria-label={t('searchPlaceholder')}
+              title={t('searchPlaceholder')}
+            />
+          </label>
+
+          <label className="flex shrink-0 cursor-pointer items-center gap-2 rounded-sm border border-white/10 bg-ink/60 px-3 py-1.5 text-sm text-parch/85">
+            <DnaSwitch
+              checked={releaseOrder}
+              onChange={(value) => updateQueryFilters({ release: value, page: 1 })}
+              aria-label={t('sortByRelease')}
+            />
+            <span className="whitespace-nowrap">{t('sortByRelease')}</span>
+          </label>
+
+          <select
+            value={sortMode}
+            onChange={(event) => updateQueryFilters({ sort: event.target.value as SortMode, page: 1 })}
+            aria-label={tc('sort')}
+            className="shrink-0 rounded-sm border border-white/10 bg-ink/60 px-2 py-2 text-sm text-parch"
+          >
+            <option value="name">{t('sortName')}</option>
+            <option value="element">{t('sortElement')}</option>
+            <option value="rarity">{t('sortRarity')}</option>
+          </select>
+
+          <button
+            type="button"
+            onClick={() => setFiltersOpen(!filtersOpen)}
+            aria-expanded={filtersOpen}
+            aria-controls="characters-filter-panel"
+            className={cn(
+              "inline-flex shrink-0 items-center gap-2 rounded-sm border px-3 py-2 text-sm transition-colors",
+              filtersOpen || activeFilters.length > 0
+                ? "border-gold/50 text-gold-bright"
+                : "border-white/10 text-parch/85 hover:border-gold/40 hover:text-parch",
+            )}
+          >
+            <SlidersHorizontal className="h-4 w-4" />
+            {tc('filters')}
+            {activeFilters.length > 0 ? (
+              <span className="grid h-5 min-w-5 place-items-center rounded-full bg-gold px-1 text-[0.7rem] font-semibold text-on-gold">
+                {activeFilters.length}
+              </span>
+            ) : null}
+            <ChevronDown className={cn("h-4 w-4 transition-transform", filtersOpen && "rotate-180")} />
+          </button>
+
+          <div className="flex shrink-0 items-center gap-2">
             <ViewModeToggle
               value={viewMode}
               onChange={setViewMode}
@@ -419,95 +508,85 @@ export default function CharactersGridClient({
                 group: tc('viewMode'),
               }}
             />
-            <span className="inline-flex items-center gap-2 rounded-sm border border-crimson/40 bg-crimson/10 px-4 py-2 text-sm text-crimson-bright">
+            <span
+              className="inline-flex items-center gap-1.5 rounded-sm border border-crimson/40 bg-crimson/10 px-2.5 py-2 text-sm text-crimson-bright"
+              title={tc('favorites')}
+            >
               <Heart className="h-4 w-4" />
-              {tc('favorites')} ({favoriteCount})
+              <span className="tabular-nums">{favoriteCount}</span>
+              <span className="sr-only">{tc('favorites')}</span>
             </span>
           </div>
         </div>
 
-        {/* Recherche */}
-        <div className="mt-4 md:mt-6">
-          <label className="flex items-center gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2">
-            <Search className="h-4 w-4 text-gold/80" />
-            <input
-              value={search}
-              onChange={(event) =>
-                updateQueryFilters({ q: event.target.value, page: 1 })
-              }
-              className="w-full bg-transparent text-sm text-parch outline-none placeholder:text-muted-2"
-              placeholder={t('searchPlaceholder')}
-            />
-          </label>
-        </div>
-
-        {/* Filter chips */}
-        <div className="mt-3 md:mt-4 space-y-2 md:space-y-3">
-          <FilterChips
-            label={t('filterElement')}
-            icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/80" />}
-            options={catalog.elements.map((el) => ({
-              value: el.key,
-              label: `${el.label} (${el.key})`,
-              iconSrc: ELEMENT_ICONS[el.key] ?? null,
-            }))}
-            value={elementFilter}
-            onChange={(value) => updateQueryFilters({ element: value, page: 1 })}
-            allLabel={tc('all')}
-          />
-
-          <FilterChips
-            label={t('filterWeapon')}
-            icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/80" />}
-            options={catalog.weaponTypes.map((wt) => ({ value: wt, label: wt }))}
-            value={weaponFilter}
-            onChange={(value) => updateQueryFilters({ weapon: value, page: 1 })}
-            allLabel={tc('allFeminine')}
-          />
-
-          <FilterChips
-            label={t('filterFaction')}
-            icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/80" />}
-            options={catalog.camps.map((c) => ({ value: c.key, label: c.key }))}
-            value={campFilter}
-            onChange={(value) => updateQueryFilters({ camp: value, page: 1 })}
-            allLabel={tc('allFeminine')}
-          />
-
-          <div className="rounded-sm border border-white/10 bg-ink/60 p-2 sm:max-w-xs">
-            <div className="mb-1 text-xs text-muted">{tc('sort')}</div>
-            <select
-              value={sortMode}
-              onChange={(event) =>
-                updateQueryFilters({
-                  sort: event.target.value as SortMode,
-                  page: 1,
-                })
-              }
-              aria-label={tc('sort')}
-              className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
+        {/* Panneau fermé : les filtres actifs restent visibles et se retirent d'un clic. */}
+        {!filtersOpen && activeFilters.length > 0 ? (
+          <div className="mt-2 flex flex-wrap items-center gap-1.5">
+            {activeFilters.map((filter) => (
+              <button
+                key={filter.key}
+                type="button"
+                onClick={filter.clear}
+                className="inline-flex items-center gap-1 rounded-sm border border-gold/40 bg-gold/10 px-2 py-0.5 text-xs text-gold-bright transition-colors hover:border-gold"
+                aria-label={`${tc('remove')} ${filter.label}`}
+              >
+                {filter.label}
+                <X className="h-3 w-3" />
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={resetFilters}
+              className="px-1 text-xs text-muted underline-offset-2 hover:text-parch hover:underline"
             >
-              <option value="default">{t('sortDefault')}</option>
-              <option value="name">{t('sortName')}</option>
-              <option value="element">{t('sortElement')}</option>
-              <option value="rarity">{t('sortRarity')}</option>
-            </select>
+              {tc('resetFilters')}
+            </button>
           </div>
-        </div>
+        ) : null}
 
-        {/* Result count + reset */}
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2 text-sm text-parch/85">
-          <p>
-            {tc('displayRange', { start: filteredCharacters.length === 0 ? 0 : pageStart + 1, end: Math.min(pageEnd, filteredCharacters.length), total: filteredCharacters.length })}
-          </p>
-          <button
-            type="button"
-            onClick={resetFilters}
-            className="rounded-sm border border-white/10 px-3 py-1 text-xs text-parch/85 transition-colors hover:border-gold/40 hover:text-parch"
-          >
-            {tc('resetFilters')}
-          </button>
-        </div>
+        {filtersOpen ? (
+          <div id="characters-filter-panel" className="mt-3 space-y-2 border-t border-white/10 pt-3">
+            <FilterChips
+              variant="inline"
+              label={t('filterElement')}
+              options={catalog.elements.map((el) => ({
+                value: el.key,
+                label: el.label,
+                iconSrc: ELEMENT_ICONS[el.key] ?? null,
+              }))}
+              value={elementFilter}
+              onChange={(value) => updateQueryFilters({ element: value, page: 1 })}
+              allLabel={tc('all')}
+            />
+            <FilterChips
+              variant="inline"
+              label={t('filterWeapon')}
+              options={catalog.weaponTypes.map((wt) => ({ value: wt, label: wt }))}
+              value={weaponFilter}
+              onChange={(value) => updateQueryFilters({ weapon: value, page: 1 })}
+              allLabel={tc('allFeminine')}
+            />
+            <FilterChips
+              variant="inline"
+              label={t('filterFaction')}
+              options={catalog.camps.map((c) => ({ value: c.key, label: c.key }))}
+              value={campFilter}
+              onChange={(value) => updateQueryFilters({ camp: value, page: 1 })}
+              allLabel={tc('allFeminine')}
+            />
+            {activeFilters.length > 0 ? (
+              <div className="flex justify-end">
+                <button
+                  type="button"
+                  onClick={resetFilters}
+                  className="rounded-sm border border-white/10 px-3 py-1 text-xs text-parch/85 transition-colors hover:border-gold/40 hover:text-parch"
+                >
+                  {tc('resetFilters')}
+                </button>
+              </div>
+            ) : null}
+          </div>
+        ) : null}
       </section>
 
       {/* Grid */}
@@ -892,12 +971,8 @@ export default function CharactersGridClient({
       )}
 
       {/* Pagination */}
-      {filteredCharacters.length > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-panel/50 p-3">
-          <p className="text-sm text-parch/85">
-            {tc('displayRange', { start: filteredCharacters.length === 0 ? 0 : pageStart + 1, end: Math.min(pageEnd, filteredCharacters.length), total: filteredCharacters.length })}
-          </p>
-
+      {totalPages > 1 && (
+        <div className="flex flex-wrap items-center justify-center gap-3 rounded-sm border border-white/10 bg-panel/50 p-3 sm:justify-end">
           <div className="flex flex-wrap items-center justify-end gap-3">
             <div className="flex items-center gap-1">
               <button

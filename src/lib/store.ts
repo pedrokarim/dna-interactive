@@ -129,6 +129,10 @@ export type PersistedCharactersFilters = {
   weaponFilter: string;
   campFilter: string;
   sortMode: string;
+  /** Tri par date de sortie (actif par défaut). Absent des préférences d'avant le 29/11/2026. */
+  releaseOrder?: boolean;
+  /** Panneau des chips de filtre ouvert. */
+  filtersOpen?: boolean;
   pageSize: number;
   currentPage: number;
 };
@@ -139,8 +143,10 @@ export const charactersFiltersStorageAtom =
     elementFilter: "all",
     weaponFilter: "all",
     campFilter: "all",
-    sortMode: "default",
-    pageSize: 24,
+    sortMode: "name",
+    releaseOrder: true,
+    filtersOpen: false,
+    pageSize: 48,
     currentPage: 1,
   });
 
