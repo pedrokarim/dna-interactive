@@ -1,6 +1,7 @@
 "use client";
 import { cn } from "./cn";
 import type { DnaPickerItem } from "./ItemPicker";
+import { DnaRarityHalo } from "./RarityHalo";
 import {
   TrackShiftToggle,
   WEDGE_DIMS,
@@ -123,9 +124,10 @@ export function DnaDemonWedgeEditor({
           boxShadow: `0 0 24px rgba(${rgb}, 0.5), inset 0 0 12px rgba(255, 255, 255, 0.15)`,
         }}
       >
+        {centerItem?.icon ? <DnaRarityHalo rarity={centerItem.rarity} className="inset-[10%]" /> : null}
         {centerItem?.icon ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={centerItem.icon} alt="" width={96} height={96} className="h-[72%] w-[72%] object-contain drop-shadow-lg" draggable={false} />
+          <img src={centerItem.icon} alt="" width={96} height={96} className="relative h-[72%] w-[72%] object-contain drop-shadow-lg" draggable={false} />
         ) : (
           <span className="text-sm text-parch/50">◆</span>
         )}

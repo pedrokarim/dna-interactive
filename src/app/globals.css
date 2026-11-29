@@ -787,13 +787,18 @@ body:has(.map-page) .grecaptcha-badge {
   background-color: rgb(var(--rarity-rgb) / 0.12);
 }
 
-/* Halo de rareté derrière l'icône d'une pièce de build de Demon Wedges. La case
-   garde la couleur de l'élément du perso ; seule l'icône a sa lueur.
-   --rarity-glow est plus vif que --rarity-rgb : en lueur, le violet et l'or
-   poudrés du jeu se confondaient sur fond sombre. */
+/* Halo de rareté derrière l'icône d'un objet (DnaRarityHalo) : cases de Demon
+   Wedge, médaillon de la fiche objet, builder. Le cadre garde la couleur de
+   l'élément ; seule l'icône a sa lueur.
+   --rarity-glow est plus vif que --rarity-rgb : en lueur, les teintes poudrées
+   du jeu se confondaient sur fond sombre. Même ordre que l'échelle du jeu. */
 [data-rarity] { --rarity-glow: rgb(var(--rarity-rgb)); }
+[data-rarity="1"] { --rarity-glow: #b9bcbd; }
+[data-rarity="2"] { --rarity-glow: #86d08f; }
+[data-rarity="3"] { --rarity-glow: #7fa8f2; }
 [data-rarity="4"] { --rarity-glow: #c27ad0; }
 [data-rarity="5"] { --rarity-glow: #f0b65a; }
+[data-rarity="6"] { --rarity-glow: #ec5f6b; }
 
 .dna-rarity-halo {
   pointer-events: none;
@@ -804,7 +809,7 @@ body:has(.map-page) .grecaptcha-badge {
     transparent 100%
   );
 }
-[data-rarity="none"] .dna-rarity-halo { background: none; }
+.dna-rarity-halo[data-rarity="none"] { background: none; }
 
 /* Respect de prefers-reduced-motion : neutralise animations/transitions CSS
    (spinners, pulse, kenBurns, ping…). framer-motion est géré via MotionConfig. */

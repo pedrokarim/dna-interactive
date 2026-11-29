@@ -30,6 +30,7 @@ import { DnaSegmented } from "@/components/dna/Segmented";
 import { DnaSectionLabel } from "@/components/dna/SectionLabel";
 import { DnaStatRow } from "@/components/dna/StatRow";
 import { DnaStars } from "@/components/dna/RarityStars";
+import { DnaRarityHalo } from "@/components/dna/RarityHalo";
 import { DnaTag } from "@/components/dna/Tag";
 import { DnaItemIcon, ITEM_FALLBACK_ICON } from "@/components/dna/ItemIcon";
 import {
@@ -683,12 +684,14 @@ export default function ItemDetailClient({ category, item, relatedDrafts = [], w
             className="relative z-[1] grid h-44 w-44 place-items-center rounded-full border bg-ink/40 md:h-52 md:w-52"
             style={{ borderColor: `${elHex}66`, boxShadow: `0 0 44px -10px ${elHex}, inset 0 0 30px -12px ${elHex}` }}
           >
+            {/* Rareté derrière l'icône ; le médaillon garde la couleur de l'élément. */}
+            <DnaRarityHalo rarity={rarity} className="inset-[12%]" />
             <DnaItemIcon
               src={iconSrc}
               alt={`${category.technicalName} ${item.modId}`}
               width={96}
               height={96}
-              className="h-[64%] w-[64%] object-contain drop-shadow-[0_10px_26px_rgba(0,0,0,0.6)]"
+              className="relative h-[64%] w-[64%] object-contain drop-shadow-[0_10px_26px_rgba(0,0,0,0.6)]"
             />
           </div>
 

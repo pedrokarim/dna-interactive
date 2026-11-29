@@ -3,6 +3,7 @@ import { useState } from "react";
 import { cn } from "./cn";
 import { ELEMENTS } from "./elements";
 import type { DnaPickerItem } from "./ItemPicker";
+import { DnaRarityHalo } from "./RarityHalo";
 
 /**
  * Briques internes des éditeurs en « pétales » qui imitent le jeu (Demon Wedges,
@@ -205,9 +206,10 @@ export function WedgeSlotCell({
       }}
     >
       <span className="absolute inset-0 flex items-center justify-center">
+        {icon ? <DnaRarityHalo rarity={slot.item?.rarity} className="aspect-square w-[88%]" /> : null}
         {icon ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={icon} alt="" width={64} height={64} className="h-[70%] w-[70%] object-contain drop-shadow-md" draggable={false} />
+          <img src={icon} alt="" width={64} height={64} className="relative h-[70%] w-[70%] object-contain drop-shadow-md" draggable={false} />
         ) : (
           <span className="text-xs text-parch/40">＋</span>
         )}

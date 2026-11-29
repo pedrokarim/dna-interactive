@@ -8,6 +8,7 @@ import { toBustCardSrc } from "@/lib/characters/bust-card";
 import { Download, Sparkles, Swords, Target, X } from "lucide-react";
 import { getTrackIcon, TRACK_SHIFT_ICON } from "@/lib/characters/build-assets";
 import { wedgeSlotAt } from "@/lib/characters/wedge-slots";
+import { DnaRarityHalo } from "@/components/dna/RarityHalo";
 import type {
   BuildDemonWedgeSlot,
   CharacterBuild,
@@ -281,8 +282,9 @@ function WedgeSlot({
       }}
     >
       <div className="absolute inset-0 flex items-center justify-center">
+        {icon ? <DnaRarityHalo rarity={slot.item?.rarity} className="aspect-square w-[88%]" /> : null}
         {icon ? (
-          <img loading="lazy" decoding="async" src={optimizedImageUrl(icon, 128)} alt="" width={64} height={64} className={`${d.iconSize} object-contain drop-shadow-md`} />
+          <img loading="lazy" decoding="async" src={optimizedImageUrl(icon, 128)} alt="" width={64} height={64} className={`relative ${d.iconSize} object-contain drop-shadow-md`} />
         ) : (
           <span className="text-xs text-parch/40">—</span>
         )}
@@ -363,7 +365,8 @@ function WedgeCenter({
         boxShadow: `0 0 24px rgba(${rgb}, 0.5), inset 0 0 12px rgba(255, 255, 255, 0.15)`,
       }}
     >
-      {icon && <img loading="lazy" decoding="async" src={optimizedImageUrl(icon, 128)} alt="" width={64} height={64} className={`${d.centerIcon} object-contain drop-shadow-lg`} />}
+      {icon ? <DnaRarityHalo rarity={item?.rarity} className="inset-[10%]" /> : null}
+      {icon && <img loading="lazy" decoding="async" src={optimizedImageUrl(icon, 128)} alt="" width={64} height={64} className={`relative ${d.centerIcon} object-contain drop-shadow-lg`} />}
     </div>
   );
 

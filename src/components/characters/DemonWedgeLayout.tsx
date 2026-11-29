@@ -18,7 +18,7 @@ import {
   TRACK_SHIFT_ICON,
 } from "@/lib/characters/build-assets";
 import { wedgeSlotAt } from "@/lib/characters/wedge-slots";
-import { rarityAttr, toRarityLevel } from "@/components/dna/rarity";
+import { DnaRarityHalo } from "@/components/dna/RarityHalo";
 
 const ELEMENT_BORDER_COLORS: Record<string, string> = {
   Thunder: "border-electro/70 shadow-electro/20",
@@ -79,11 +79,8 @@ function DemonWedgeSlotCard({
         className={`absolute inset-0 bg-gradient-to-b ${glowColor}`}
         style={{ clipPath: clip }}
       />
-      <div
-        data-rarity={rarityAttr(toRarityLevel(slot.item?.rarity))}
-        className="absolute inset-0 flex items-center justify-center"
-      >
-        <span aria-hidden="true" className="dna-rarity-halo absolute h-24 w-24 rounded-full sm:h-28 sm:w-28" />
+      <div className="absolute inset-0 flex items-center justify-center">
+        <DnaRarityHalo rarity={slot.item?.rarity} className="h-24 w-24 sm:h-28 sm:w-28" />
         <img loading="lazy" decoding="async"
           src={icon}
           alt={name}
@@ -183,8 +180,8 @@ function DemonWedgeCenterSlot({
   const href = centerItem?.href;
 
   const circle = (
-    <div className="relative h-28 w-28 sm:h-32 sm:w-32" data-rarity={rarityAttr(toRarityLevel(centerItem?.rarity))}>
-      <div aria-hidden="true" className="dna-rarity-halo absolute inset-[8%] rounded-full" />
+    <div className="relative h-28 w-28 sm:h-32 sm:w-32">
+      <DnaRarityHalo rarity={centerItem?.rarity} className="inset-[8%]" />
       <img loading="lazy" decoding="async" src={circleSrc} alt="" width={128} height={128} className="absolute inset-0 h-full w-full object-contain opacity-60" />
       <img loading="lazy" decoding="async" src={ARMORY_MOD_GLOW} alt="" width={128} height={128} className="absolute inset-0 h-full w-full object-contain opacity-30" />
       <img loading="lazy" decoding="async" src={icon} alt={name ?? ""} width={96} height={96} className="absolute inset-[12%] h-[76%] w-[76%] object-contain drop-shadow-lg" />
