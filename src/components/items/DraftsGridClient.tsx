@@ -7,9 +7,6 @@ import {
   ChevronRight,
   Clock3,
   Grid3X3,
-  Languages,
-  Search,
-  SlidersHorizontal,
   X,
   ZoomIn,
 } from "lucide-react";
@@ -19,14 +16,28 @@ import type { DraftRecipeSummary } from "@/lib/items/drafts";
 import { resolveDraftItemName } from "@/lib/items/drafts";
 import FilterChips from "@/components/list/FilterChips";
 import ViewModeToggle from "@/components/list/ViewModeToggle";
+import ListPagination from "@/components/list/ListPagination";
+import LanguageFilterRow from "@/components/list/LanguageFilterRow";
+import {
+  FiltersToggleButton,
+  ListFilters,
+  ListSearchField,
+  ListToolbar,
+  ListToolbarRow,
+  TOOLBAR_SELECT_CLASS,
+  type ActiveFilter,
+} from "@/components/list/ListToolbar";
+import { useListFiltersOpen } from "@/components/list/useListFiltersOpen";
+import { DnaPageMark } from "@/components/dna/PageMark";
+import { DnaCornerBrackets } from "@/components/dna/CornerBrackets";
 import { useListViewMode } from "@/components/list/useListViewMode";
-import { DnaPanel } from "@/components/dna/Panel";
 import { DnaItemIcon, ITEM_FALLBACK_ICON } from "@/components/dna/ItemIcon";
 import { rarityAttr, toRarityLevel } from "@/components/dna/rarity";
 import { useDialogA11y } from "@/components/dna/useDialogA11y";
 
 const SORT_VALUES = ["id", "rarityDesc", "rarityAsc", "durationAsc", "durationDesc"] as const;
 const PAGE_SIZE_VALUES = [12, 24, 48, 96] as const;
+const FILTER_PANEL_ID = "drafts-filter-panel";
 
 type DraftSortMode = (typeof SORT_VALUES)[number];
 
@@ -42,39 +53,6 @@ function isAllowedPageSize(value: number): value is (typeof PAGE_SIZE_VALUES)[nu
 
 function numberOr(value: number | null, fallback: number): number {
   return typeof value === "number" ? value : fallback;
-}
-
-function buildPaginationItems(currentPage: number, totalPages: number): Array<number | "..."> {
-  if (totalPages <= 7) {
-    return Array.from({ length: totalPages }, (_, index) => index + 1);
-  }
-
-  const items: Array<number | "..."> = [1];
-  let left = Math.max(2, currentPage - 1);
-  let right = Math.min(totalPages - 1, currentPage + 1);
-
-  if (currentPage <= 3) {
-    left = 2;
-    right = 4;
-  } else if (currentPage >= totalPages - 2) {
-    left = totalPages - 3;
-    right = totalPages - 1;
-  }
-
-  if (left > 2) {
-    items.push("...");
-  }
-
-  for (let page = left; page <= right; page += 1) {
-    items.push(page);
-  }
-
-  if (right < totalPages - 1) {
-    items.push("...");
-  }
-
-  items.push(totalPages);
-  return items;
 }
 
 function recipeSearchText(recipe: DraftRecipeSummary, availableLanguages: string[]): string {
@@ -149,6 +127,7 @@ export default function DraftsGridClient({
   );
 
   const [viewMode, setViewMode] = useListViewMode("drafts", "simplified");
+  const [filtersOpen, toggleFilters] = useListFiltersOpen("drafts");
 
   const [previewIcon, setPreviewIcon] = useState<{
     src: string;
@@ -275,12 +254,7 @@ export default function DraftsGridClient({
   const pageStart = (safeCurrentPage - 1) * pageSize;
   const pageEnd = pageStart + pageSize;
   const paginatedRecipes = filteredRecipes.slice(pageStart, pageEnd);
-  const paginationItems = useMemo(
-    () => buildPaginationItems(safeCurrentPage, totalPages),
-    [safeCurrentPage, totalPages],
-  );
 
-  const unselectedLanguages = availableLanguages.filter((code) => !selectedLanguages.includes(code));
 
   const updateFilters = (overrides: {
     q?: string;
@@ -348,153 +322,120 @@ export default function DraftsGridClient({
     });
   };
 
+  // Filtres actifs, rappelés en étiquettes quand le panneau est fermé.
+  const activeFilters: ActiveFilter[] = [
+    productTypeFilter !== "all"
+      ? { key: "ptype", label: productTypeFilter, clear: () => updateFilters({ ptype: "all", page: 1 }) }
+      : null,
+    ingredientTypeFilter !== "all"
+      ? { key: "itype", label: ingredientTypeFilter, clear: () => updateFilters({ itype: "all", page: 1 }) }
+      : null,
+    rarityFilter !== "all"
+      ? { key: "rarity", label: `${tc("rarity")} ${rarityFilter}`, clear: () => updateFilters({ rarity: "all", page: 1 }) }
+      : null,
+  ].filter((f): f is ActiveFilter => f !== null);
+
   return (
     <div className="space-y-4 md:space-y-8">
-      <DnaPanel className="border-gold/30 p-4 md:p-6 shadow-[0_20px_45px_rgba(0,0,0,0.45)]">
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div>
-            <p className="font-caps text-[0.7rem] uppercase tracking-[0.34em] text-gold/90">{t('headerLabel')}</p>
-            <h1 className="mt-2 font-display text-3xl md:text-4xl text-parch">{t('title')}</h1>
-            <p className="mt-2 max-w-3xl text-sm text-parch/85">
-              {t('description')}
-            </p>
-            <p className="mt-3 text-sm text-muted">
-              {t('count', { filtered: filteredRecipes.length, total: recipes.length })}
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-3">
-            <ViewModeToggle
-              value={viewMode}
-              onChange={setViewMode}
-              labels={{
-                simplified: tc('viewSimplified'),
-                list: tc('viewList'),
-                detailed: tc('viewDetailed'),
-                group: tc('viewMode'),
-              }}
-            />
-            <Link
-              href="/items"
-              className="rounded-sm border border-white/10 px-4 py-2 text-sm text-parch transition-colors hover:border-gold/50 hover:text-parch"
-            >
-              {tc('backToCategories')}
-            </Link>
+      {/* En-tête : repère (retour aux catégories), titre, compteur entre équerres */}
+      <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="min-w-0">
+          <Link href="/items" className="inline-flex transition-opacity hover:opacity-80">
+            <DnaPageMark>{t('headerLabel')}</DnaPageMark>
+          </Link>
+          <h1 className="mt-1 font-display text-4xl font-semibold text-parch md:text-5xl">{t('title')}</h1>
+          <span aria-hidden className="mt-2 block h-0.5 w-16 bg-gold" />
+          <p className="mt-3 max-w-2xl text-sm text-parch/75">{t('description')}</p>
+        </div>
+        <div className="relative shrink-0 px-5 py-3">
+          <DnaCornerBrackets size={16} />
+          <div className="flex items-baseline gap-3">
+            <span className="font-display text-4xl font-semibold tabular-nums text-parch">
+              {filteredRecipes.length}
+            </span>
+            <span className="font-caps text-[0.55rem] uppercase leading-tight tracking-[0.2em] text-muted">
+              {t('headerLabel')}
+            </span>
           </div>
         </div>
+      </div>
 
-        <div className="mt-4 md:mt-6 grid gap-3 md:gap-4 lg:grid-cols-2">
-          <label className="flex items-center gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2">
-            <Search className="h-4 w-4 text-gold/90" />
-            <input
-              value={search}
-              onChange={(event) => updateFilters({ q: event.target.value, page: 1 })}
-              className="w-full bg-transparent text-sm text-parch outline-none placeholder:text-muted-2"
-              placeholder={t('searchPlaceholder')}
-            />
-          </label>
+      {/* Barre d'outils : recherche, tri, affichage ; filtres et langues repliés en dessous. */}
+      <ListToolbar>
+        <ListToolbarRow>
+          <ListSearchField
+            value={search}
+            onChange={(value) => updateFilters({ q: value, page: 1 })}
+            placeholder={t('searchPlaceholder')}
+          />
+          <select
+            value={sortMode}
+            onChange={(event) => updateFilters({ sort: event.target.value as DraftSortMode, page: 1 })}
+            aria-label={tc('sort')}
+            className={TOOLBAR_SELECT_CLASS}
+          >
+            <option value="id">{t('sortById')}</option>
+            <option value="rarityDesc">{t('sortRarityDesc')}</option>
+            <option value="rarityAsc">{t('sortRarityAsc')}</option>
+            <option value="durationAsc">{t('sortDurationAsc')}</option>
+            <option value="durationDesc">{t('sortDurationDesc')}</option>
+          </select>
+          <FiltersToggleButton
+            open={filtersOpen}
+            onToggle={toggleFilters}
+            activeCount={activeFilters.length}
+            panelId={FILTER_PANEL_ID}
+          />
+          <ViewModeToggle
+            value={viewMode}
+            onChange={setViewMode}
+            labels={{
+              simplified: tc('viewSimplified'),
+              list: tc('viewList'),
+              detailed: tc('viewDetailed'),
+              group: tc('viewMode'),
+            }}
+          />
+        </ListToolbarRow>
 
-          <div className="rounded-sm border border-white/10 bg-ink/60 p-3">
-            <div className="mb-2 flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-muted">
-              <Languages className="h-4 w-4 text-gold/90" />
-              {tc('displayedLanguages')}
-            </div>
-            <div className="flex flex-wrap items-center gap-2">
-              {selectedLanguages.map((code) => (
-                <span
-                  key={code}
-                  className="inline-flex items-center gap-2 rounded-sm border border-gold/35 bg-gold/10 px-3 py-1 text-xs text-gold"
-                >
-                  {getLanguageLabel(code)}
-                  {selectedLanguages.length > 1 && (
-                    <button
-                      type="button"
-                      onClick={() => removeLanguage(code)}
-                      className="rounded-full p-0.5 text-gold/80 transition-colors hover:bg-gold/20 hover:text-parch"
-                      aria-label={`Supprimer la langue ${code}`}
-                    >
-                      <X className="h-3 w-3" />
-                    </button>
-                  )}
-                </span>
-              ))}
-              <select
-                value=""
-                onChange={(event) => addLanguage(event.target.value)}
-                aria-label={tc('addLanguage')}
-                className="rounded-sm border border-white/10 bg-panel px-2 py-1 text-xs text-parch outline-none"
-              >
-                <option value="">{tc('addLanguage')}</option>
-                {unselectedLanguages.map((code) => (
-                  <option key={code} value={code}>
-                    {getLanguageLabel(code)}
-                  </option>
-                ))}
-              </select>
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-3 md:mt-4 space-y-2 md:space-y-3">
+        <ListFilters
+          panelId={FILTER_PANEL_ID}
+          open={filtersOpen}
+          activeFilters={activeFilters}
+          onReset={resetFilters}
+        >
           <FilterChips
+            variant="inline"
             label={t('filterProductType')}
-            icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/90" />}
             options={productTypeOptions.map((value) => ({ value, label: value }))}
             value={productTypeFilter}
             onChange={(value) => updateFilters({ ptype: value, page: 1 })}
             allLabel={tc('all')}
-            accent="amber"
           />
-
           <FilterChips
+            variant="inline"
             label={t('filterIngredientType')}
-            icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/90" />}
             options={ingredientTypeOptions.map((value) => ({ value, label: value }))}
             value={ingredientTypeFilter}
             onChange={(value) => updateFilters({ itype: value, page: 1 })}
             allLabel={tc('all')}
-            accent="amber"
           />
-
           <FilterChips
+            variant="inline"
             label={tc('rarity')}
-            icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/90" />}
             options={rarityOptions.map((value) => ({ value: String(value), label: String(value) }))}
             value={rarityFilter}
             onChange={(value) => updateFilters({ rarity: value, page: 1 })}
             allLabel={tc('allFeminine')}
-            accent="amber"
           />
-
-          <div className="rounded-sm border border-white/10 bg-ink/60 p-2 sm:max-w-xs">
-            <div className="mb-1 text-xs text-muted">{tc('sort')}</div>
-            <select
-              value={sortMode}
-              onChange={(event) => updateFilters({ sort: event.target.value as DraftSortMode, page: 1 })}
-              aria-label={tc('sort')}
-              className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-            >
-              <option value="id">{t('sortById')}</option>
-              <option value="rarityDesc">{t('sortRarityDesc')}</option>
-              <option value="rarityAsc">{t('sortRarityAsc')}</option>
-              <option value="durationAsc">{t('sortDurationAsc')}</option>
-              <option value="durationDesc">{t('sortDurationDesc')}</option>
-            </select>
-          </div>
-        </div>
-
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2 text-sm text-parch/85">
-          <p>
-            {tc('displayRange', { start: filteredRecipes.length === 0 ? 0 : pageStart + 1, end: Math.min(pageEnd, filteredRecipes.length), total: filteredRecipes.length })}
-          </p>
-          <button
-            type="button"
-            onClick={resetFilters}
-            className="rounded-sm border border-white/10 px-3 py-1 text-xs text-parch/85 transition-colors hover:border-gold/50 hover:text-parch"
-          >
-            {tc('resetFilters')}
-          </button>
-        </div>
-      </DnaPanel>
+          <LanguageFilterRow
+            selected={selectedLanguages}
+            available={availableLanguages}
+            onAdd={addLanguage}
+            onRemove={removeLanguage}
+          />
+        </ListFilters>
+      </ListToolbar>
 
       {filteredRecipes.length === 0 ? (
         <div className="rounded-sm border border-white/10 bg-panel/45 p-6 md:p-10 text-center">
@@ -819,98 +760,14 @@ export default function DraftsGridClient({
         )
       )}
 
-      {filteredRecipes.length > 0 ? (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-panel/50 p-3">
-          <p className="text-sm text-parch/85">
-            {tc('displayRange', { start: filteredRecipes.length === 0 ? 0 : pageStart + 1, end: Math.min(pageEnd, filteredRecipes.length), total: filteredRecipes.length })}
-          </p>
-
-          <div className="flex flex-wrap items-center justify-end gap-3">
-            <div className="flex items-center gap-1">
-              <button
-                type="button"
-                onClick={() => updateFilters({ page: 1 })}
-                disabled={safeCurrentPage === 1}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationFirst')}
-              >
-                {"<<"}
-              </button>
-              <button
-                type="button"
-                onClick={() => updateFilters({ page: Math.max(1, safeCurrentPage - 1) })}
-                disabled={safeCurrentPage === 1}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationPrevious')}
-              >
-                {"<"}
-              </button>
-
-              {paginationItems.map((page, index) =>
-                page === "..." ? (
-                  <span
-                    key={`ellipsis-${index}`}
-                    className="px-1 text-xs text-muted-2"
-                    aria-hidden="true"
-                  >
-                    ...
-                  </span>
-                ) : (
-                  <button
-                    key={`page-${page}`}
-                    type="button"
-                    onClick={() => updateFilters({ page })}
-                    className={`rounded-sm border px-2 py-1 text-xs transition-colors ${
-                      page === safeCurrentPage
-                        ? "border-gold/70 bg-gold/25 text-gold"
-                        : "border-white/10 text-parch hover:border-gold/40 hover:text-parch"
-                    }`}
-                    aria-label={tc('paginationGoTo', { page })}
-                    aria-current={page === safeCurrentPage ? "page" : undefined}
-                  >
-                    {page}
-                  </button>
-                ),
-              )}
-
-              <button
-                type="button"
-                onClick={() => updateFilters({ page: Math.min(totalPages, safeCurrentPage + 1) })}
-                disabled={safeCurrentPage === totalPages}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationNext')}
-              >
-                {">"}
-              </button>
-              <button
-                type="button"
-                onClick={() => updateFilters({ page: totalPages })}
-                disabled={safeCurrentPage === totalPages}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationLast')}
-              >
-                {">>"}
-              </button>
-            </div>
-
-            <div className="flex items-center gap-2">
-              <span className="text-xs uppercase tracking-[0.18em] text-muted">{tc("perPage")}</span>
-              <select
-                value={pageSize}
-                onChange={(event) => updateFilters({ size: Number(event.target.value), page: 1 })}
-                aria-label={tc("perPage")}
-                className="rounded-sm border border-white/10 bg-panel px-2 py-1 text-xs text-parch"
-              >
-                {PAGE_SIZE_VALUES.map((value) => (
-                  <option key={value} value={value}>
-                    {value}
-                  </option>
-                ))}
-              </select>
-            </div>
-          </div>
-        </div>
-      ) : null}
+      <ListPagination
+        currentPage={safeCurrentPage}
+        totalPages={totalPages}
+        pageSize={pageSize}
+        pageSizes={PAGE_SIZE_VALUES}
+        onPage={(page) => updateFilters({ page })}
+        onPageSize={(size) => updateFilters({ size, page: 1 })}
+      />
 
       {previewIcon ? (
         <div

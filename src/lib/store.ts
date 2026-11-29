@@ -23,11 +23,20 @@ export const listViewModesAtom = atomWithStorage<Record<string, ListViewMode>>(
   {},
 );
 
+// Panneau de filtres ouvert, par liste (voir `useListFiltersOpen`).
+export const listFiltersOpenAtom = atomWithStorage<Record<string, boolean>>(
+  "list-filters-open",
+  {},
+);
+
+// Filtres retenus d'une visite à l'autre. Jamais le texte de recherche : le
+// retrouver à chaque retour sur la liste agaçait plus qu'il n'aidait. Il ne
+// vit que dans l'URL (`?q=`).
+
 // Filtres de la section Items, par catégorie.
 export type PersistedItemsFilters = Record<
   string,
   {
-    search: string;
     selectedLanguages: string[];
     rarityFilter: string;
     polarityFilter: string;
@@ -124,28 +133,23 @@ export const resetAllItemsFavoritesAtom = atom(null, (_get, set) => {
 
 // Filtres de la section Personnages.
 export type PersistedCharactersFilters = {
-  search: string;
   elementFilter: string;
   weaponFilter: string;
   campFilter: string;
   sortMode: string;
   /** Tri par date de sortie (actif par défaut). Absent des préférences d'avant le 29/11/2026. */
   releaseOrder?: boolean;
-  /** Panneau des chips de filtre ouvert. */
-  filtersOpen?: boolean;
   pageSize: number;
   currentPage: number;
 };
 
 export const charactersFiltersStorageAtom =
   atomWithStorage<PersistedCharactersFilters>("characters-filters", {
-    search: "",
     elementFilter: "all",
     weaponFilter: "all",
     campFilter: "all",
     sortMode: "name",
     releaseOrder: true,
-    filtersOpen: false,
     pageSize: 48,
     currentPage: 1,
   });
@@ -154,7 +158,6 @@ export const charactersFiltersStorageAtom =
 export type PersistedCosmeticsFilters = Record<
   string,
   {
-    search: string;
     subcategoryFilter: string;
     rarityFilter: string;
     obtainFilter: string;

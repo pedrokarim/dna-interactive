@@ -5,11 +5,8 @@ import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  ChevronDown,
   ChevronRight,
   Heart,
-  Search,
-  SlidersHorizontal,
   X,
   ZoomIn,
 } from "lucide-react";
@@ -35,13 +32,26 @@ import {
 } from "@/lib/store";
 import FilterChips from "@/components/list/FilterChips";
 import ViewModeToggle from "@/components/list/ViewModeToggle";
+import ListPagination from "@/components/list/ListPagination";
+import {
+  FavoritesCount,
+  FiltersToggleButton,
+  ListFilters,
+  ListSearchField,
+  ListSwitch,
+  ListToolbar,
+  ListToolbarRow,
+  TOOLBAR_SELECT_CLASS,
+  type ActiveFilter,
+} from "@/components/list/ListToolbar";
+import { useListFiltersOpen } from "@/components/list/useListFiltersOpen";
+import { useStorageReady } from "@/components/list/useStorageReady";
 import { useListViewMode } from "@/components/list/useListViewMode";
 import { DnaCharacterCard } from "@/components/dna/CharacterCard";
 import { DnaNewTab } from "@/components/dna/Badges";
 import { DnaCornerBrackets } from "@/components/dna/CornerBrackets";
 import { useDialogA11y } from "@/components/dna/useDialogA11y";
 import { cn } from "@/components/dna/cn";
-import { DnaSwitch } from "@/components/dna/Switch";
 import { compareByRelease, isCharacterRecent } from "@/lib/characters/new-releases";
 import type { ElementKey } from "@/components/dna/elements";
 
@@ -53,6 +63,7 @@ const SORT_MODE_VALUES = ["name", "element", "rarity", "default"] as const;
 const PAGE_SIZE_VALUES = [12, 24, 48] as const;
 // 48 : tous les persos tiennent sur une page, sans pagination.
 const DEFAULT_PAGE_SIZE = 48;
+const FILTER_PANEL_ID = "characters-filter-panel";
 
 const ELEMENT_COLORS: Record<string, { border: string; bg: string; text: string }> = {
   Fire: { border: "border-pyro/50", bg: "bg-pyro/15", text: "text-pyro" },
@@ -89,27 +100,6 @@ function isSortMode(value: string): value is SortMode {
 
 function isAllowedPageSize(value: number): value is (typeof PAGE_SIZE_VALUES)[number] {
   return PAGE_SIZE_VALUES.includes(value as (typeof PAGE_SIZE_VALUES)[number]);
-}
-
-function buildPaginationItems(currentPage: number, totalPages: number): Array<number | "..."> {
-  if (totalPages <= 7) {
-    return Array.from({ length: totalPages }, (_, index) => index + 1);
-  }
-  const items: Array<number | "..."> = [1];
-  let left = Math.max(2, currentPage - 1);
-  let right = Math.min(totalPages - 1, currentPage + 1);
-  if (currentPage <= 3) {
-    left = 2;
-    right = 4;
-  } else if (currentPage >= totalPages - 2) {
-    left = totalPages - 3;
-    right = totalPages - 1;
-  }
-  if (left > 2) items.push("...");
-  for (let page = left; page <= right; page += 1) items.push(page);
-  if (right < totalPages - 1) items.push("...");
-  items.push(totalPages);
-  return items;
 }
 
 function characterSearchText(
@@ -178,7 +168,7 @@ export default function CharactersGridClient({
     queryFilters.size !== null ||
     queryFilters.page !== null;
 
-  const search = queryFilters.q ?? (hasUrlFilters ? "" : persistedFilters.search ?? "");
+  const search = queryFilters.q ?? "";
   const elementFilter =
     queryFilters.element ?? (hasUrlFilters ? "all" : persistedFilters.elementFilter ?? "all");
   const weaponFilter =
@@ -198,10 +188,8 @@ export default function CharactersGridClient({
     queryFilters.size ??
     (hasUrlFilters || legacyPrefs ? DEFAULT_PAGE_SIZE : persistedFilters.pageSize ?? DEFAULT_PAGE_SIZE);
   const pageSize = isAllowedPageSize(rawPageSize) ? rawPageSize : DEFAULT_PAGE_SIZE;
-  // Panneau des chips (élément, arme, faction) : fermé par défaut, état retenu.
-  const filtersOpen = persistedFilters.filtersOpen ?? false;
-  const setFiltersOpen = (open: boolean) =>
-    setPersistedFilters((prev) => ({ ...prev, filtersOpen: open }));
+  const [filtersOpen, toggleFilters] = useListFiltersOpen("characters");
+  const storageReady = useStorageReady();
   const rawCurrentPage =
     queryFilters.page ?? (hasUrlFilters ? 1 : persistedFilters.currentPage ?? 1);
   const currentPage =
@@ -330,18 +318,13 @@ export default function CharactersGridClient({
 
   const totalPages = Math.max(1, Math.ceil(filteredCharacters.length / pageSize));
   const safeCurrentPage = Math.min(currentPage, totalPages);
-  const paginationItems = useMemo(
-    () => buildPaginationItems(safeCurrentPage, totalPages),
-    [safeCurrentPage, totalPages],
-  );
   const pageStart = (safeCurrentPage - 1) * pageSize;
   const pageEnd = pageStart + pageSize;
   const paginatedCharacters = filteredCharacters.slice(pageStart, pageEnd);
 
   useEffect(() => {
-    if (!hasUrlFilters && !persistedFilters) return;
+    if (!storageReady) return;
     const next = {
-      search,
       elementFilter,
       weaponFilter,
       campFilter,
@@ -352,7 +335,8 @@ export default function CharactersGridClient({
     };
     setPersistedFilters((prev) => {
       const isSame =
-        prev.search === next.search &&
+        !("search" in prev) &&
+        !("filtersOpen" in prev) &&
         prev.elementFilter === next.elementFilter &&
         prev.weaponFilter === next.weaponFilter &&
         prev.campFilter === next.campFilter &&
@@ -361,11 +345,11 @@ export default function CharactersGridClient({
         prev.pageSize === next.pageSize &&
         prev.currentPage === next.currentPage;
       if (isSame) return prev;
-      // `...prev` garde l'ouverture du panneau de filtres, réglée à part.
-      return { ...prev, ...next };
+      // Réécrit sans `...prev` : la recherche et l'ouverture du panneau,
+      // enregistrées ici avant le 29/11/2026, disparaissent du stockage.
+      return next;
     });
   }, [
-    search,
     elementFilter,
     weaponFilter,
     campFilter,
@@ -373,8 +357,7 @@ export default function CharactersGridClient({
     releaseOrder,
     pageSize,
     safeCurrentPage,
-    hasUrlFilters,
-    persistedFilters,
+    storageReady,
     setPersistedFilters,
   ]);
 
@@ -398,7 +381,7 @@ export default function CharactersGridClient({
   };
 
   // Filtres actifs, rappelés en étiquettes quand le panneau est fermé.
-  const activeFilters = [
+  const activeFilters: ActiveFilter[] = [
     elementFilter !== "all"
       ? {
           key: "element",
@@ -412,7 +395,7 @@ export default function CharactersGridClient({
     campFilter !== "all"
       ? { key: "camp", label: campFilter, clear: () => updateQueryFilters({ camp: "all", page: 1 }) }
       : null,
-  ].filter((f): f is { key: string; label: string; clear: () => void } => f !== null);
+  ].filter((f): f is ActiveFilter => f !== null);
 
   return (
     <div className="space-y-4 md:space-y-8">
@@ -441,153 +424,83 @@ export default function CharactersGridClient({
 
       {/* Barre d'outils : recherche, tri, affichage sur une ligne ; les chips
           (élément, arme, faction) se replient en dessous. */}
-      <section className="border border-line/20 bg-panel/55 p-3 shadow-[0_20px_45px_rgba(0,0,0,0.45)] backdrop-blur-sm md:p-4">
-        <div className="flex flex-wrap items-center gap-2 md:gap-3">
-          <label className="flex min-w-0 flex-1 basis-56 items-center gap-2 rounded-sm border border-white/10 bg-ink/60 px-3 py-2">
-            <Search className="h-4 w-4 shrink-0 text-gold/80" />
-            <input
-              value={search}
-              onChange={(event) => updateQueryFilters({ q: event.target.value, page: 1 })}
-              className="min-w-0 flex-1 text-ellipsis bg-transparent text-sm text-parch outline-none placeholder:text-muted-2"
-              placeholder={t('searchPlaceholder')}
-              aria-label={t('searchPlaceholder')}
-              title={t('searchPlaceholder')}
-            />
-          </label>
-
-          <label className="flex shrink-0 cursor-pointer items-center gap-2 rounded-sm border border-white/10 bg-ink/60 px-3 py-1.5 text-sm text-parch/85">
-            <DnaSwitch
-              checked={releaseOrder}
-              onChange={(value) => updateQueryFilters({ release: value, page: 1 })}
-              aria-label={t('sortByRelease')}
-            />
-            <span className="whitespace-nowrap">{t('sortByRelease')}</span>
-          </label>
-
+      <ListToolbar>
+        <ListToolbarRow>
+          <ListSearchField
+            value={search}
+            onChange={(value) => updateQueryFilters({ q: value, page: 1 })}
+            placeholder={t('searchPlaceholder')}
+          />
+          <ListSwitch
+            checked={releaseOrder}
+            onChange={(value) => updateQueryFilters({ release: value, page: 1 })}
+            label={t('sortByRelease')}
+          />
           <select
             value={sortMode}
             onChange={(event) => updateQueryFilters({ sort: event.target.value as SortMode, page: 1 })}
             aria-label={tc('sort')}
-            className="shrink-0 rounded-sm border border-white/10 bg-ink/60 px-2 py-2 text-sm text-parch"
+            className={TOOLBAR_SELECT_CLASS}
           >
             <option value="name">{t('sortName')}</option>
             <option value="element">{t('sortElement')}</option>
             <option value="rarity">{t('sortRarity')}</option>
           </select>
+          <FiltersToggleButton
+            open={filtersOpen}
+            onToggle={toggleFilters}
+            activeCount={activeFilters.length}
+            panelId={FILTER_PANEL_ID}
+          />
+          <ViewModeToggle
+            value={viewMode}
+            onChange={setViewMode}
+            labels={{
+              simplified: tc('viewSimplified'),
+              list: tc('viewList'),
+              detailed: tc('viewDetailed'),
+              group: tc('viewMode'),
+            }}
+          />
+          <FavoritesCount count={favoriteCount} />
+        </ListToolbarRow>
 
-          <button
-            type="button"
-            onClick={() => setFiltersOpen(!filtersOpen)}
-            aria-expanded={filtersOpen}
-            aria-controls="characters-filter-panel"
-            className={cn(
-              "inline-flex shrink-0 items-center gap-2 rounded-sm border px-3 py-2 text-sm transition-colors",
-              filtersOpen || activeFilters.length > 0
-                ? "border-gold/50 text-gold-bright"
-                : "border-white/10 text-parch/85 hover:border-gold/40 hover:text-parch",
-            )}
-          >
-            <SlidersHorizontal className="h-4 w-4" />
-            {tc('filters')}
-            {activeFilters.length > 0 ? (
-              <span className="grid h-5 min-w-5 place-items-center rounded-full bg-gold px-1 text-[0.7rem] font-semibold text-on-gold">
-                {activeFilters.length}
-              </span>
-            ) : null}
-            <ChevronDown className={cn("h-4 w-4 transition-transform", filtersOpen && "rotate-180")} />
-          </button>
-
-          <div className="flex shrink-0 items-center gap-2">
-            <ViewModeToggle
-              value={viewMode}
-              onChange={setViewMode}
-              labels={{
-                simplified: tc('viewSimplified'),
-                list: tc('viewList'),
-                detailed: tc('viewDetailed'),
-                group: tc('viewMode'),
-              }}
-            />
-            <span
-              className="inline-flex items-center gap-1.5 rounded-sm border border-crimson/40 bg-crimson/10 px-2.5 py-2 text-sm text-crimson-bright"
-              title={tc('favorites')}
-            >
-              <Heart className="h-4 w-4" />
-              <span className="tabular-nums">{favoriteCount}</span>
-              <span className="sr-only">{tc('favorites')}</span>
-            </span>
-          </div>
-        </div>
-
-        {/* Panneau fermé : les filtres actifs restent visibles et se retirent d'un clic. */}
-        {!filtersOpen && activeFilters.length > 0 ? (
-          <div className="mt-2 flex flex-wrap items-center gap-1.5">
-            {activeFilters.map((filter) => (
-              <button
-                key={filter.key}
-                type="button"
-                onClick={filter.clear}
-                className="inline-flex items-center gap-1 rounded-sm border border-gold/40 bg-gold/10 px-2 py-0.5 text-xs text-gold-bright transition-colors hover:border-gold"
-                aria-label={`${tc('remove')} ${filter.label}`}
-              >
-                {filter.label}
-                <X className="h-3 w-3" />
-              </button>
-            ))}
-            <button
-              type="button"
-              onClick={resetFilters}
-              className="px-1 text-xs text-muted underline-offset-2 hover:text-parch hover:underline"
-            >
-              {tc('resetFilters')}
-            </button>
-          </div>
-        ) : null}
-
-        {filtersOpen ? (
-          <div id="characters-filter-panel" className="mt-3 space-y-2 border-t border-white/10 pt-3">
-            <FilterChips
-              variant="inline"
-              label={t('filterElement')}
-              options={catalog.elements.map((el) => ({
-                value: el.key,
-                label: el.label,
-                iconSrc: ELEMENT_ICONS[el.key] ?? null,
-              }))}
-              value={elementFilter}
-              onChange={(value) => updateQueryFilters({ element: value, page: 1 })}
-              allLabel={tc('all')}
-            />
-            <FilterChips
-              variant="inline"
-              label={t('filterWeapon')}
-              options={catalog.weaponTypes.map((wt) => ({ value: wt, label: wt }))}
-              value={weaponFilter}
-              onChange={(value) => updateQueryFilters({ weapon: value, page: 1 })}
-              allLabel={tc('allFeminine')}
-            />
-            <FilterChips
-              variant="inline"
-              label={t('filterFaction')}
-              options={catalog.camps.map((c) => ({ value: c.key, label: c.key }))}
-              value={campFilter}
-              onChange={(value) => updateQueryFilters({ camp: value, page: 1 })}
-              allLabel={tc('allFeminine')}
-            />
-            {activeFilters.length > 0 ? (
-              <div className="flex justify-end">
-                <button
-                  type="button"
-                  onClick={resetFilters}
-                  className="rounded-sm border border-white/10 px-3 py-1 text-xs text-parch/85 transition-colors hover:border-gold/40 hover:text-parch"
-                >
-                  {tc('resetFilters')}
-                </button>
-              </div>
-            ) : null}
-          </div>
-        ) : null}
-      </section>
+        <ListFilters
+          panelId={FILTER_PANEL_ID}
+          open={filtersOpen}
+          activeFilters={activeFilters}
+          onReset={resetFilters}
+        >
+          <FilterChips
+            variant="inline"
+            label={t('filterElement')}
+            options={catalog.elements.map((el) => ({
+              value: el.key,
+              label: el.label,
+              iconSrc: ELEMENT_ICONS[el.key] ?? null,
+            }))}
+            value={elementFilter}
+            onChange={(value) => updateQueryFilters({ element: value, page: 1 })}
+            allLabel={tc('all')}
+          />
+          <FilterChips
+            variant="inline"
+            label={t('filterWeapon')}
+            options={catalog.weaponTypes.map((wt) => ({ value: wt, label: wt }))}
+            value={weaponFilter}
+            onChange={(value) => updateQueryFilters({ weapon: value, page: 1 })}
+            allLabel={tc('allFeminine')}
+          />
+          <FilterChips
+            variant="inline"
+            label={t('filterFaction')}
+            options={catalog.camps.map((c) => ({ value: c.key, label: c.key }))}
+            value={campFilter}
+            onChange={(value) => updateQueryFilters({ camp: value, page: 1 })}
+            allLabel={tc('allFeminine')}
+          />
+        </ListFilters>
+      </ListToolbar>
 
       {/* Grid */}
       {filteredCharacters.length === 0 ? (
@@ -970,106 +883,14 @@ export default function CharactersGridClient({
         )
       )}
 
-      {/* Pagination */}
-      {totalPages > 1 && (
-        <div className="flex flex-wrap items-center justify-center gap-3 rounded-sm border border-white/10 bg-panel/50 p-3 sm:justify-end">
-          <div className="flex flex-wrap items-center justify-end gap-3">
-            <div className="flex items-center gap-1">
-              <button
-                type="button"
-                onClick={() => updateQueryFilters({ page: 1 })}
-                disabled={safeCurrentPage === 1}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationFirst')}
-              >
-                {"<<"}
-              </button>
-              <button
-                type="button"
-                onClick={() =>
-                  updateQueryFilters({ page: Math.max(1, safeCurrentPage - 1) })
-                }
-                disabled={safeCurrentPage === 1}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationPrevious')}
-              >
-                {"<"}
-              </button>
-
-              {paginationItems.map((page, index) =>
-                page === "..." ? (
-                  <span
-                    key={`ellipsis-${index}`}
-                    className="px-1 text-xs text-muted-2"
-                    aria-hidden="true"
-                  >
-                    ...
-                  </span>
-                ) : (
-                  <button
-                    key={`page-${page}`}
-                    type="button"
-                    onClick={() => updateQueryFilters({ page })}
-                    className={`rounded-sm border px-2 py-1 text-xs transition-colors ${
-                      page === safeCurrentPage
-                        ? "border-gold/70 bg-gold/25 text-gold"
-                        : "border-white/10 text-parch hover:border-gold/40 hover:text-parch"
-                    }`}
-                    aria-label={tc('paginationGoTo', { page })}
-                    aria-current={page === safeCurrentPage ? "page" : undefined}
-                  >
-                    {page}
-                  </button>
-                ),
-              )}
-
-              <button
-                type="button"
-                onClick={() =>
-                  updateQueryFilters({
-                    page: Math.min(totalPages, safeCurrentPage + 1),
-                  })
-                }
-                disabled={safeCurrentPage === totalPages}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationNext')}
-              >
-                {">"}
-              </button>
-              <button
-                type="button"
-                onClick={() => updateQueryFilters({ page: totalPages })}
-                disabled={safeCurrentPage === totalPages}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationLast')}
-              >
-                {">>"}
-              </button>
-            </div>
-
-            <div className="flex items-center gap-2">
-              <span className="text-xs uppercase tracking-[0.18em] text-muted">
-                {tc("perPage")}
-              </span>
-              <select
-                value={pageSize}
-                onChange={(event) =>
-                  updateQueryFilters({
-                    size: Number(event.target.value),
-                    page: 1,
-                  })
-                }
-                aria-label={tc("perPage")}
-                className="rounded-sm border border-white/10 bg-panel px-2 py-1 text-xs text-parch"
-              >
-                <option value={12}>12</option>
-                <option value={24}>24</option>
-                <option value={48}>48</option>
-              </select>
-            </div>
-          </div>
-        </div>
-      )}
+      <ListPagination
+        currentPage={safeCurrentPage}
+        totalPages={totalPages}
+        pageSize={pageSize}
+        pageSizes={PAGE_SIZE_VALUES}
+        onPage={(page) => updateQueryFilters({ page })}
+        onPageSize={(size) => updateQueryFilters({ size, page: 1 })}
+      />
 
       {/* Portrait preview modal */}
       {previewPortrait && (

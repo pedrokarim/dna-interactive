@@ -42,6 +42,24 @@ import {
 } from "@/lib/store";
 import FilterChips from "@/components/list/FilterChips";
 import ViewModeToggle from "@/components/list/ViewModeToggle";
+import ListPagination from "@/components/list/ListPagination";
+import LanguageFilterRow from "@/components/list/LanguageFilterRow";
+import { INLINE_CHIP_CLASS } from "@/components/list/FilterChips";
+import {
+  FavoritesCount,
+  FilterRow,
+  FiltersToggleButton,
+  ListFilters,
+  ListSearchField,
+  ListToolbar,
+  ListToolbarRow,
+  TOOLBAR_SELECT_CLASS,
+  ToolbarLink,
+  type ActiveFilter,
+} from "@/components/list/ListToolbar";
+import { useListFiltersOpen } from "@/components/list/useListFiltersOpen";
+import { useStorageReady } from "@/components/list/useStorageReady";
+import { DnaChip } from "@/components/dna/Chip";
 import { useListViewMode } from "@/components/list/useListViewMode";
 import { DnaPanel } from "@/components/dna/Panel";
 import { DnaCornerBrackets } from "@/components/dna/CornerBrackets";
@@ -60,6 +78,7 @@ const NEW_FILTER_VALUES = ["all", "newOnly"] as const;
 const CALAMITY_FILTER_VALUES = ["all", "calamityOnly"] as const;
 const SORT_MODE_VALUES = ["id", "rarityAsc", "rarityDesc"] as const;
 const PAGE_SIZE_VALUES = [12, 24, 48, 96] as const;
+const FILTER_PANEL_ID = "items-filter-panel";
 
 type ItemsGridClientProps = {
   category: ItemCategory;
@@ -141,39 +160,6 @@ function sameStringArray(a: string[] | undefined, b: string[]): boolean {
   return true;
 }
 
-function buildPaginationItems(currentPage: number, totalPages: number): Array<number | "..."> {
-  if (totalPages <= 7) {
-    return Array.from({ length: totalPages }, (_, index) => index + 1);
-  }
-
-  const items: Array<number | "..."> = [1];
-  let left = Math.max(2, currentPage - 1);
-  let right = Math.min(totalPages - 1, currentPage + 1);
-
-  if (currentPage <= 3) {
-    left = 2;
-    right = 4;
-  } else if (currentPage >= totalPages - 2) {
-    left = totalPages - 3;
-    right = totalPages - 1;
-  }
-
-  if (left > 2) {
-    items.push("...");
-  }
-
-  for (let page = left; page <= right; page += 1) {
-    items.push(page);
-  }
-
-  if (right < totalPages - 1) {
-    items.push("...");
-  }
-
-  items.push(totalPages);
-  return items;
-}
-
 function formatElementKeyFallback(key: string): string {
   return key
     .replace(/^UI_Attr_/, "")
@@ -250,6 +236,8 @@ export default function ItemsGridClient({
     `items:${category.id}`,
     isModsCategory ? "detailed" : "simplified",
   );
+  const [filtersOpen, toggleFilters] = useListFiltersOpen(`items:${category.id}`);
+  const storageReady = useStorageReady();
 
   const locale = useLocale();
   const gameLang = toGameDataLangCode(toLocale(locale));
@@ -292,7 +280,7 @@ export default function ItemsGridClient({
     queryFilters.size !== null ||
     queryFilters.page !== null;
 
-  const search = queryFilters.q ?? (hasUrlFilters ? "" : persisted?.search ?? "");
+  const search = queryFilters.q ?? "";
   const selectedLanguages = normalizeLanguageCodes(
     queryFilters.langs ??
       (hasUrlFilters ? defaultLanguages : persisted?.selectedLanguages ?? defaultLanguages),
@@ -579,9 +567,6 @@ export default function ItemsGridClient({
     favoritesOnly,
   ]);
 
-  const unselectedLanguages = category.availableLanguages.filter(
-    (code) => !selectedLanguages.includes(code),
-  );
 
   // Comme pour les personnages : le terme saisi reste dans le navigateur.
   useFilterAnalytics(
@@ -600,21 +585,16 @@ export default function ItemsGridClient({
 
   const totalPages = Math.max(1, Math.ceil(filteredItems.length / pageSize));
   const safeCurrentPage = Math.min(currentPage, totalPages);
-  const paginationItems = useMemo(
-    () => buildPaginationItems(safeCurrentPage, totalPages),
-    [safeCurrentPage, totalPages],
-  );
   const pageStart = (safeCurrentPage - 1) * pageSize;
   const pageEnd = pageStart + pageSize;
   const paginatedItems = filteredItems.slice(pageStart, pageEnd);
 
   useEffect(() => {
-    if (!hasUrlFilters && !persisted) {
+    if (!storageReady || (!hasUrlFilters && !persisted)) {
       return;
     }
 
     const next = {
-      search,
       selectedLanguages,
       rarityFilter,
       polarityFilter,
@@ -632,9 +612,11 @@ export default function ItemsGridClient({
 
     setPersistedItemsFilters((prev) => {
       const previous = prev[category.id];
+      // `search` : reste des préférences d'avant le 29/11/2026, on réécrit pour l'effacer.
       const isSame =
-        previous?.search === next.search &&
-        previous?.rarityFilter === next.rarityFilter &&
+        previous !== undefined &&
+        !("search" in previous) &&
+        previous.rarityFilter === next.rarityFilter &&
         previous?.polarityFilter === next.polarityFilter &&
         previous?.itemTypeFilter === next.itemTypeFilter &&
         previous?.itemSubTypeFilter === next.itemSubTypeFilter &&
@@ -658,7 +640,6 @@ export default function ItemsGridClient({
       };
     });
   }, [
-    search,
     selectedLanguages,
     rarityFilter,
     polarityFilter,
@@ -672,6 +653,7 @@ export default function ItemsGridClient({
     sortMode,
     pageSize,
     safeCurrentPage,
+    storageReady,
     hasUrlFilters,
     persisted,
     category.id,
@@ -721,12 +703,57 @@ export default function ItemsGridClient({
     });
   };
 
+  // Armes : « Type » (Melee/Ranged, non traduit) redit la compatibilité, traduite ; on ne garde qu’elle.
+  const showTypeRow = itemTypeOptions.length > 1 && !(isWeaponsCategory && compatOptions.length > 1);
+
+  const compatLabel = (value: string) =>
+    MOD_COMPAT_LABEL_KEYS[value] ? t(MOD_COMPAT_LABEL_KEYS[value]) : value;
+
+  // Filtres actifs, rappelés en étiquettes quand le panneau est fermé.
+  const activeFilters: ActiveFilter[] = [
+    isWeaponsCategory && calamityFilter === "calamityOnly"
+      ? { key: "calamity", label: t("calamityWeapons"), clear: () => updateQueryFilters({ calamity: "all", page: 1 }) }
+      : null,
+    newFilter === "newOnly"
+      ? { key: "new", label: t("newOnly"), clear: () => updateQueryFilters({ new: "all", page: 1 }) }
+      : null,
+    rarityFilter !== "all"
+      ? { key: "rarity", label: `${tc("rarity")} ${rarityFilter}`, clear: () => updateQueryFilters({ rarity: "all", page: 1 }) }
+      : null,
+    polarityFilter !== "all"
+      ? { key: "polarity", label: `${tc("polarity")} ${polarityFilter}`, clear: () => updateQueryFilters({ polarity: "all", page: 1 }) }
+      : null,
+    compatFilter !== "all"
+      ? { key: "compat", label: compatLabel(compatFilter), clear: () => updateQueryFilters({ compat: "all", page: 1 }) }
+      : null,
+    seriesFilter !== "all"
+      ? { key: "series", label: seriesLabel(seriesFilter), clear: () => updateQueryFilters({ series: "all", page: 1 }) }
+      : null,
+    itemTypeFilter !== "all"
+      ? { key: "itype", label: itemTypeFilter, clear: () => updateQueryFilters({ itype: "all", page: 1 }) }
+      : null,
+    itemSubTypeFilter !== "all"
+      ? {
+          key: "isub",
+          label:
+            itemSubTypeOptions.find((option) => option.value === normalizeItemSubTypeFilter(itemSubTypeFilter))?.label ??
+            itemSubTypeFilter,
+          clear: () => updateQueryFilters({ isub: "all", page: 1 }),
+        }
+      : null,
+    archiveFilter !== "all"
+      ? { key: "archive", label: tc(archiveFilter), clear: () => updateQueryFilters({ archive: "all", page: 1 }) }
+      : null,
+  ].filter((f): f is ActiveFilter => f !== null);
+
   return (
     <div className="space-y-4 md:space-y-8">
       {/* En-tête : eyebrow mono, titre, compteur entre équerres */}
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="min-w-0">
-          <DnaPageMark>{favoritesOnly ? tc('favorites') : t('categoryLabel')}</DnaPageMark>
+          <Link href="/items" className="inline-flex transition-opacity hover:opacity-80">
+            <DnaPageMark>{favoritesOnly ? tc('favorites') : t('categoryLabel')}</DnaPageMark>
+          </Link>
           <h1 className="mt-1 font-display text-4xl font-semibold text-parch md:text-5xl">
             {favoritesOnly ? `${tc("favorites")} – ${category.title}` : category.title}
           </h1>
@@ -768,147 +795,115 @@ export default function ItemsGridClient({
         </div>
       </div>
 
-      <DnaPanel className="p-4 md:p-6 shadow-[0_20px_45px_rgba(0,0,0,0.45)]">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <p className="text-sm text-muted">
-            {favoritesOnly
-              ? t('favoritesCount', { count: filteredItems.length, total: categoryFavoriteCount })
-              : t('itemsCount', { filtered: filteredItems.length, total: items.length })}
-          </p>
-          <div className="flex flex-wrap items-center gap-3">
-            <ViewModeToggle
-              value={viewMode}
-              onChange={setViewMode}
-              labels={{
-                simplified: tc('viewSimplified'),
-                list: tc('viewList'),
-                detailed: tc('viewDetailed'),
-                group: tc('viewMode'),
-              }}
-            />
-            <Link
-              href="/items"
-              className="rounded-sm border border-white/10 px-4 py-2 text-sm text-parch transition-colors hover:border-gold/40 hover:text-parch"
-            >
-              {tc('backToCategories')}
-            </Link>
-            {favoritesOnly ? (
-              <Link
-                href={`/items/${category.slug}`}
-                className="rounded-sm border border-white/10 px-4 py-2 text-sm text-parch transition-colors hover:border-gold/40 hover:text-parch"
-              >
-                {tc('backToList')}
-              </Link>
-            ) : (
-              <Link
-                href="/items/favoris"
-                className="inline-flex items-center gap-2 rounded-sm border border-crimson/40 bg-crimson/10 px-4 py-2 text-sm text-crimson-bright transition-colors hover:bg-crimson/20"
-              >
-                <Heart className="h-4 w-4" />
-                {t('favoritesLabel', { count: categoryFavoriteCount })}
-              </Link>
-            )}
-          </div>
-        </div>
-
-        <div className="mt-4 md:mt-6 grid gap-3 md:gap-4 lg:grid-cols-2">
-          <label className="flex items-center gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2">
-            <GlyphIcons.search className="h-4 w-4 text-gold/80" />
-            <input
-              value={search}
-              onChange={(event) => {
-                const value = event.target.value;
-                updateQueryFilters({ q: value, page: 1 });
-              }}
-              className="w-full bg-transparent text-sm text-parch outline-none placeholder:text-muted-2"
-              placeholder={
-                isModsCategory
-                  ? t('searchModsPlaceholder')
-                  : t('searchDefaultPlaceholder')
-              }
-            />
-          </label>
-
-          <div className="rounded-sm border border-white/10 bg-ink/60 p-3">
-            <div className="mb-2 flex items-center gap-2 font-caps text-[0.62rem] uppercase tracking-[0.25em] text-muted">
-              <GlyphIcons.language className="h-4 w-4 text-gold/80" />
-              {tc('displayedLanguages')}
-            </div>
-            <div className="flex flex-wrap items-center gap-2">
-              {selectedLanguages.map((code) => (
-                <span
-                  key={code}
-                  className="inline-flex items-center gap-2 rounded-sm border border-gold/35 bg-gold/10 px-3 py-1 text-xs text-gold"
-                >
-                  {getLanguageLabel(code)}
-                  {selectedLanguages.length > 1 && (
-                    <button
-                      type="button"
-                      onClick={() => removeLanguage(code)}
-                      className="rounded-full p-0.5 text-gold/80 transition-colors hover:bg-gold/20 hover:text-parch"
-                      aria-label={`Supprimer la langue ${code}`}
-                    >
-                      <X className="h-3 w-3" />
-                    </button>
-                  )}
-                </span>
-              ))}
-              <select
-                value=""
-                onChange={(event) => addLanguage(event.target.value)}
-                aria-label={tc('addLanguage')}
-                className="rounded-sm border border-white/10 bg-panel px-2 py-1 text-xs text-parch outline-none"
-              >
-                <option value="">{tc('addLanguage')}</option>
-                {unselectedLanguages.map((code) => (
-                  <option key={code} value={code}>
-                    {getLanguageLabel(code)}
-                  </option>
-                ))}
-              </select>
-            </div>
-          </div>
-        </div>
-
-        {isModsCategory ? (
-        <div className="mt-3 md:mt-4 grid gap-2 md:gap-3 grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
-          {rarityOptions.length > 0 && (
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 flex items-center gap-2 text-xs text-muted">
-                <GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />
-                {tc('rarity')}
-              </div>
-              <select
-                value={rarityFilter}
-                onChange={(event) => {
-                  updateQueryFilters({ rarity: event.target.value, page: 1 });
-                }}
-                aria-label={tc('rarity')}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-              >
-                <option value="all">{tc('allFeminine')}</option>
-                {rarityOptions.map((value) => (
-                  <option key={value} value={value}>
-                    {value}
-                  </option>
-                ))}
-              </select>
-            </div>
+      {/* Barre d'outils : recherche, tri, affichage ; filtres et langues repliés en dessous. */}
+      <ListToolbar>
+        <ListToolbarRow>
+          <ListSearchField
+            value={search}
+            onChange={(value) => updateQueryFilters({ q: value, page: 1 })}
+            placeholder={isModsCategory ? t('searchModsPlaceholder') : t('searchDefaultPlaceholder')}
+          />
+          <select
+            value={sortMode}
+            onChange={(event) => updateQueryFilters({ sort: event.target.value as SortMode, page: 1 })}
+            aria-label={tc('sort')}
+            className={TOOLBAR_SELECT_CLASS}
+          >
+            <option value="id">{t('sortById')}</option>
+            <option value="rarityAsc">{t('sortRarityAsc')}</option>
+            <option value="rarityDesc">{t('sortRarityDesc')}</option>
+          </select>
+          <FiltersToggleButton
+            open={filtersOpen}
+            onToggle={toggleFilters}
+            activeCount={activeFilters.length}
+            panelId={FILTER_PANEL_ID}
+          />
+          <ViewModeToggle
+            value={viewMode}
+            onChange={setViewMode}
+            labels={{
+              simplified: tc('viewSimplified'),
+              list: tc('viewList'),
+              detailed: tc('viewDetailed'),
+              group: tc('viewMode'),
+            }}
+          />
+          {favoritesOnly ? (
+            <ToolbarLink href={`/items/${category.slug}`}>{tc('backToList')}</ToolbarLink>
+          ) : (
+            <FavoritesCount count={categoryFavoriteCount} href="/items/favoris" />
           )}
+        </ListToolbarRow>
 
-          {seriesOptions.length > 0 && (
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 flex items-center gap-2 text-xs text-muted">
-                <GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />
-                {tc("series")}
-              </div>
+        <ListFilters
+          panelId={FILTER_PANEL_ID}
+          open={filtersOpen}
+          activeFilters={activeFilters}
+          onReset={resetFilters}
+        >
+          <FilterRow label={tc('show')}>
+            {isWeaponsCategory ? (
+              <DnaChip
+                selected={calamityFilter === "calamityOnly"}
+                onClick={() =>
+                  updateQueryFilters({ calamity: calamityFilter === "calamityOnly" ? "all" : "calamityOnly", page: 1 })
+                }
+                className={INLINE_CHIP_CLASS}
+              >
+                <Flame className="h-3.5 w-3.5" />
+                {t('calamityWeapons')}
+              </DnaChip>
+            ) : null}
+            <DnaChip
+              selected={newFilter === "newOnly"}
+              onClick={() => updateQueryFilters({ new: newFilter === "newOnly" ? "all" : "newOnly", page: 1 })}
+              className={INLINE_CHIP_CLASS}
+            >
+              {t('newOnly')}
+            </DnaChip>
+          </FilterRow>
+          {rarityOptions.length > 1 ? (
+            <FilterChips
+              variant="inline"
+              label={tc('rarity')}
+              options={rarityOptions.map((value) => ({ value: String(value), label: String(value) }))}
+              value={rarityFilter}
+              onChange={(value) => updateQueryFilters({ rarity: value, page: 1 })}
+              allLabel={tc('allFeminine')}
+            />
+          ) : null}
+          {polarityOptions.length > 1 ? (
+            <FilterChips
+              variant="inline"
+              label={tc('polarity')}
+              options={polarityOptions.map((value) => ({
+                value: String(value),
+                label: String(value),
+                iconSrc: value >= 1 && value <= 4 ? `/assets/items/mods/T_Armory_Polarity0${value}.png` : null,
+              }))}
+              value={polarityFilter}
+              onChange={(value) => updateQueryFilters({ polarity: value, page: 1 })}
+              allLabel={tc('allFeminine')}
+            />
+          ) : null}
+          {compatOptions.length > 1 ? (
+            <FilterChips
+              variant="inline"
+              label={tc('compatibility')}
+              options={compatOptions.map((value) => ({ value, label: compatLabel(value) }))}
+              value={compatFilter}
+              onChange={(value) => updateQueryFilters({ compat: value, page: 1 })}
+              allLabel={tc('all')}
+            />
+          ) : null}
+          {seriesOptions.length > 1 ? (
+            <FilterRow label={tc('series')}>
               <select
                 value={seriesFilter}
-                onChange={(event) => {
-                  updateQueryFilters({ series: event.target.value, page: 1 });
-                }}
-                aria-label={tc("series")}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
+                onChange={(event) => updateQueryFilters({ series: event.target.value, page: 1 })}
+                aria-label={tc('series')}
+                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1 text-sm text-parch sm:w-64"
               >
                 <option value="all">{tc('allFeminine')}</option>
                 {seriesOptions.map((value) => (
@@ -917,292 +912,49 @@ export default function ItemsGridClient({
                   </option>
                 ))}
               </select>
-            </div>
-          )}
-
-          {compatOptions.length > 0 && (
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 flex items-center gap-2 text-xs text-muted">
-                <GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />
-                {tc("compatibility")}
-              </div>
-              <select
-                value={compatFilter}
-                onChange={(event) => {
-                  updateQueryFilters({ compat: event.target.value, page: 1 });
-                }}
-                aria-label={tc("compatibility")}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-              >
-                <option value="all">{tc('all')}</option>
-                {compatOptions.map((value) => (
-                  <option key={value} value={value}>
-                    {MOD_COMPAT_LABEL_KEYS[value] ? t(MOD_COMPAT_LABEL_KEYS[value]) : value}
-                  </option>
-                ))}
-              </select>
-            </div>
-          )}
-
-          {polarityOptions.length > 0 && (
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 flex items-center gap-2 text-xs text-muted">
-                <GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />
-                {tc('polarity')}
-              </div>
-              <select
-                value={polarityFilter}
-                onChange={(event) => {
-                  updateQueryFilters({ polarity: event.target.value, page: 1 });
-                }}
-                aria-label={tc('polarity')}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-              >
-                <option value="all">{tc('allFeminine')}</option>
-                {polarityOptions.map((value) => (
-                  <option key={value} value={value}>
-                    {value}
-                  </option>
-                ))}
-              </select>
-            </div>
-          )}
-
-          {hasArchiveData && (
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 text-xs text-muted">{tc('archive')}</div>
-              <select
-                value={archiveFilter}
-                onChange={(event) => {
-                  updateQueryFilters({
-                    archive: event.target.value as ArchiveFilter,
-                    page: 1,
-                  });
-                }}
-                aria-label={tc('archive')}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-              >
-                <option value="all">{tc('allFeminine')}</option>
-                <option value="withArchive">{tc('withArchive')}</option>
-                <option value="withoutArchive">{tc('withoutArchive')}</option>
-              </select>
-            </div>
-          )}
-
-          <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-            <div className="mb-1 text-xs text-muted">{t('newBadge')}</div>
-            <select
-              value={newFilter}
-              onChange={(event) => {
-                updateQueryFilters({
-                  new: event.target.value as NewFilter,
-                  page: 1,
-                });
-              }}
-              aria-label={t('newBadge')}
-              className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-            >
-              <option value="all">{tc('all')}</option>
-              <option value="newOnly">{t('newOnly')}</option>
-            </select>
-          </div>
-
-          {itemTypeOptions.length > 0 && (
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 text-xs text-muted">{tc('type')}</div>
-              <select
-                value={itemTypeFilter}
-                onChange={(event) => {
-                  updateQueryFilters({ itype: event.target.value, page: 1 });
-                }}
-                aria-label={tc('type')}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-              >
-                <option value="all">{tc('all')}</option>
-                {itemTypeOptions.map((value) => (
-                  <option key={value} value={value}>
-                    {value}
-                  </option>
-                ))}
-              </select>
-            </div>
-          )}
-
-          {itemSubTypeOptions.length > 0 && (
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 text-xs text-muted">{tc('subType')}</div>
-              <select
-                value={normalizeItemSubTypeFilter(itemSubTypeFilter)}
-                onChange={(event) => {
-                  updateQueryFilters({ isub: event.target.value, page: 1 });
-                }}
-                aria-label={tc('subType')}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-              >
-                <option value="all">{tc('all')}</option>
-                {itemSubTypeOptions.map(({ value, label }) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </div>
-          )}
-
-          <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-            <div className="mb-1 text-xs text-muted">{tc('sort')}</div>
-            <select
-              value={sortMode}
-              onChange={(event) => {
-                updateQueryFilters({
-                  sort: event.target.value as SortMode,
-                  page: 1,
-                });
-              }}
-              aria-label={tc('sort')}
-              className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-            >
-              <option value="id">{t('sortById')}</option>
-              <option value="rarityAsc">{t('sortRarityAsc')}</option>
-              <option value="rarityDesc">{t('sortRarityDesc')}</option>
-            </select>
-          </div>
-        </div>
-        ) : (
-        <div className="mt-3 md:mt-4 space-y-2 md:space-y-3">
-          {isWeaponsCategory ? (
-            <button
-              type="button"
-              onClick={() =>
-                updateQueryFilters({
-                  calamity: calamityFilter === "calamityOnly" ? "all" : "calamityOnly",
-                  page: 1,
-                })
-              }
-              aria-pressed={calamityFilter === "calamityOnly"}
-              className={`inline-flex items-center gap-2.5 rounded-sm border px-3 py-2 text-sm transition-colors ${
-                calamityFilter === "calamityOnly"
-                  ? "border-crimson-bright/55 bg-crimson/15 text-crimson-bright"
-                  : "border-white/10 bg-ink/60 text-parch/85 hover:border-crimson-bright/40 hover:text-crimson-bright"
-              }`}
-            >
-              <span
-                aria-hidden
-                className={`grid h-4 w-4 place-items-center rounded-[3px] border ${
-                  calamityFilter === "calamityOnly"
-                    ? "border-crimson-bright bg-crimson-bright/80"
-                    : "border-white/25"
-                }`}
-              >
-                {calamityFilter === "calamityOnly" ? <X className="h-3 w-3 text-ink" /> : null}
-              </span>
-              <Flame className="h-4 w-4" />
-              {t("calamityOnly")}
-            </button>
+            </FilterRow>
           ) : null}
-          {rarityOptions.length > 0 ? (
+          {showTypeRow ? (
             <FilterChips
-              label={tc('rarity')}
-              icon={<GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />}
-              options={rarityOptions.map((value) => ({ value: String(value), label: String(value) }))}
-              value={rarityFilter}
-              onChange={(value) => updateQueryFilters({ rarity: value, page: 1 })}
-              allLabel={tc('allFeminine')}
-            />
-          ) : null}
-          {polarityOptions.length > 0 ? (
-            <FilterChips
-              label={tc('polarity')}
-              icon={<GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />}
-              options={polarityOptions.map((value) => ({
-                value: String(value),
-                label: String(value),
-                iconSrc:
-                  value >= 1 && value <= 4
-                    ? `/assets/items/mods/T_Armory_Polarity0${value}.png`
-                    : null,
-              }))}
-              value={polarityFilter}
-              onChange={(value) => updateQueryFilters({ polarity: value, page: 1 })}
-              allLabel={tc('allFeminine')}
-            />
-          ) : null}
-          {itemTypeOptions.length > 0 ? (
-            <FilterChips
+              variant="inline"
               label={tc('type')}
-              icon={<GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />}
               options={itemTypeOptions.map((value) => ({ value, label: value }))}
               value={itemTypeFilter}
               onChange={(value) => updateQueryFilters({ itype: value, page: 1 })}
               allLabel={tc('all')}
             />
           ) : null}
-          {itemSubTypeOptions.length > 0 ? (
+          {itemSubTypeOptions.length > 1 ? (
             <FilterChips
+              variant="inline"
               label={tc('subType')}
-              icon={<GlyphIcons.filter className="h-3.5 w-3.5 text-gold/80" />}
               options={itemSubTypeOptions}
               value={normalizeItemSubTypeFilter(itemSubTypeFilter)}
               onChange={(value) => updateQueryFilters({ isub: value, page: 1 })}
               allLabel={tc('all')}
             />
           ) : null}
-          <div className="grid gap-2 md:gap-3 sm:grid-cols-2">
-            {hasArchiveData ? (
-              <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-                <div className="mb-1 text-xs text-muted">{tc('archive')}</div>
-                <select
-                  value={archiveFilter}
-                  onChange={(event) => {
-                    updateQueryFilters({
-                      archive: event.target.value as ArchiveFilter,
-                      page: 1,
-                    });
-                  }}
-                  aria-label={tc('archive')}
-                  className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-                >
-                  <option value="all">{tc('allFeminine')}</option>
-                  <option value="withArchive">{tc('withArchive')}</option>
-                  <option value="withoutArchive">{tc('withoutArchive')}</option>
-                </select>
-              </div>
-            ) : null}
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2">
-              <div className="mb-1 text-xs text-muted">{tc('sort')}</div>
-              <select
-                value={sortMode}
-                onChange={(event) => {
-                  updateQueryFilters({
-                    sort: event.target.value as SortMode,
-                    page: 1,
-                  });
-                }}
-                aria-label={tc('sort')}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-              >
-                <option value="id">{t('sortById')}</option>
-                <option value="rarityAsc">{t('sortRarityAsc')}</option>
-                <option value="rarityDesc">{t('sortRarityDesc')}</option>
-              </select>
-            </div>
-          </div>
-        </div>
-        )}
-
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2 text-sm text-parch/85">
-          <p>
-            {tc('displayRange', { start: filteredItems.length === 0 ? 0 : pageStart + 1, end: Math.min(pageEnd, filteredItems.length), total: filteredItems.length })}
-          </p>
-          <button
-            type="button"
-            onClick={resetFilters}
-            className="rounded-sm border border-white/10 px-3 py-1 text-xs text-parch/85 transition-colors hover:border-gold/40 hover:text-parch"
-          >
-            {tc('resetFilters')}
-          </button>
-        </div>
-      </DnaPanel>
+          {hasArchiveData ? (
+            <FilterChips
+              variant="inline"
+              label={tc('archive')}
+              options={[
+                { value: "withArchive", label: tc('withArchive') },
+                { value: "withoutArchive", label: tc('withoutArchive') },
+              ]}
+              value={archiveFilter}
+              onChange={(value) => updateQueryFilters({ archive: value as ArchiveFilter, page: 1 })}
+              allLabel={tc('allFeminine')}
+            />
+          ) : null}
+          <LanguageFilterRow
+            selected={selectedLanguages}
+            available={category.availableLanguages}
+            onAdd={addLanguage}
+            onRemove={removeLanguage}
+          />
+        </ListFilters>
+      </ListToolbar>
 
       {filteredItems.length === 0 ? (
         <DnaPanel className="p-6 md:p-10 text-center">
@@ -1698,108 +1450,14 @@ export default function ItemsGridClient({
         </section>
       )}
 
-      {filteredItems.length > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-panel/50 p-3">
-          <p className="text-sm text-parch/85">
-            {tc('displayRange', { start: filteredItems.length === 0 ? 0 : pageStart + 1, end: Math.min(pageEnd, filteredItems.length), total: filteredItems.length })}
-          </p>
-
-          <div className="flex flex-wrap items-center justify-end gap-3">
-            <div className="flex items-center gap-1">
-              <button
-                type="button"
-                onClick={() => updateQueryFilters({ page: 1 })}
-                disabled={safeCurrentPage === 1}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationFirst')}
-              >
-                {"<<"}
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  const nextPage = Math.max(1, safeCurrentPage - 1);
-                  updateQueryFilters({ page: nextPage });
-                }}
-                disabled={safeCurrentPage === 1}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationPrevious')}
-              >
-                {"<"}
-              </button>
-
-              {paginationItems.map((page, index) =>
-                page === "..." ? (
-                  <span
-                    key={`ellipsis-${index}`}
-                    className="px-1 text-xs text-muted-2"
-                    aria-hidden="true"
-                  >
-                    ...
-                  </span>
-                ) : (
-                  <button
-                    key={`page-${page}`}
-                    type="button"
-                    onClick={() => updateQueryFilters({ page })}
-                    className={`rounded-sm border px-2 py-1 text-xs transition-colors ${
-                      page === safeCurrentPage
-                        ? "border-gold/70 bg-gold/25 text-gold"
-                        : "border-white/10 text-parch hover:border-gold/40 hover:text-parch"
-                    }`}
-                    aria-label={tc('paginationGoTo', { page })}
-                    aria-current={page === safeCurrentPage ? "page" : undefined}
-                  >
-                    {page}
-                  </button>
-                ),
-              )}
-
-              <button
-                type="button"
-                onClick={() => {
-                  const nextPage = Math.min(totalPages, safeCurrentPage + 1);
-                  updateQueryFilters({ page: nextPage });
-                }}
-                disabled={safeCurrentPage === totalPages}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationNext')}
-              >
-                {">"}
-              </button>
-              <button
-                type="button"
-                onClick={() => updateQueryFilters({ page: totalPages })}
-                disabled={safeCurrentPage === totalPages}
-                className="rounded-sm border border-white/10 px-2 py-1 text-xs text-parch transition-colors hover:border-gold/40 hover:text-parch disabled:cursor-not-allowed disabled:opacity-50"
-                aria-label={tc('paginationLast')}
-              >
-                {">>"}
-              </button>
-            </div>
-
-            <div className="flex items-center gap-2">
-              <span className="text-xs uppercase tracking-[0.18em] text-muted">{tc("perPage")}</span>
-              <select
-                value={pageSize}
-                onChange={(event) => {
-                  updateQueryFilters({
-                    size: Number(event.target.value),
-                    page: 1,
-                  });
-                }}
-                aria-label={tc("perPage")}
-                className="rounded-sm border border-white/10 bg-panel px-2 py-1 text-xs text-parch"
-              >
-                <option value={12}>12</option>
-                <option value={24}>24</option>
-                <option value={48}>48</option>
-                <option value={96}>96</option>
-              </select>
-            </div>
-          </div>
-        </div>
-      )}
+      <ListPagination
+        currentPage={safeCurrentPage}
+        totalPages={totalPages}
+        pageSize={pageSize}
+        pageSizes={PAGE_SIZE_VALUES}
+        onPage={(page) => updateQueryFilters({ page })}
+        onPageSize={(size) => updateQueryFilters({ size, page: 1 })}
+      />
 
       {previewIcon && (
         <div

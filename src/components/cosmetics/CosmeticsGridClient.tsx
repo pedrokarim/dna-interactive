@@ -4,7 +4,7 @@ import { DnaPageMark } from "@/components/dna/PageMark";
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo } from "react";
-import { ChevronRight, EyeOff, Heart, Palette, Search, SlidersHorizontal, Users } from "lucide-react";
+import { ChevronRight, EyeOff, Heart, Palette, Users } from "lucide-react";
 import { useAtom } from "jotai";
 import { parseAsInteger, parseAsString, parseAsStringLiteral, useQueryStates } from "nuqs";
 import type { CosmeticCharacterRef, CosmeticSummary } from "@/lib/cosmetics/catalog";
@@ -23,12 +23,26 @@ import { DnaStars } from "@/components/dna/RarityStars";
 import { rarityAttr, toRarityLevel } from "@/components/dna/rarity";
 import { cn } from "@/components/dna/cn";
 import { useFilterAnalytics } from "@/lib/use-filter-analytics";
-import CosmeticsPagination from "./CosmeticsPagination";
+import ListPagination from "@/components/list/ListPagination";
+import {
+  FavoritesCount,
+  FilterRow,
+  FiltersToggleButton,
+  ListFilters,
+  ListSearchField,
+  ListToolbar,
+  ListToolbarRow,
+  TOOLBAR_SELECT_CLASS,
+  type ActiveFilter,
+} from "@/components/list/ListToolbar";
+import { useListFiltersOpen } from "@/components/list/useListFiltersOpen";
+import { useStorageReady } from "@/components/list/useStorageReady";
 
 const SORT_MODE_VALUES = ["default", "name", "rarity"] as const;
 type SortMode = (typeof SORT_MODE_VALUES)[number];
 const PAGE_SIZE_VALUES = [24, 48, 96] as const;
 const DEFAULT_PAGE_SIZE = 48;
+const FILTER_PANEL_ID = "cosmetics-filter-panel";
 
 /** Ordre d'affichage des modes d'obtention dans les filtres. */
 const OBTAIN_ORDER: ObtainMethod[] = [
@@ -59,6 +73,8 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
   const [favorites] = useAtom(cosmeticsFavoritesAtom);
   const [, toggleFavorite] = useAtom(toggleCosmeticFavoriteAtom);
   const [viewMode, setViewMode] = useListViewMode(`cosmetics:${category.slug}`, "simplified");
+  const [filtersOpen, toggleFilters] = useListFiltersOpen(`cosmetics:${category.slug}`);
+  const storageReady = useStorageReady();
   const saved = persisted[category.slug];
 
   const [query, setQuery] = useQueryStates({
@@ -73,7 +89,7 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
   });
   const hasUrlFilters = Object.values(query).some((value) => value !== null);
 
-  const search = query.q ?? (hasUrlFilters ? "" : saved?.search ?? "");
+  const search = query.q ?? "";
   const subcategoryFilter = query.sub ?? (hasUrlFilters ? "all" : saved?.subcategoryFilter ?? "all");
   const rarityFilter = query.rarity ?? (hasUrlFilters ? "all" : saved?.rarityFilter ?? "all");
   const obtainFilter = query.obtain ?? (hasUrlFilters ? "all" : saved?.obtainFilter ?? "all");
@@ -154,8 +170,8 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
   );
 
   useEffect(() => {
+    if (!storageReady) return;
     const next = {
-      search,
       subcategoryFilter,
       rarityFilter,
       obtainFilter,
@@ -166,10 +182,11 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
     };
     setPersisted((prev) => {
       const current = prev[category.slug];
-      if (current && Object.entries(next).every(([key, value]) => current[key as keyof typeof next] === value)) return prev;
+      // `search` : reste des préférences d'avant le 29/11/2026, on réécrit pour l'effacer.
+      if (current && !("search" in current) && Object.entries(next).every(([key, value]) => current[key as keyof typeof next] === value)) return prev;
       return { ...prev, [category.slug]: next };
     });
-  }, [category.slug, search, subcategoryFilter, rarityFilter, obtainFilter, characterFilter, sortMode, pageSize, safePage, setPersisted]);
+  }, [storageReady, category.slug, subcategoryFilter, rarityFilter, obtainFilter, characterFilter, sortMode, pageSize, safePage, setPersisted]);
 
   useEffect(() => {
     if (currentPage > totalPages) void setQuery({ page: totalPages });
@@ -202,6 +219,28 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
     );
   };
 
+  const obtainChoices = [
+    ...obtainOptions.map((method) => ({ value: method, label: t(`obtain.${method}`) })),
+    ...(items.some((item) => item.hiddenUntilOwned) ? [{ value: "hidden", label: t("hiddenFilter") }] : []),
+  ];
+  const hasFilterRows = subcategories.length > 1 || rarityOptions.length > 1 || obtainChoices.length > 0 || characterOptions.length > 1;
+
+  // Filtres actifs, rappelés en étiquettes quand le panneau est fermé.
+  const activeFilters: ActiveFilter[] = [
+    subcategoryFilter !== "all"
+      ? { key: "sub", label: subcategories.find((sub) => sub.id === subcategoryFilter)?.label ?? subcategoryFilter, clear: () => update({ sub: "all", page: 1 }) }
+      : null,
+    rarityFilter !== "all"
+      ? { key: "rarity", label: "★".repeat(Number(rarityFilter) || 0) || rarityFilter, clear: () => update({ rarity: "all", page: 1 }) }
+      : null,
+    obtainFilter !== "all"
+      ? { key: "obtain", label: obtainChoices.find((choice) => choice.value === obtainFilter)?.label ?? obtainFilter, clear: () => update({ obtain: "all", page: 1 }) }
+      : null,
+    characterFilter !== "all"
+      ? { key: "char", label: characterOptions.find((c) => String(c.charId) === characterFilter)?.name ?? characterFilter, clear: () => update({ char: "all", page: 1 }) }
+      : null,
+  ].filter((f): f is ActiveFilter => f !== null);
+
   const subcategoryName = (id: string | null) => (id ? (subcategories.find((sub) => sub.id === id)?.label ?? null) : null);
 
   return (
@@ -227,46 +266,55 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
         </div>
       </div>
 
-      {/* Barre d'outils + filtres */}
-      <section className="border border-line/20 bg-panel/55 p-4 shadow-[0_20px_45px_rgba(0,0,0,0.45)] backdrop-blur-sm md:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <p className="text-sm text-muted">{t("count", { filtered: filtered.length, total: items.length })}</p>
-          <div className="flex flex-wrap items-center gap-3">
-            <ViewModeToggle
-              value={viewMode}
-              onChange={setViewMode}
-              labels={{
-                simplified: tc("viewSimplified"),
-                list: tc("viewList"),
-                detailed: tc("viewDetailed"),
-                group: tc("viewMode"),
-              }}
+      {/* Barre d'outils : recherche, tri, affichage ; filtres repliés en dessous. */}
+      <ListToolbar>
+        <ListToolbarRow>
+          <ListSearchField
+            value={search}
+            onChange={(value) => update({ q: value, page: 1 })}
+            placeholder={t("searchPlaceholder")}
+          />
+          <select
+            value={sortMode}
+            onChange={(event) => update({ sort: event.target.value as SortMode, page: 1 })}
+            aria-label={tc("sort")}
+            className={TOOLBAR_SELECT_CLASS}
+          >
+            <option value="default">{t("sortDefault")}</option>
+            <option value="name">{t("sortName")}</option>
+            <option value="rarity">{t("sortRarity")}</option>
+          </select>
+          {hasFilterRows ? (
+            <FiltersToggleButton
+              open={filtersOpen}
+              onToggle={toggleFilters}
+              activeCount={activeFilters.length}
+              panelId={FILTER_PANEL_ID}
             />
-            <span className="inline-flex items-center gap-2 rounded-sm border border-crimson/40 bg-crimson/10 px-4 py-2 text-sm text-crimson-bright">
-              <Heart className="h-4 w-4" />
-              {tc("favorites")} ({favoriteCount})
-            </span>
-          </div>
-        </div>
+          ) : null}
+          <ViewModeToggle
+            value={viewMode}
+            onChange={setViewMode}
+            labels={{
+              simplified: tc("viewSimplified"),
+              list: tc("viewList"),
+              detailed: tc("viewDetailed"),
+              group: tc("viewMode"),
+            }}
+          />
+          <FavoritesCount count={favoriteCount} />
+        </ListToolbarRow>
 
-        <div className="mt-4 md:mt-6">
-          <label className="flex items-center gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2">
-            <Search className="h-4 w-4 text-gold/80" />
-            <input
-              value={search}
-              onChange={(event) => update({ q: event.target.value, page: 1 })}
-              className="w-full bg-transparent text-sm text-parch outline-none placeholder:text-muted-2"
-              placeholder={t("searchPlaceholder")}
-              aria-label={tc("search")}
-            />
-          </label>
-        </div>
-
-        <div className="mt-3 space-y-2 md:mt-4 md:space-y-3">
+        <ListFilters
+          panelId={FILTER_PANEL_ID}
+          open={filtersOpen && hasFilterRows}
+          activeFilters={activeFilters}
+          onReset={resetFilters}
+        >
           {subcategories.length > 1 ? (
             <FilterChips
+              variant="inline"
               label={t("filterSubcategory")}
-              icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/80" />}
               options={subcategories.map((sub) => ({ value: sub.id, label: `${sub.label} (${sub.count})` }))}
               value={subcategoryFilter}
               onChange={(value) => update({ sub: value, page: 1 })}
@@ -275,83 +323,43 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
           ) : null}
           {rarityOptions.length > 1 ? (
             <FilterChips
+              variant="inline"
               label={tc("rarity")}
-              icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/80" />}
               options={rarityOptions.map((rarity) => ({ value: String(rarity), label: "★".repeat(rarity) }))}
               value={rarityFilter}
               onChange={(value) => update({ rarity: value, page: 1 })}
               allLabel={tc("allFeminine")}
             />
           ) : null}
-          {obtainOptions.length > 0 ? (
+          {obtainChoices.length > 0 ? (
             <FilterChips
+              variant="inline"
               label={t("filterObtain")}
-              icon={<SlidersHorizontal className="h-3.5 w-3.5 text-gold/80" />}
-              options={[
-                ...obtainOptions.map((method) => ({ value: method, label: t(`obtain.${method}`) })),
-                ...(items.some((item) => item.hiddenUntilOwned) ? [{ value: "hidden", label: t("hiddenFilter") }] : []),
-              ]}
+              options={obtainChoices}
               value={obtainFilter}
               onChange={(value) => update({ obtain: value, page: 1 })}
               allLabel={tc("all")}
             />
           ) : null}
-
-          <div className="flex flex-wrap gap-2">
-            {characterOptions.length > 1 ? (
-              <div className="rounded-sm border border-white/10 bg-ink/60 p-2 sm:w-64">
-                <div className="mb-1 flex items-center gap-1.5 text-xs text-muted">
-                  <Users className="h-3.5 w-3.5 text-gold/80" />
-                  {t("filterCharacter")}
-                </div>
-                <select
-                  value={characterFilter}
-                  onChange={(event) => update({ char: event.target.value, page: 1 })}
-                  aria-label={t("filterCharacter")}
-                  className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
-                >
-                  <option value="all">{tc("all")}</option>
-                  {characterOptions.map((character) => (
-                    <option key={character.charId} value={String(character.charId)}>
-                      {character.name}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            ) : null}
-            <div className="rounded-sm border border-white/10 bg-ink/60 p-2 sm:w-64">
-              <div className="mb-1 text-xs text-muted">{tc("sort")}</div>
+          {characterOptions.length > 1 ? (
+            <FilterRow label={t("filterCharacter")} icon={<Users className="h-3.5 w-3.5 text-gold/80" />}>
               <select
-                value={sortMode}
-                onChange={(event) => update({ sort: event.target.value as SortMode, page: 1 })}
-                aria-label={tc("sort")}
-                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1.5 text-sm text-parch"
+                value={characterFilter}
+                onChange={(event) => update({ char: event.target.value, page: 1 })}
+                aria-label={t("filterCharacter")}
+                className="w-full rounded-sm border border-white/10 bg-panel px-2 py-1 text-sm text-parch sm:w-64"
               >
-                <option value="default">{t("sortDefault")}</option>
-                <option value="name">{t("sortName")}</option>
-                <option value="rarity">{t("sortRarity")}</option>
+                <option value="all">{tc("all")}</option>
+                {characterOptions.map((character) => (
+                  <option key={character.charId} value={String(character.charId)}>
+                    {character.name}
+                  </option>
+                ))}
               </select>
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-white/10 bg-ink/60 px-3 py-2 text-sm text-parch/85">
-          <p>
-            {tc("displayRange", {
-              start: filtered.length === 0 ? 0 : pageStart + 1,
-              end: Math.min(pageEnd, filtered.length),
-              total: filtered.length,
-            })}
-          </p>
-          <button
-            type="button"
-            onClick={resetFilters}
-            className="rounded-sm border border-white/10 px-3 py-1 text-xs text-parch/85 transition-colors hover:border-gold/40 hover:text-parch"
-          >
-            {tc("resetFilters")}
-          </button>
-        </div>
-      </section>
+            </FilterRow>
+          ) : null}
+        </ListFilters>
+      </ListToolbar>
 
       {filtered.length === 0 ? (
         <div className="rounded-sm border border-white/10 bg-panel/45 p-6 text-center md:p-10">
@@ -454,21 +462,14 @@ export default function CosmeticsGridClient({ category, subcategories, items, ch
         </section>
       )}
 
-      {filtered.length > 0 ? (
-        <CosmeticsPagination
-          currentPage={safePage}
-          totalPages={totalPages}
-          pageSize={pageSize}
-          pageSizes={PAGE_SIZE_VALUES}
-          rangeLabel={tc("displayRange", {
-            start: pageStart + 1,
-            end: Math.min(pageEnd, filtered.length),
-            total: filtered.length,
-          })}
-          onPage={(page) => update({ page })}
-          onPageSize={(size) => update({ size, page: 1 })}
-        />
-      ) : null}
+      <ListPagination
+        currentPage={safePage}
+        totalPages={totalPages}
+        pageSize={pageSize}
+        pageSizes={PAGE_SIZE_VALUES}
+        onPage={(page) => update({ page })}
+        onPageSize={(size) => update({ size, page: 1 })}
+      />
     </div>
   );
 }
