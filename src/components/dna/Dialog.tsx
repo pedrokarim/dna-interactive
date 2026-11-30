@@ -1,10 +1,15 @@
 "use client";
-import { useRef, type ReactNode } from "react";
+import { useRef, useSyncExternalStore, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { useTranslations } from "next-intl";
 import { X } from "lucide-react";
 import { cn } from "./cn";
 import { DnaButton } from "./Button";
 import { useDialogA11y } from "./useDialogA11y";
+
+function subscribeMounted() {
+  return () => undefined;
+}
 
 const DIALOG_MAX_WIDTH = {
   sm: "max-w-sm",
@@ -38,11 +43,14 @@ export function DnaDialog({ open, onClose, title, children, footer, danger, size
   const t = useTranslations("common");
   const panelRef = useRef<HTMLDivElement>(null);
   useDialogA11y(panelRef, { open, onClose });
+  // Rendue dans <body> : un ancêtre en backdrop-blur ou en transform devient le
+  // repère du `fixed` et enfermerait la fenêtre dans son panneau.
+  const mounted = useSyncExternalStore(subscribeMounted, () => true, () => false);
 
   if (!open) return null;
   const accent = danger ? "#e0685a" : "#c2a86a";
 
-  return (
+  const dialog = (
     <div role="dialog" aria-modal="true" className="fixed inset-0 z-[200] flex items-center justify-center p-4">
       <div aria-hidden className="absolute inset-0 bg-black/70 backdrop-blur-sm" onClick={onClose} />
       <div
@@ -74,6 +82,7 @@ export function DnaDialog({ open, onClose, title, children, footer, danger, size
       </div>
     </div>
   );
+  return mounted ? createPortal(dialog, document.body) : dialog;
 }
 
 export type DnaConfirmDialogProps = {

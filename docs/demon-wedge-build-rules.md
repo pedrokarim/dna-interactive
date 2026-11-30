@@ -395,6 +395,33 @@ Un import doit être rejeté si :
 
 Le XML contient le même payload validé que le JSON. Le XML n'est pas un format libre pour injecter une autre structure.
 
+### Code communautaire du jeu
+
+Le jeu sait copier un ensemble en code (« ••• », puis « Copier le code communautaire ») et le
+relire (« Importer un ensemble »). Le site lit et écrit le même code :
+`src/lib/community-builds/game-code.ts`, tests sur trois codes copiés en jeu.
+
+Format (`ModModel_CopyModeComp.lua`, `CreateModSuitCopyCode`) : une lettre (`C` personnage,
+`W` arme, `U` arme de consonance), l'ID de la cible en 4 caractères base 36, puis 4
+caractères base 36 par case dans l'ordre des cases du jeu, `0000` pour une case vide. Le
+personnage a 9 cases, la 9e est le centre. Le code ne porte ni niveau, ni piste, ni affinité.
+
+**Nos positions ne sont pas les numéros de case du jeu.** Le jeu numérote sa rangée du haut
+1, 3, (centre), 4, 2 et celle du bas 5, 7, 8, 6 (les numéros 01 à 08 sont visibles sur
+`public/assets/guides/mods/trackShiftApply.webp`). Nos positions vont de gauche à droite :
+
+| Case du jeu | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Position chez nous | 1 | 4 | 2 | 3 | 5 | 8 | 6 | 7 | centre |
+
+Le `charId` du code est celui de l'élément joué : les protagonistes en ont un par élément
+(`gameCharIds` dans les options du builder).
+
+En jeu, l'import n'est accepté que sur le même personnage ou la même arme, et il pose les
+exemplaires de l'inventaire du joueur en suivant les pistes de ses cases
+(`ModController:LaunchAutoEquipMod`). Les codes `U` ne sont pas encore lus : aucun exemple
+copié en jeu pour vérifier l'ordre des 4 cases.
+
 ## 8. Sources consultées
 
 - Game8 — How to Equip Demon Wedges : https://game8.co/games/Duet-Night-Abyss/archives/561636

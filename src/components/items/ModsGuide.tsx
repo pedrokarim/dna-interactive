@@ -14,6 +14,7 @@ import {
   Zap,
 } from "lucide-react";
 import { GuideImageSlot } from "@/components/items/GuideImageSlot";
+import { GameCodeTutorial } from "@/components/game-code/GameCodeTutorial";
 
 /**
  * Guide des Demon Wedges, en chapitres : une page et une adresse par sujet.
@@ -315,6 +316,10 @@ export async function ModsGuideChapter({
           <GuideImageSlot slot="stacking" family="mods" caption={t("captionStacking")} ratio="867 / 1384" />
         </div>
       );
+
+    // ─────────────────────────────── partager un ensemble avec le jeu
+    case "share":
+      return <GameCodeTutorial showGuideLink={false} showBuilderLink />;
 
     // ───────────────────────────────── lire une pièce sur le site
     case "reading":

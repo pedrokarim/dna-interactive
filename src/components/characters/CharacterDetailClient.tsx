@@ -102,6 +102,8 @@ import {
 import { BuildLocalizedText } from "@/components/characters/BuildLocalizedText";
 import { CLIP_LEFT, CLIP_RIGHT, DemonWedgeLayout } from "@/components/characters/DemonWedgeLayout";
 import type { CommunityBuildPayload } from "@/lib/community-builds/validation";
+import { characterGameCode, gameCharIdFor, weaponGameCode } from "@/lib/community-builds/game-code";
+import { GameCodeCopyButton } from "@/components/game-code/GameCodeCopyButton";
 import {
   charactersFavoritesAtom,
   toggleCharacterFavoriteAtom,
@@ -1545,6 +1547,11 @@ export function BuildTabContent({
   const hasStats = build.statsPriority.length > 0;
   const hasSkills = build.skillPriority.length > 0;
   const hasNotes = Object.keys(build.notes).length > 0;
+  const demonWedgesGameCode = characterGameCode(
+    gameCharIdFor(character, characterElement),
+    build.demonWedges.slots.map((slot) => ({ position: slot.position, itemId: slot.item?.itemId })),
+    build.demonWedges.centerItem?.itemId,
+  );
 
   return (
     <div className="space-y-3 md:space-y-5">
@@ -1721,6 +1728,16 @@ export function BuildTabContent({
                             <summary className="cursor-pointer font-caps text-[0.62rem] uppercase tracking-[0.16em] text-gold/85">
                               {t('demonWedgesTitle')}
                             </summary>
+                            {w.item ? (
+                              <GameCodeCopyButton
+                                className="mt-3"
+                                code={weaponGameCode(
+                                  w.item.itemId,
+                                  w.demonWedges.slots.map((slot) => ({ position: slot.position, itemId: slot.item?.itemId })),
+                                )}
+                                source="character-build-weapon"
+                              />
+                            ) : null}
                             <div className="mt-3 overflow-x-auto">
                               <DemonWedgeLayout
                                 slots={w.demonWedges.slots}
@@ -1746,30 +1763,33 @@ export function BuildTabContent({
       {/* --- Demon Wedges (game layout) --- */}
       {hasDemonWedges && (
         <section className="relative border border-line/25 bg-panel/85 backdrop-blur-sm p-3 md:p-5 [&:has(.group:hover)]:z-50">
-          <div className="flex items-center justify-between">
-            <h2 className="flex items-center gap-2 text-base md:text-lg font-semibold text-parch">
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <h2 className="flex items-center gap-2 pt-1 text-base md:text-lg font-semibold text-parch">
               <Shield className="h-4 w-4 text-gold/80" />
               {t('demonWedgesTitle')}
             </h2>
-            {build.demonWedges.slots.some((s) => s.track !== null) && (
-              <div className="group relative">
-                <button
-                  type="button"
-                  onClick={() => setShowTrackAdjust((prev) => !prev)}
-                  className={`flex items-center gap-2 px-3 py-1.5 text-xs font-medium transition-colors ${
-                    showTrackAdjust
-                      ? "border border-gold/50 bg-gold/15 text-gold"
-                      : "border border-white/10 text-muted hover:border-white/10 hover:text-parch/85"
-                  }`}
-                >
-                  <span className="h-2 w-2 rounded-full" style={{ background: showTrackAdjust ? "#fbbf24" : "#64748b" }} />
-                  {t('demonWedgeTrackAdjust')}
-                </button>
-                <div className="pointer-events-none absolute right-0 top-full z-30 mt-2 hidden w-64 border border-white/10 bg-ink/95 p-3 text-xs leading-relaxed text-muted shadow-[0_20px_40px_rgba(0,0,0,0.65)] group-hover:block">
-                  {t('demonWedgeTrackTooltip')}
+            <div className="flex min-w-0 flex-wrap items-start justify-end gap-2">
+              {build.demonWedges.slots.some((s) => s.track !== null) && (
+                <div className="group relative">
+                  <button
+                    type="button"
+                    onClick={() => setShowTrackAdjust((prev) => !prev)}
+                    className={`flex items-center gap-2 px-3 py-1.5 text-xs font-medium transition-colors ${
+                      showTrackAdjust
+                        ? "border border-gold/50 bg-gold/15 text-gold"
+                        : "border border-white/10 text-muted hover:border-white/10 hover:text-parch/85"
+                    }`}
+                  >
+                    <span className="h-2 w-2 rounded-full" style={{ background: showTrackAdjust ? "#fbbf24" : "#64748b" }} />
+                    {t('demonWedgeTrackAdjust')}
+                  </button>
+                  <div className="pointer-events-none absolute right-0 top-full z-30 mt-2 hidden w-64 border border-white/10 bg-ink/95 p-3 text-xs leading-relaxed text-muted shadow-[0_20px_40px_rgba(0,0,0,0.65)] group-hover:block">
+                    {t('demonWedgeTrackTooltip')}
+                  </div>
                 </div>
-              </div>
-            )}
+              )}
+              <GameCodeCopyButton code={demonWedgesGameCode} source="character-build" />
+            </div>
           </div>
           <div className="mt-6">
             <DemonWedgeLayout

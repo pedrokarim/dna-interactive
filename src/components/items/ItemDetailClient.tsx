@@ -44,6 +44,8 @@ import { rarityAttr } from "@/components/dna/rarity";
 import { resolveItemRarity } from "@/lib/items/rarity";
 import { ELEMENTS, type ElementKey } from "@/components/dna/elements";
 import { DemonWedgeLayout } from "@/components/characters/DemonWedgeLayout";
+import { GameCodeCopyButton } from "@/components/game-code/GameCodeCopyButton";
+import { weaponGameCode } from "@/lib/community-builds/game-code";
 import { WeaponFusionTrack } from "@/components/items/WeaponFusionTrack";
 import { CalamityPotentialTree } from "@/components/items/CalamityPotentialTree";
 import type { WeaponBuild } from "@/lib/items/weapon-builds";
@@ -976,7 +978,16 @@ export default function ItemDetailClient({ category, item, relatedDrafts = [], w
       {/* Build de Demon Wedges recommandé (armes) */}
       {isWeaponsCategory && weaponBuild && weaponBuild.demonWedges.slots.length > 0 ? (
         <DnaPanel className="p-4 md:p-5">
-          <DnaSectionLabel>{t("weaponBuildTitle")}</DnaSectionLabel>
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <DnaSectionLabel>{t("weaponBuildTitle")}</DnaSectionLabel>
+            <GameCodeCopyButton
+              code={weaponGameCode(
+                weaponBuild.weaponId,
+                weaponBuild.demonWedges.slots.map((slot) => ({ position: slot.position, itemId: slot.item?.itemId })),
+              )}
+              source="weapon-build"
+            />
+          </div>
           {weaponBuilds.length > 1 ? (
             <div className="mt-3 flex justify-center">
               <DnaSegmented

@@ -83,6 +83,7 @@ const OUTLINES: Record<string, GuideOutline> = {
       chapter("tracks", "trackTitle"),
       chapter("center", "centerTitle"),
       chapter("stacking", "stackTitle"),
+      chapter("share", "shareTitle"),
       chapter("reading", "quickTitle"),
     ],
   },

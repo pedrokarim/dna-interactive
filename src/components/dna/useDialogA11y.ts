@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, type RefObject } from "react";
+import { useEffect, useRef, type RefObject } from "react";
 
 // Verrou de scroll avec compteur : deux modales peuvent être ouvertes en même temps
 // (le sélecteur de pièce s'ouvre par-dessus la modale de config d'arme). Si chaque
@@ -16,6 +16,10 @@ function lockScroll() {
   }
   scrollLocks += 1;
 }
+
+// Modales ouvertes, la plus récente en dernier. Seule celle du dessus réagit au
+// clavier : sinon Échap fermait toute la pile d'un coup.
+const openDialogs: symbol[] = [];
 
 function unlockScroll() {
   scrollLocks = Math.max(0, scrollLocks - 1);
@@ -35,6 +39,12 @@ export function useDialogA11y(
   options: { open?: boolean; onClose: () => void },
 ) {
   const { open = true, onClose } = options;
+  // Un onClose en ligne change à chaque rendu : l'effet ne doit pas se relancer
+  // pour autant (focus déplacé, modale remise en haut de la pile).
+  const onCloseRef = useRef(onClose);
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
 
   useEffect(() => {
     if (!open) return;
@@ -48,10 +58,13 @@ export function useDialogA11y(
       );
 
     (focusables()[0] ?? panelRef.current)?.focus();
+    const token = Symbol("dialog");
+    openDialogs.push(token);
 
     const onKey = (event: KeyboardEvent) => {
+      if (openDialogs[openDialogs.length - 1] !== token) return;
       if (event.key === "Escape") {
-        onClose();
+        onCloseRef.current();
         return;
       }
       if (event.key === "Tab") {
@@ -76,8 +89,9 @@ export function useDialogA11y(
     lockScroll();
     return () => {
       document.removeEventListener("keydown", onKey);
+      openDialogs.splice(openDialogs.indexOf(token), 1);
       unlockScroll();
       previouslyFocused?.focus?.();
     };
-  }, [open, onClose, panelRef]);
+  }, [open, panelRef]);
 }

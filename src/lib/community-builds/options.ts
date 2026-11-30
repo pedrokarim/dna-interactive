@@ -15,6 +15,8 @@ export type BuilderCharacterOption = {
   id: string;
   /** Identifiant du jeu : la clé des armes de prédilection. */
   charId: number;
+  /** charId par élément, celui que porte le code communautaire du jeu (protagonistes : un par élément). */
+  gameCharIds: Partial<Record<ElementKey, number>>;
   slug: string;
   name: string;
   subtitle: string | null;
@@ -134,8 +136,11 @@ function characterToOption(character: CharacterRecord, locale: string): BuilderC
     .filter((element): element is { key: ElementKey; label: string } => element.key !== null);
 
   const consonanceByElement: Record<string, DnaPickerItem | null> = {};
+  const gameCharIds: Partial<Record<ElementKey, number>> = {};
   for (const element of elements) {
-    consonanceByElement[element.key] = consonanceToPickerItem(getActiveCharacterView(character, element.key));
+    const view = getActiveCharacterView(character, element.key);
+    consonanceByElement[element.key] = consonanceToPickerItem(view);
+    gameCharIds[element.key] = view.charId;
   }
 
   const name = resolveCharacterDisplayName(character, locale);
@@ -166,6 +171,7 @@ function characterToOption(character: CharacterRecord, locale: string): BuilderC
     element: asElementKey(character.element.key),
     elements,
     charId: character.charId,
+    gameCharIds,
     weapons: character.weaponTags,
     rarity: character.rarity,
     searchText,

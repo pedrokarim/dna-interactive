@@ -10,7 +10,7 @@ import { genimonTraitSlots, resolveBuildTrait, sanitizeTraitKeys } from "@/lib/g
 import { TRAIT_CATEGORIES, categoryIconSrc, getTraitsByCategory } from "@/lib/genimons/traits";
 import { useRouter } from "@/i18n/navigation";
 import { createPortal } from "react-dom";
-import { Download, Upload, Link2, Share2 } from "lucide-react";
+import { ClipboardPaste, Download, Upload, Link2, Share2 } from "lucide-react";
 import { BuilderCharacterPicker } from "@/components/builder/CharacterPicker";
 import { DnaButton } from "@/components/dna/Button";
 import { DnaDialog } from "@/components/dna/Dialog";
@@ -40,6 +40,10 @@ import {
   validateCommunityBuildExport,
 } from "@/lib/community-builds/build-io";
 import { isCenterDemonWedgeItemId } from "@/lib/community-builds/center-wedges";
+import { characterGameCode, weaponGameCode } from "@/lib/community-builds/game-code";
+import type { GameCodeImportContext } from "@/lib/community-builds/game-code-import";
+import { GameCodeCopyButton } from "@/components/game-code/GameCodeCopyButton";
+import { GameCodeImportDialog, type GameCodeImportResult } from "@/components/game-code/GameCodeImportDialog";
 import { canEquipAsCenter, canEquipOnCharacter } from "@/lib/community-builds/wedge-rules";
 import type { BuilderOptions } from "@/lib/community-builds/options";
 import type { CommunityBuildPayload } from "@/lib/community-builds/validation";
@@ -211,6 +215,7 @@ export function CommunityBuildBuilderClient({
 }) {
   const searchParams = useSearchParams();
   const t = useTranslations("builder");
+  const tGame = useTranslations("gameCode");
   const locale = useLocale();
   // Libellés de Traits tirés des données du jeu, dans la langue de la page.
   const gameLang = toGameDataLangCode(toLocale(locale));
@@ -310,6 +315,7 @@ export function CommunityBuildBuilderClient({
   const router = useRouter();
   const [publishing, setPublishing] = useState(false);
   const [editingBuildId, setEditingBuildId] = useState<string | null>(null);
+  const [gameImportOpen, setGameImportOpen] = useState(false);
   const canPortal = useSyncExternalStore(subscribeMounted, () => true, () => false);
   const hydratedRef = useRef(false);
   const loadedSharedBuildRef = useRef<string | null>(null);
@@ -335,6 +341,63 @@ export function CommunityBuildBuilderClient({
     () => options.mods.filter((item) => item.wedge && canEquipOnCharacter(item.wedge, activeElement)),
     [options.mods, activeElement],
   );
+
+  // Code communautaire du jeu : ce que le builder exporte, et ce qu'un code
+  // collé y posera (voir lib/community-builds/game-code).
+  const characterCode = selectedCharacter
+    ? characterGameCode(
+        (activeElement ? selectedCharacter.gameCharIds[activeElement] : undefined) ?? selectedCharacter.charId,
+        demonSlots.map((slot) => ({ position: slot.position, itemId: slot.item?.id })),
+        centerItem?.id,
+      )
+    : null;
+  const gameImportContext = useMemo<GameCodeImportContext>(
+    () => ({
+      characters: options.characters,
+      weapons: options.weapons,
+      mods: options.mods,
+      weaponWedges: options.weaponWedges,
+      characterId: selectedCharacter?.id ?? "",
+      element: activeElement,
+    }),
+    [options, selectedCharacter, activeElement],
+  );
+
+  function isWeaponListFull(weapon: DnaPickerItem): boolean {
+    const list = weapon.weaponClass === "melee" ? meleeWeapons : rangedWeapons;
+    return !list.some((entry) => entry.item.id === weapon.id) && list.length >= 3;
+  }
+
+  function applyGameCodeImport(result: GameCodeImportResult) {
+    // Un ensemble importé remplace l'ensemble en place, comme en jeu. Le code ne
+    // dit rien des Track-Shift Modules : aucune piste posée.
+    const slots = emptyWedgeSlots(8).map((slot) => {
+      const found = result.slots.find((entry) => entry.position === slot.position);
+      return found ? { position: slot.position, item: found.item, track: null } : slot;
+    });
+    if (result.status === "character") {
+      setDemonSlots(slots);
+      setCenterItem(result.center);
+      setCenterTrack(null);
+      setMessage(tGame("imported"));
+    } else {
+      const weapon = result.weapon;
+      const setList = weapon.weaponClass === "melee" ? setMeleeWeapons : setRangedWeapons;
+      setList((list) =>
+        list.some((entry) => entry.item.id === weapon.id)
+          ? list
+          : [...list, { item: weapon, rank: list.length === 0 ? "best" : "alternative" }],
+      );
+      setWeaponWedges((prev) => ({ ...prev, [weapon.id]: { slots, affinity: prev[weapon.id]?.affinity ?? null } }));
+      setMessage(tGame("importedWeapon", { name: weapon.name }));
+    }
+    captureAnalytics("game_code_imported", { kind: result.status, character: selectedCharacter?.id ?? null });
+  }
+
+  function switchToCodeCharacter(nextCharacterId: string, nextElement: ElementKey | null) {
+    if (nextCharacterId !== selectedCharacter?.id) selectCharacter(nextCharacterId);
+    setElement(nextElement);
+  }
 
   /** Pièces proposées pour la case en cours, sans les doublons que le jeu interdit. */
   function wedgePoolFor(target: NonNullable<EditingTarget>): DnaPickerItem[] {
@@ -1302,6 +1365,17 @@ export function CommunityBuildBuilderClient({
               })}
             </span>
           </div>
+          <div className="mt-3 flex flex-wrap items-start gap-2">
+            <DnaButton
+              variant="ghost"
+              className="px-3 py-1.5 text-xs"
+              icon={<ClipboardPaste className="h-3.5 w-3.5" aria-hidden />}
+              onClick={() => setGameImportOpen(true)}
+            >
+              {tGame("import")}
+            </DnaButton>
+            <GameCodeCopyButton code={characterCode} source="builder" align="start" />
+          </div>
           <div className="mt-5 overflow-x-auto pb-3 pt-1">
             <DnaDemonWedgeEditor
               slots={demonSlots}
@@ -1512,6 +1586,14 @@ export function CommunityBuildBuilderClient({
             className="hidden"
             onChange={importBuild}
           />
+          <DnaButton
+            variant="ghost"
+            className="mt-2 w-full px-3"
+            icon={<ClipboardPaste className="h-4 w-4" aria-hidden />}
+            onClick={() => setGameImportOpen(true)}
+          >
+            {tGame("import")}
+          </DnaButton>
         </DnaPanel>
 
         <DnaPanel className="p-4">
@@ -1619,6 +1701,15 @@ export function CommunityBuildBuilderClient({
           <DnaDialog open onClose={() => setWedgeModalWeapon(null)} title={entry.item.name} size="3xl">
             <div className="p-5">
               <p className="mb-4 max-w-prose text-xs leading-relaxed text-muted">{t("weaponWedgesModalHelp")}</p>
+              <GameCodeCopyButton
+                className="mb-4"
+                align="start"
+                source="builder-weapon"
+                code={weaponGameCode(
+                  id,
+                  config.slots.map((slot) => ({ position: slot.position, itemId: slot.item?.id })),
+                )}
+              />
               <div className="overflow-x-auto pb-2">
                 <DnaDemonWedgeEditor
                   slots={config.slots}
@@ -1639,6 +1730,14 @@ export function CommunityBuildBuilderClient({
           </DnaDialog>
         );
       })()}
+      <GameCodeImportDialog
+        open={gameImportOpen}
+        onClose={() => setGameImportOpen(false)}
+        context={gameImportContext}
+        isWeaponListFull={isWeaponListFull}
+        onImport={applyGameCodeImport}
+        onSwitchCharacter={switchToCodeCharacter}
+      />
       {(() => {
         const id = traitModalGenimon;
         if (!id) return null;

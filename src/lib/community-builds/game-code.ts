@@ -1,0 +1,161 @@
+// Code communautaire du jeu : ce que donnent « Copier le code communautaire » et
+// « Importer un ensemble » dans l'écran des Demon Wedges.
+//
+// Format (ModModel_CopyModeComp.lua, CreateModSuitCopyCode) :
+//   1 lettre : C personnage, W arme, U arme de consonance
+//   4 caractères base 36 : l'ID du personnage ou de l'arme
+//   puis 4 caractères base 36 par case, dans l'ordre des cases du jeu, 0000 = vide
+//
+// Le code ne porte ni les niveaux, ni les pistes des cases : seulement des ID.
+// En jeu, l'import n'est accepté que sur le même personnage ou la même arme.
+
+export type GameCodeKind = "character" | "weapon";
+
+export interface GameCodeSlot {
+  /** Position sur le site (1-8), déjà traduite depuis la case du jeu. */
+  position: number;
+  modId: number;
+}
+
+export interface GameCode {
+  kind: GameCodeKind;
+  /** charId du personnage (celui de l'élément joué) ou ID numérique de l'arme. */
+  targetId: number;
+  slots: GameCodeSlot[];
+  /** Pièce centrale, personnage seulement (case 9 du jeu). */
+  centerModId: number | null;
+}
+
+export type GameCodeError = "empty" | "invalid" | "consonance";
+
+export type GameCodeDecodeResult = { ok: true; code: GameCode } | { ok: false; error: GameCodeError };
+
+const ID_LENGTH = 4;
+const MAX_ID = 36 ** ID_LENGTH - 1;
+
+// Le jeu numérote ses cases dans un autre ordre que le site. Rangée du haut du
+// jeu, de gauche à droite : 1, 3, (centre), 4, 2 ; rangée du bas : 5, 7, 8, 6.
+// Le site numérote de gauche à droite. Vérifié sur trois codes copiés en jeu
+// (Lise, Requiem d'épines, Lame en acier) contre nos builds.
+// Index = case du jeu - 1, valeur = position sur le site.
+const POSITION_BY_GAME_SLOT = [1, 4, 2, 3, 5, 8, 6, 7] as const;
+const OUTER_SLOTS = POSITION_BY_GAME_SLOT.length;
+
+const KIND_LETTERS: Record<GameCodeKind, string> = { character: "C", weapon: "W" };
+
+function toBase36(value: number): string {
+  return value.toString(36).toUpperCase().padStart(ID_LENGTH, "0");
+}
+
+function isValidId(value: number): boolean {
+  return Number.isInteger(value) && value >= 0 && value <= MAX_ID;
+}
+
+/**
+ * Fabrique le code tel que le jeu l'attend. `null` si un ID ne tient pas dans
+ * le format (ne devrait jamais arriver avec des données du jeu).
+ */
+export function encodeGameCode(code: GameCode): string | null {
+  if (!isValidId(code.targetId) || code.targetId === 0) return null;
+  const parts = [KIND_LETTERS[code.kind], toBase36(code.targetId)];
+  for (const position of POSITION_BY_GAME_SLOT) {
+    const modId = code.slots.find((slot) => slot.position === position)?.modId ?? 0;
+    if (!isValidId(modId)) return null;
+    parts.push(toBase36(modId));
+  }
+  if (code.kind === "character") {
+    const center = code.centerModId ?? 0;
+    if (!isValidId(center)) return null;
+    parts.push(toBase36(center));
+  }
+  return parts.join("");
+}
+
+/**
+ * Lit un code collé par un joueur. Tolère les espaces et les minuscules ; ne
+ * vérifie pas que les ID existent, c'est le rôle de l'appelant.
+ */
+export function decodeGameCode(raw: string): GameCodeDecodeResult {
+  const value = raw.replace(/\s+/g, "").toUpperCase();
+  if (!value) return { ok: false, error: "empty" };
+  const letter = value[0];
+  if (letter === "U") return { ok: false, error: "consonance" };
+  const kind: GameCodeKind | null = letter === "C" ? "character" : letter === "W" ? "weapon" : null;
+  if (!kind || !/^[0-9A-Z]+$/.test(value)) return { ok: false, error: "invalid" };
+
+  const body = value.slice(1);
+  const maxGroups = 1 + OUTER_SLOTS + (kind === "character" ? 1 : 0);
+  if (body.length < ID_LENGTH || body.length % ID_LENGTH !== 0 || body.length / ID_LENGTH > maxGroups) {
+    return { ok: false, error: "invalid" };
+  }
+
+  const groups: number[] = [];
+  for (let index = 0; index < body.length; index += ID_LENGTH) {
+    groups.push(parseInt(body.slice(index, index + ID_LENGTH), 36));
+  }
+  const [targetId, ...modIds] = groups;
+  if (!targetId) return { ok: false, error: "invalid" };
+
+  const slots: GameCodeSlot[] = [];
+  modIds.slice(0, OUTER_SLOTS).forEach((modId, gameIndex) => {
+    if (modId > 0) slots.push({ position: POSITION_BY_GAME_SLOT[gameIndex], modId });
+  });
+  slots.sort((a, b) => a.position - b.position);
+  const center = kind === "character" ? modIds[OUTER_SLOTS] ?? 0 : 0;
+
+  return { ok: true, code: { kind, targetId, slots, centerModId: center > 0 ? center : null } };
+}
+
+/** `mods-51942` → 51942, `weapons-20599` → 20599. */
+export function numericItemId(itemId: string | null | undefined): number | null {
+  const match = itemId ? /-(\d+)$/.exec(itemId) : null;
+  return match ? Number(match[1]) : null;
+}
+
+/** Les cases d'un build du site (ID `mods-…`) au format du code. */
+export function gameCodeSlots(
+  slots: ReadonlyArray<{ position: number; itemId: string | null | undefined }>,
+): GameCodeSlot[] {
+  const result: GameCodeSlot[] = [];
+  for (const slot of slots) {
+    const modId = numericItemId(slot.itemId);
+    if (modId !== null && slot.position >= 1 && slot.position <= OUTER_SLOTS) {
+      result.push({ position: slot.position, modId });
+    }
+  }
+  return result;
+}
+
+/**
+ * Le charId que le jeu met dans le code : celui de l'élément joué. Les
+ * protagonistes en changent selon l'élément (Vita Umbro 1201, Lumino 1601).
+ */
+export function gameCharIdFor(
+  character: { charId: number; variants?: Record<string, { charId: number }> },
+  elementKey: string | null | undefined,
+): number {
+  return (elementKey ? character.variants?.[elementKey]?.charId : undefined) ?? character.charId;
+}
+
+/** Code d'un build de personnage, ou `null` s'il n'a aucune pièce. */
+export function characterGameCode(
+  charId: number,
+  slots: ReadonlyArray<{ position: number; itemId: string | null | undefined }>,
+  centerItemId: string | null | undefined,
+): string | null {
+  const codeSlots = gameCodeSlots(slots);
+  const centerModId = numericItemId(centerItemId);
+  if (codeSlots.length === 0 && centerModId === null) return null;
+  return encodeGameCode({ kind: "character", targetId: charId, slots: codeSlots, centerModId });
+}
+
+/** Code d'un build d'arme, ou `null` s'il n'a aucune pièce. */
+export function weaponGameCode(
+  weaponItemId: string,
+  slots: ReadonlyArray<{ position: number; itemId: string | null | undefined }>,
+): string | null {
+  const weaponId = numericItemId(weaponItemId);
+  const codeSlots = gameCodeSlots(slots);
+  if (weaponId === null || codeSlots.length === 0) return null;
+  return encodeGameCode({ kind: "weapon", targetId: weaponId, slots: codeSlots, centerModId: null });
+}
