@@ -1,14 +1,14 @@
 import { describe, expect, it } from "vitest";
 import splise from "@/data/characters/builds/char-splise.json";
 import requiem from "@/data/weapons/builds/weapons-20599.json";
-import steelBlade from "@/data/weapons/builds/weapons-10199-complete.json";
-import { characterGameCode, decodeGameCode, encodeGameCode, weaponGameCode } from "./game-code";
+import endlessEnigma from "@/data/weapons/builds/weapons-10199-complete.json";
+import { GAME_CODE_LENGTH, characterGameCode, decodeGameCode, encodeGameCode, weaponGameCode } from "./game-code";
 
 // Codes copiés en jeu par Karim le 30/11/2026, sur des ensembles montés à
-// l'identique de nos builds (captures dans public/assets/guides/game-code/).
+// l'identique de nos builds.
 const SPLISE_CODE = "C035Z142U17BI13OX13LY13XG13XG13XG13XG13XE";
 const REQUIEM_CODE = "W0FW714WI14WG14WC0X6J14WH0XFY14WF0X6I";
-const STEEL_BLADE_CODE = "W07VB14QP0WEU144O0WKB25XN144R144Q144N";
+const ENDLESS_ENIGMA_CODE = "W07VB14QP0WEU144O0WKB25XN144R144Q144N";
 
 describe("code communautaire du jeu", () => {
   it("redonne le code du jeu pour un build de personnage, centre compris", () => {
@@ -18,7 +18,7 @@ describe("code communautaire du jeu", () => {
 
   it("redonne le code du jeu pour des builds d'arme", () => {
     expect(weaponGameCode(requiem.weaponId, requiem.demonWedges.slots)).toBe(REQUIEM_CODE);
-    expect(weaponGameCode(steelBlade.weaponId, steelBlade.demonWedges.slots)).toBe(STEEL_BLADE_CODE);
+    expect(weaponGameCode(endlessEnigma.weaponId, endlessEnigma.demonWedges.slots)).toBe(ENDLESS_ENIGMA_CODE);
   });
 
   it("replace chaque pièce à sa position du site en lisant un code", () => {
@@ -45,12 +45,16 @@ describe("code communautaire du jeu", () => {
     expect(result.ok && result.code.targetId).toBe(20599);
   });
 
-  it("refuse ce que le jeu refuserait, et signale les armes de consonance à part", () => {
-    expect(decodeGameCode("")).toEqual({ ok: false, error: "empty" });
-    expect(decodeGameCode("U01AB0000")).toEqual({ ok: false, error: "consonance" });
-    for (const value of ["X0FW714WI", "W0FW714W", "W0FW7-4WI", `${REQUIEM_CODE}0000`, "W0000"]) {
-      expect(decodeGameCode(value)).toEqual({ ok: false, error: "invalid" });
-    }
+  it("dit pourquoi un texte n'est pas un code du jeu", () => {
+    expect(decodeGameCode("")).toEqual({ ok: false, error: { reason: "empty" } });
+    expect(decodeGameCode("U01AB0000")).toEqual({ ok: false, error: { reason: "consonance" } });
+    expect(decodeGameCode("X0FW714WI")).toEqual({ ok: false, error: { reason: "prefix", letter: "X" } });
+    expect(decodeGameCode("W0FW7-4WÉ")).toEqual({ ok: false, error: { reason: "characters", characters: "- É" } });
+    // Coupé au copier-coller, puis collé deux fois.
+    expect(decodeGameCode("W0FW714W")).toEqual({ ok: false, error: { reason: "length", length: 8, kind: "weapon" } });
+    expect(decodeGameCode(`${REQUIEM_CODE}0000`)).toEqual({ ok: false, error: { reason: "length", length: 41, kind: "weapon" } });
+    expect(decodeGameCode(SPLISE_CODE + "1")).toEqual({ ok: false, error: { reason: "length", length: 42, kind: "character" } });
+    expect(GAME_CODE_LENGTH).toEqual({ character: SPLISE_CODE.length, weapon: REQUIEM_CODE.length });
   });
 
   it("n'émet aucun code pour un build vide", () => {

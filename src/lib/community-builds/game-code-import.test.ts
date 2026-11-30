@@ -61,7 +61,8 @@ describe("import d'un code du jeu dans le builder", () => {
     // ZZZZ : un ID de pièce qui n'existe pas.
     const plan = planGameCodeImport("W0FW7ZZZZ14WG", context("char-aote", "Wind"));
     expect(plan).toMatchObject({ status: "weapon", unknown: 1, skipped: 0 });
-    expect(planGameCodeImport("WZZZZ14WI", context("char-aote", "Wind"))).toEqual({ status: "error", error: "unknownTarget" });
+    expect(planGameCodeImport("WZZZZ14WI", context("char-aote", "Wind"))).toEqual({ status: "unknownTarget", kind: "weapon", targetId: 1679615 });
+    expect(planGameCodeImport("C0000", context("char-aote", "Wind"))).toEqual({ status: "unknownTarget", kind: "character", targetId: 0 });
     expect(planGameCodeImport("   ", context("char-aote", "Wind"))).toEqual({ status: "empty" });
   });
 });

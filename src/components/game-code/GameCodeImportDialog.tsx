@@ -9,8 +9,10 @@ import { DnaDialog } from "@/components/dna/Dialog";
 import { DnaField } from "@/components/dna/Field";
 import type { DnaPickerItem } from "@/components/dna/ItemPicker";
 import type { ElementKey } from "@/components/dna/elements";
+import { cn } from "@/components/dna/cn";
 import { GuideImageFigure } from "@/components/items/GuideImageFigure";
 import { GAME_CODE_GUIDE_HREF, GAME_CODE_MENU_IMAGE, GAME_CODE_MENU_RATIO } from "@/components/game-code/GameCodeTutorial";
+import { GAME_CODE_LENGTH } from "@/lib/community-builds/game-code";
 import {
   planGameCodeImport,
   type GameCodeImportContext,
@@ -19,6 +21,24 @@ import {
 } from "@/lib/community-builds/game-code-import";
 
 export type GameCodeImportResult = Extract<GameCodeImportPlan, { status: "character" | "weapon" }>;
+
+/** Ce que la fenêtre importe, selon l'endroit d'où on l'ouvre. */
+export type GameCodeImportTarget =
+  | { kind: "character" }
+  | { kind: "weapon"; weaponId: string; weaponName: string }
+  /** Panneau Import / Export : un code de personnage ou d'arme. */
+  | { kind: "any" };
+
+/**
+ * Le verdict affiché sous le champ. Trois familles d'échec : ce n'est pas un
+ * code du jeu (`format`), le code est bon mais pas pour cet endroit (`place`),
+ * le format est bon mais le site ne connaît pas ce qu'il désigne (`invalid`).
+ */
+type Verdict =
+  | { kind: "empty" }
+  | { kind: "ready" }
+  | { kind: "format" | "unsupported" | "invalid" | "full"; text: string }
+  | { kind: "place"; text: string; action?: { label: string; run: () => void } };
 
 /** Les pièces lues dans le code, case par case, avant de les poser. */
 function PiecesPreview({ slots, center, centerLabel }: { slots: GameCodeImportSlot[]; center?: DnaPickerItem | null; centerLabel: string }) {
@@ -54,17 +74,19 @@ function PiecesPreview({ slots, center, centerLabel }: { slots: GameCodeImportSl
 
 /**
  * Fenêtre « Importer un code du jeu » du builder. Le code est relu à chaque
- * frappe : on voit ce qui sera posé avant de valider.
+ * frappe, et le joueur voit avant de valider ce qui sera posé, ou pourquoi ça
+ * ne peut pas l'être.
  */
 export function GameCodeImportDialog({
-  open,
+  target,
   onClose,
   context,
   isWeaponListFull,
   onImport,
   onSwitchCharacter,
 }: {
-  open: boolean;
+  /** `null` : fenêtre fermée. */
+  target: GameCodeImportTarget | null;
   onClose: () => void;
   context: GameCodeImportContext;
   /** Vrai si l'arme n'est pas dans le build et que sa liste (mêlée ou distance) est pleine. */
@@ -77,34 +99,100 @@ export function GameCodeImportDialog({
   const tGuide = useTranslations("calamityGuide");
   const [value, setValue] = useState("");
   const plan = useMemo(() => planGameCodeImport(value, context), [value, context]);
-  const weaponFull = plan.status === "weapon" && isWeaponListFull(plan.weapon);
-  const ready = (plan.status === "character" || plan.status === "weapon") && !weaponFull && (plan.slots.length > 0 || (plan.status === "character" && plan.center !== null));
+  const characterName = context.characters.find((c) => c.id === context.characterId)?.name ?? "";
 
   function close() {
     setValue("");
     onClose();
   }
 
-  function confirm() {
-    if (!ready || (plan.status !== "character" && plan.status !== "weapon")) return;
-    onImport(plan);
+  function importAndClose(result: GameCodeImportResult) {
+    onImport(result);
     close();
   }
 
-  const errorText =
-    plan.status === "error"
-      ? plan.error === "consonance"
-        ? t("errorConsonance")
-        : plan.error === "unknownTarget"
-          ? t("errorUnknownTarget")
-          : t("errorInvalid")
-      : weaponFull
-        ? t("weaponListFull")
-        : null;
+  const verdict = ((): Verdict => {
+    if (!target) return { kind: "empty" };
+    switch (plan.status) {
+      case "empty":
+        return { kind: "empty" };
+      case "error": {
+        const error = plan.error;
+        if (error.reason === "consonance") return { kind: "unsupported", text: t("errorConsonance") };
+        if (error.reason === "prefix") return { kind: "format", text: t("errorPrefix", { letter: error.letter }) };
+        if (error.reason === "characters") return { kind: "format", text: t("errorCharacters", { characters: error.characters }) };
+        if (error.reason === "length") {
+          return {
+            kind: "format",
+            text: t("errorLength", { length: error.length, kind: error.kind, expected: GAME_CODE_LENGTH[error.kind] }),
+          };
+        }
+        return { kind: "empty" };
+      }
+      case "unknownTarget":
+        return { kind: "invalid", text: t("errorUnknownTarget", { kind: plan.kind, id: plan.targetId }) };
+      case "otherCharacter":
+        return {
+          kind: "place",
+          text: t("otherCharacter", { name: plan.name }),
+          action: { label: t("switchCharacter", { name: plan.name }), run: () => onSwitchCharacter(plan.characterId, plan.element) },
+        };
+    }
+
+    if (plan.slots.length === 0 && !(plan.status === "character" && plan.center)) {
+      return { kind: "invalid", text: t("errorNoPieces") };
+    }
+
+    if (plan.status === "weapon") {
+      const full = isWeaponListFull(plan.weapon);
+      const elsewhere = {
+        label: t("importOn", { name: plan.weapon.name }),
+        run: () => importAndClose(plan),
+      };
+      if (target.kind === "character") {
+        return full
+          ? { kind: "full", text: `${t("placeWeaponInCharacter", { weapon: plan.weapon.name })} ${t("weaponListFull")}` }
+          : { kind: "place", text: t("placeWeaponInCharacter", { weapon: plan.weapon.name }), action: elsewhere };
+      }
+      if (target.kind === "weapon" && target.weaponId !== plan.weapon.id) {
+        return full
+          ? { kind: "full", text: `${t("placeOtherWeapon", { other: plan.weapon.name, weapon: target.weaponName })} ${t("weaponListFull")}` }
+          : { kind: "place", text: t("placeOtherWeapon", { other: plan.weapon.name, weapon: target.weaponName }), action: elsewhere };
+      }
+      return full ? { kind: "full", text: t("weaponListFull") } : { kind: "ready" };
+    }
+
+    if (target.kind === "weapon") {
+      return {
+        kind: "place",
+        text: t("placeCharacterInWeapon", { name: characterName, weapon: target.weaponName }),
+        action: { label: t("importOn", { name: characterName }), run: () => importAndClose(plan) },
+      };
+    }
+    return { kind: "ready" };
+  })();
+
+  const ready = verdict.kind === "ready" && (plan.status === "character" || plan.status === "weapon");
+  const preview = plan.status === "character" || plan.status === "weapon" ? plan : null;
+  const verdictTitle: Record<Exclude<Verdict["kind"], "empty" | "ready">, string> = {
+    format: t("titleFormat"),
+    unsupported: t("titleUnsupported"),
+    invalid: t("titleInvalid"),
+    place: t("titlePlace"),
+    full: t("titleFull"),
+  };
+
+  const targetLabel = !target
+    ? ""
+    : target.kind === "character"
+      ? t("targetCharacter", { name: characterName })
+      : target.kind === "weapon"
+        ? t("targetWeapon", { weapon: target.weaponName })
+        : t("targetAny");
 
   return (
     <DnaDialog
-      open={open}
+      open={target !== null}
       onClose={close}
       title={t("import")}
       size="2xl"
@@ -113,14 +201,22 @@ export function GameCodeImportDialog({
           <DnaButton variant="ghost" className="px-4 py-2" onClick={close}>
             {tCommon("cancel")}
           </DnaButton>
-          <DnaButton variant="gold" className="px-4 py-2" onClick={confirm} disabled={!ready}>
+          <DnaButton
+            variant="gold"
+            className="px-4 py-2"
+            onClick={() => (ready && preview ? importAndClose(preview) : undefined)}
+            disabled={!ready}
+          >
             {t("importConfirm")}
           </DnaButton>
         </>
       }
     >
       <div className="space-y-4">
-        <p>{t("importHelp")}</p>
+        <p>
+          <span className="block font-medium text-parch">{targetLabel}</span>
+          <span className="mt-1 block">{t("importHelp")}</span>
+        </p>
         <GuideImageFigure
           src={GAME_CODE_MENU_IMAGE}
           ratio={GAME_CODE_MENU_RATIO}
@@ -143,41 +239,53 @@ export function GameCodeImportDialog({
             placeholder="C035Z142U17BI13OX…"
             autoComplete="off"
             spellCheck={false}
+            aria-invalid={verdict.kind === "format" || verdict.kind === "invalid" || undefined}
             autoFocus
           />
         </div>
 
-        <div role="status" aria-live="polite" className="min-w-0">
-          {errorText ? <p className="text-xs text-crimson-soft">{errorText}</p> : null}
-
-          {plan.status === "otherCharacter" ? (
-            <div className="flex flex-wrap items-center gap-3">
-              <p className="min-w-0 text-xs text-parch/85">{t("otherCharacter", { name: plan.name })}</p>
-              <DnaButton
-                variant="ghost"
-                className="px-3 py-1.5 text-xs"
-                onClick={() => onSwitchCharacter(plan.characterId, plan.element)}
+        <div role="status" aria-live="polite" className="min-w-0 space-y-3">
+          {verdict.kind !== "empty" && verdict.kind !== "ready" ? (
+            <div
+              className={cn(
+                "border px-3 py-2.5",
+                verdict.kind === "place" || verdict.kind === "full"
+                  ? "border-gold/40 bg-gold/[0.06]"
+                  : "border-crimson-bright/45 bg-crimson/[0.08]",
+              )}
+            >
+              <p
+                className={cn(
+                  "font-caps text-[0.6rem] uppercase tracking-[0.16em]",
+                  verdict.kind === "place" || verdict.kind === "full" ? "text-gold" : "text-crimson-soft",
+                )}
               >
-                {t("switchCharacter", { name: plan.name })}
-              </DnaButton>
+                {verdictTitle[verdict.kind]}
+              </p>
+              <p className="mt-1 text-xs leading-relaxed text-parch/90">{verdict.text}</p>
+              {verdict.kind === "place" && verdict.action ? (
+                <DnaButton variant="ghost" className="mt-2.5 px-3 py-1.5 text-xs" onClick={verdict.action.run}>
+                  {verdict.action.label}
+                </DnaButton>
+              ) : null}
             </div>
           ) : null}
 
-          {plan.status === "character" || plan.status === "weapon" ? (
+          {preview && preview.slots.length + (preview.status === "character" && preview.center ? 1 : 0) > 0 ? (
             <div className="border border-white/10 bg-black/20 p-3">
               <p className="text-xs font-medium text-parch">
-                {plan.status === "weapon"
-                  ? t("previewWeapon", { name: plan.weapon.name })
-                  : t("previewCharacter", { name: context.characters.find((c) => c.id === context.characterId)?.name ?? "" })}
+                {preview.status === "weapon"
+                  ? t("previewWeapon", { name: preview.weapon.name })
+                  : t("previewCharacter", { name: characterName })}
               </p>
               <PiecesPreview
-                slots={plan.slots}
-                center={plan.status === "character" ? plan.center : null}
+                slots={preview.slots}
+                center={preview.status === "character" ? preview.center : null}
                 centerLabel={t("center")}
               />
-              {plan.unknown > 0 ? <p className="mt-2 text-xs text-muted">{t("unknownPieces", { count: plan.unknown })}</p> : null}
-              {plan.skipped > 0 ? <p className="mt-2 text-xs text-muted">{t("skippedPieces", { count: plan.skipped })}</p> : null}
-              {!weaponFull ? <p className="mt-2 text-xs text-muted-2">{t("replaceNote")}</p> : null}
+              {preview.unknown > 0 ? <p className="mt-2 text-xs text-muted">{t("unknownPieces", { count: preview.unknown })}</p> : null}
+              {preview.skipped > 0 ? <p className="mt-2 text-xs text-muted">{t("skippedPieces", { count: preview.skipped })}</p> : null}
+              {ready ? <p className="mt-2 text-xs text-muted-2">{t("replaceNote")}</p> : null}
             </div>
           ) : null}
         </div>

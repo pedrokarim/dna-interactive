@@ -1,6 +1,6 @@
 import type { DnaPickerItem } from "@/components/dna/ItemPicker";
 import type { ElementKey } from "@/components/dna/elements";
-import { decodeGameCode, type GameCodeError, type GameCodeSlot } from "./game-code";
+import { decodeGameCode, type GameCodeError, type GameCodeKind, type GameCodeSlot } from "./game-code";
 import type { BuilderCharacterOption } from "./options";
 import { canEquipAsCenter, canEquipOnCharacter } from "./wedge-rules";
 
@@ -12,7 +12,10 @@ export type GameCodeImportSlot = { position: number; item: DnaPickerItem };
 
 export type GameCodeImportPlan =
   | { status: "empty" }
-  | { status: "error"; error: GameCodeError | "unknownTarget" }
+  /** Le texte n'est pas un code du jeu. */
+  | { status: "error"; error: GameCodeError }
+  /** Le format est bon, mais aucun personnage ou arme du site ne porte cet ID. */
+  | { status: "unknownTarget"; kind: GameCodeKind; targetId: number }
   /** Le code est celui d'un autre personnage (ou d'un autre élément du même). */
   | { status: "otherCharacter"; characterId: string; element: ElementKey | null; name: string }
   | {
@@ -84,7 +87,7 @@ export function planGameCodeImport(raw: string, context: GameCodeImportContext):
 
   if (code.kind === "weapon") {
     const weapon = context.weapons.find((item) => item.id === `weapons-${code.targetId}`);
-    if (!weapon) return { status: "error", error: "unknownTarget" };
+    if (!weapon) return { status: "unknownTarget", kind: "weapon", targetId: code.targetId };
     const pool = new Set(
       (weapon.weaponClass === "melee" ? context.weaponWedges.melee : context.weaponWedges.ranged).map((item) => item.id),
     );
@@ -93,7 +96,7 @@ export function planGameCodeImport(raw: string, context: GameCodeImportContext):
   }
 
   const found = findCharacter(context.characters, code.targetId);
-  if (!found) return { status: "error", error: "unknownTarget" };
+  if (!found) return { status: "unknownTarget", kind: "character", targetId: code.targetId };
   if (found.character.id !== context.characterId || found.element !== context.element) {
     const label = found.character.elements.length > 1
       ? `${found.character.name} (${found.character.elements.find((e) => e.key === found.element)?.label ?? found.element})`

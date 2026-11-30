@@ -26,7 +26,17 @@ export interface GameCode {
   centerModId: number | null;
 }
 
-export type GameCodeError = "empty" | "invalid" | "consonance";
+/** Pourquoi un texte collé n'est pas un code du jeu, avec de quoi l'expliquer au joueur. */
+export type GameCodeError =
+  | { reason: "empty" }
+  /** Première lettre autre que C, W ou U. */
+  | { reason: "prefix"; letter: string }
+  /** Caractères hors 0-9 et A-Z (accents, tirets, ponctuation). */
+  | { reason: "characters"; characters: string }
+  /** Code coupé ou collé deux fois : la longueur ne tombe pas sur des groupes de 4. */
+  | { reason: "length"; length: number; kind: GameCodeKind }
+  /** Arme de consonance : format connu, ordre des cases pas encore vérifié. */
+  | { reason: "consonance" };
 
 export type GameCodeDecodeResult = { ok: true; code: GameCode } | { ok: false; error: GameCodeError };
 
@@ -36,12 +46,18 @@ const MAX_ID = 36 ** ID_LENGTH - 1;
 // Le jeu numérote ses cases dans un autre ordre que le site. Rangée du haut du
 // jeu, de gauche à droite : 1, 3, (centre), 4, 2 ; rangée du bas : 5, 7, 8, 6.
 // Le site numérote de gauche à droite. Vérifié sur trois codes copiés en jeu
-// (Lise, Requiem d'épines, Lame en acier) contre nos builds.
+// (Rhythm, Requiem d'épines, Énigme insoluble) contre nos builds.
 // Index = case du jeu - 1, valeur = position sur le site.
 const POSITION_BY_GAME_SLOT = [1, 4, 2, 3, 5, 8, 6, 7] as const;
 const OUTER_SLOTS = POSITION_BY_GAME_SLOT.length;
 
 const KIND_LETTERS: Record<GameCodeKind, string> = { character: "C", weapon: "W" };
+
+/** Longueur d'un code complet : la lettre, la cible, puis 9 cases (personnage) ou 8 (arme). */
+export const GAME_CODE_LENGTH: Record<GameCodeKind, number> = {
+  character: 1 + ID_LENGTH * (2 + OUTER_SLOTS),
+  weapon: 1 + ID_LENGTH * (1 + OUTER_SLOTS),
+};
 
 function toBase36(value: number): string {
   return value.toString(36).toUpperCase().padStart(ID_LENGTH, "0");
@@ -77,16 +93,18 @@ export function encodeGameCode(code: GameCode): string | null {
  */
 export function decodeGameCode(raw: string): GameCodeDecodeResult {
   const value = raw.replace(/\s+/g, "").toUpperCase();
-  if (!value) return { ok: false, error: "empty" };
+  if (!value) return { ok: false, error: { reason: "empty" } };
   const letter = value[0];
-  if (letter === "U") return { ok: false, error: "consonance" };
+  if (letter === "U") return { ok: false, error: { reason: "consonance" } };
   const kind: GameCodeKind | null = letter === "C" ? "character" : letter === "W" ? "weapon" : null;
-  if (!kind || !/^[0-9A-Z]+$/.test(value)) return { ok: false, error: "invalid" };
+  if (!kind) return { ok: false, error: { reason: "prefix", letter } };
+  const strange = value.match(/[^0-9A-Z]/g);
+  if (strange) return { ok: false, error: { reason: "characters", characters: [...new Set(strange)].join(" ") } };
 
+  // Le jeu accepte un code plus court que le complet (cases de fin vides).
   const body = value.slice(1);
-  const maxGroups = 1 + OUTER_SLOTS + (kind === "character" ? 1 : 0);
-  if (body.length < ID_LENGTH || body.length % ID_LENGTH !== 0 || body.length / ID_LENGTH > maxGroups) {
-    return { ok: false, error: "invalid" };
+  if (body.length < ID_LENGTH || body.length % ID_LENGTH !== 0 || value.length > GAME_CODE_LENGTH[kind]) {
+    return { ok: false, error: { reason: "length", length: value.length, kind } };
   }
 
   const groups: number[] = [];
@@ -94,7 +112,6 @@ export function decodeGameCode(raw: string): GameCodeDecodeResult {
     groups.push(parseInt(body.slice(index, index + ID_LENGTH), 36));
   }
   const [targetId, ...modIds] = groups;
-  if (!targetId) return { ok: false, error: "invalid" };
 
   const slots: GameCodeSlot[] = [];
   modIds.slice(0, OUTER_SLOTS).forEach((modId, gameIndex) => {
