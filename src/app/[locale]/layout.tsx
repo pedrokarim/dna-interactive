@@ -1,6 +1,6 @@
 import type { Metadata, ResolvingMetadata } from "next";
 import { ROOT_ICONS } from "@/lib/discord-embed/next";
-import { Cinzel, Cormorant_Garamond, Jost, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -21,31 +21,36 @@ import type { Locale } from "@/i18n/config";
 
 // Polices du design system : Cinzel pour les capitales, Cormorant Garamond
 // pour les titres et les noms, Jost pour l'UI. JetBrains Mono pour le code.
-const cinzel = Cinzel({
+// Fichiers servis par le site (src/app/fonts/, sous-ensemble latin des polices
+// variables de Google Fonts) : next/font/google les téléchargeait à chaque build,
+// et Turbopack échoue quand Google renvoie ses URL « l/font?kit=…&skey=… ».
+const cinzel = localFont({
+  src: "../fonts/cinzel-latin.woff2",
   variable: "--font-cinzel",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: "500 700",
   display: "swap",
 });
 
-const cormorant = Cormorant_Garamond({
+const cormorant = localFont({
+  src: [
+    { path: "../fonts/cormorant-garamond-latin.woff2", weight: "400 600", style: "normal" },
+    { path: "../fonts/cormorant-garamond-latin-italic.woff2", weight: "400 600", style: "italic" },
+  ],
   variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
   display: "swap",
 });
 
-const jost = Jost({
+const jost = localFont({
+  src: "../fonts/jost-latin.woff2",
   variable: "--font-jost",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: "300 500",
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const jetbrainsMono = localFont({
+  src: "../fonts/jetbrains-mono-latin.woff2",
   variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
+  weight: "100 800",
 });
 
 const localeToHtmlLang: Record<string, string> = {
