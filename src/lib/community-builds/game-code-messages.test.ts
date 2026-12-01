@@ -15,6 +15,8 @@ const VALUES = {
   expected: 41,
   id: 1234,
   count: 2,
+  consonance: "Icarus",
+  target: "weapon",
 };
 
 describe("messages du code du jeu", () => {
@@ -25,7 +27,7 @@ describe("messages du code du jeu", () => {
       expect(keys.length).toBeGreaterThan(40);
       const t = createTranslator({ locale, messages, namespace: "gameCode" });
       for (const key of keys) {
-        for (const kind of ["character", "weapon"]) {
+        for (const kind of ["character", "weapon", "consonance"]) {
           const text = t(key as never, { ...VALUES, kind } as never);
           expect(text, `${locale}.${key}`).not.toMatch(/gameCode\.|[{}]/);
         }

@@ -15,6 +15,7 @@ const context = (characterId: string, element: GameCodeImportContext["element"])
 // Codes copiés en jeu (voir game-code.test.ts).
 const SPLISE_CODE = "C035Z142U17BI13OX13LY13XG13XG13XG13XG13XE";
 const REQUIEM_CODE = "W0FW714WI14WG14WC0X6J14WH0XFY14WF0X6I";
+const CONSONANCE_CODE = "U000016FU16FW16FT16IM";
 
 describe("import d'un code du jeu dans le builder", () => {
   it("remplit les huit cases et le centre du bon personnage", () => {
@@ -55,6 +56,23 @@ describe("import d'un code du jeu dans le builder", () => {
     expect(plan.weapon.id).toBe("weapons-20599");
     expect(plan.slots).toHaveLength(8);
     expect(plan.unknown + plan.skipped).toBe(0);
+  });
+
+  it("pose un code de consonance sur l'arme de consonance du personnage ouvert", () => {
+    const psyche = options.characters.find((c) => c.id === "char-saiqi")!;
+    const element = psyche.elements[0].key;
+    const plan = planGameCodeImport(CONSONANCE_CODE, context("char-saiqi", element));
+    expect(plan.status).toBe("consonance");
+    if (plan.status !== "consonance") return;
+    expect(plan.weapon.id).toBe(psyche.consonanceByElement[element]?.id);
+    expect(plan.slots.map((slot) => [slot.position, slot.item.id])).toEqual([
+      [1, "mods-55002"],
+      [2, "mods-55001"],
+      [3, "mods-55102"],
+      [4, "mods-55004"],
+    ]);
+    // Le code ne dit pas à qui il appartient : sans consonance, on le dit.
+    expect(planGameCodeImport(CONSONANCE_CODE, context("char-aote", "Wind"))).toEqual({ status: "noConsonance" });
   });
 
   it("compte à part les pièces inconnues et signale une cible inconnue", () => {

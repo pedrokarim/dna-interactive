@@ -31,7 +31,7 @@ export function GameCodeHelpButton({ className }: { className?: string }) {
         title={t("howTo")}
         aria-label={t("howTo")}
         className={cn(
-          "grid h-8 w-8 shrink-0 place-items-center rounded-md border border-white/15 text-muted transition-colors hover:border-gold/45 hover:text-gold-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/70",
+          "grid h-[1.875rem] w-[1.875rem] shrink-0 place-items-center rounded-md border border-white/15 text-muted transition-colors hover:border-gold/45 hover:text-gold-bright focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/70",
           className,
         )}
       >
@@ -73,15 +73,15 @@ export function GameCodeCopyButton({
     } catch {
       setResult({ code, ok: false });
     }
-    captureAnalytics("game_code_copied", { source, kind: code.startsWith("C") ? "character" : "weapon" });
+    captureAnalytics("game_code_copied", { source, kind: code.startsWith("C") ? "character" : code.startsWith("U") ? "consonance" : "weapon" });
   }
 
   return (
     <div className={cn("flex min-w-0 flex-col gap-1.5", align === "end" ? "items-end" : "items-start", className)}>
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-1.5">
         <DnaButton
-          variant="ghost"
-          className="px-3 py-1.5 text-xs"
+          variant="gold"
+          size="sm"
           icon={<ClipboardCopy className="h-3.5 w-3.5" aria-hidden />}
           onClick={copy}
         >

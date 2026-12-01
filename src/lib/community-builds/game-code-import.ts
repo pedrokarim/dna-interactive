@@ -15,7 +15,9 @@ export type GameCodeImportPlan =
   /** Le texte n'est pas un code du jeu. */
   | { status: "error"; error: GameCodeError }
   /** Le format est bon, mais aucun personnage ou arme du site ne porte cet ID. */
-  | { status: "unknownTarget"; kind: GameCodeKind; targetId: number }
+  | { status: "unknownTarget"; kind: Exclude<GameCodeKind, "consonance">; targetId: number }
+  /** Code d'arme de consonance, alors que le personnage ouvert n'en a pas. */
+  | { status: "noConsonance" }
   /** Le code est celui d'un autre personnage (ou d'un autre élément du même). */
   | { status: "otherCharacter"; characterId: string; element: ElementKey | null; name: string }
   | {
@@ -29,6 +31,14 @@ export type GameCodeImportPlan =
     }
   | {
       status: "weapon";
+      weapon: DnaPickerItem;
+      slots: GameCodeImportSlot[];
+      unknown: number;
+      skipped: number;
+    }
+  | {
+      status: "consonance";
+      /** L'arme de consonance du personnage ouvert : le code ne dit pas laquelle. */
       weapon: DnaPickerItem;
       slots: GameCodeImportSlot[];
       unknown: number;
@@ -59,6 +69,7 @@ function pickPieces(
   slots: GameCodeSlot[],
   mods: Map<string, DnaPickerItem>,
   accepts: (item: DnaPickerItem) => boolean,
+  allowDuplicates = false,
 ) {
   const kept: GameCodeImportSlot[] = [];
   const seen = new Set<string>();
@@ -68,7 +79,7 @@ function pickPieces(
     const item = mods.get(`mods-${slot.modId}`);
     if (!item) {
       unknown += 1;
-    } else if (!accepts(item) || (seen.has(item.id) && !item.wedge?.stackable)) {
+    } else if (!accepts(item) || (!allowDuplicates && seen.has(item.id) && !item.wedge?.stackable)) {
       skipped += 1;
     } else {
       seen.add(item.id);
@@ -84,6 +95,16 @@ export function planGameCodeImport(raw: string, context: GameCodeImportContext):
   if (!decoded.ok) return { status: "error", error: decoded.error };
   const { code } = decoded;
   const mods = new Map(context.mods.map((item) => [item.id, item]));
+
+  if (code.kind === "consonance") {
+    // Le jeu écrit 0000 à la place de l'arme : le code va sur celle du personnage ouvert.
+    const current = context.characters.find((character) => character.id === context.characterId);
+    const weapon = context.element ? current?.consonanceByElement[context.element] ?? null : null;
+    if (!weapon) return { status: "noConsonance" };
+    // Comme le picker et le serveur pour la consonance : toute pièce connue est acceptée.
+    const { kept, unknown, skipped } = pickPieces(code.slots, mods, () => true, true);
+    return { status: "consonance", weapon, slots: kept, unknown, skipped };
+  }
 
   if (code.kind === "weapon") {
     const weapon = context.weapons.find((item) => item.id === `weapons-${code.targetId}`);

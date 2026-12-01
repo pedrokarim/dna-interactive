@@ -20,13 +20,14 @@ import {
   type GameCodeImportSlot,
 } from "@/lib/community-builds/game-code-import";
 
-export type GameCodeImportResult = Extract<GameCodeImportPlan, { status: "character" | "weapon" }>;
+export type GameCodeImportResult = Extract<GameCodeImportPlan, { status: "character" | "weapon" | "consonance" }>;
 
 /** Ce que la fenêtre importe, selon l'endroit d'où on l'ouvre. */
 export type GameCodeImportTarget =
   | { kind: "character" }
   | { kind: "weapon"; weaponId: string; weaponName: string }
-  /** Panneau Import / Export : un code de personnage ou d'arme. */
+  | { kind: "consonance"; weaponName: string }
+  /** Panneau Import / Export : un code de personnage, d'arme ou de consonance. */
   | { kind: "any" };
 
 /**
@@ -37,7 +38,7 @@ export type GameCodeImportTarget =
 type Verdict =
   | { kind: "empty" }
   | { kind: "ready" }
-  | { kind: "format" | "unsupported" | "invalid" | "full"; text: string }
+  | { kind: "format" | "invalid" | "full"; text: string }
   | { kind: "place"; text: string; action?: { label: string; run: () => void } };
 
 /** Les pièces lues dans le code, case par case, avant de les poser. */
@@ -118,7 +119,7 @@ export function GameCodeImportDialog({
         return { kind: "empty" };
       case "error": {
         const error = plan.error;
-        if (error.reason === "consonance") return { kind: "unsupported", text: t("errorConsonance") };
+        if (error.reason === "dye") return { kind: "place", text: t("errorDye") };
         if (error.reason === "prefix") return { kind: "format", text: t("errorPrefix", { letter: error.letter }) };
         if (error.reason === "characters") return { kind: "format", text: t("errorCharacters", { characters: error.characters }) };
         if (error.reason === "length") {
@@ -131,6 +132,8 @@ export function GameCodeImportDialog({
       }
       case "unknownTarget":
         return { kind: "invalid", text: t("errorUnknownTarget", { kind: plan.kind, id: plan.targetId }) };
+      case "noConsonance":
+        return { kind: "place", text: t("noConsonance", { name: characterName }) };
       case "otherCharacter":
         return {
           kind: "place",
@@ -154,7 +157,7 @@ export function GameCodeImportDialog({
           ? { kind: "full", text: `${t("placeWeaponInCharacter", { weapon: plan.weapon.name })} ${t("weaponListFull")}` }
           : { kind: "place", text: t("placeWeaponInCharacter", { weapon: plan.weapon.name }), action: elsewhere };
       }
-      if (target.kind === "weapon" && target.weaponId !== plan.weapon.id) {
+      if (target.kind === "consonance" || (target.kind === "weapon" && target.weaponId !== plan.weapon.id)) {
         return full
           ? { kind: "full", text: `${t("placeOtherWeapon", { other: plan.weapon.name, weapon: target.weaponName })} ${t("weaponListFull")}` }
           : { kind: "place", text: t("placeOtherWeapon", { other: plan.weapon.name, weapon: target.weaponName }), action: elsewhere };
@@ -162,7 +165,21 @@ export function GameCodeImportDialog({
       return full ? { kind: "full", text: t("weaponListFull") } : { kind: "ready" };
     }
 
-    if (target.kind === "weapon") {
+    // Une consonance n'a pas d'autre place possible que celle du personnage ouvert.
+    if (plan.status === "consonance") {
+      if (target.kind === "consonance" || target.kind === "any") return { kind: "ready" };
+      return {
+        kind: "place",
+        text: t("placeConsonance", {
+          target: target.kind,
+          weapon: target.kind === "weapon" ? target.weaponName : "",
+          consonance: plan.weapon.name,
+        }),
+        action: { label: t("importOn", { name: plan.weapon.name }), run: () => importAndClose(plan) },
+      };
+    }
+
+    if (target.kind === "weapon" || target.kind === "consonance") {
       return {
         kind: "place",
         text: t("placeCharacterInWeapon", { name: characterName, weapon: target.weaponName }),
@@ -172,11 +189,10 @@ export function GameCodeImportDialog({
     return { kind: "ready" };
   })();
 
-  const ready = verdict.kind === "ready" && (plan.status === "character" || plan.status === "weapon");
-  const preview = plan.status === "character" || plan.status === "weapon" ? plan : null;
+  const preview = plan.status === "character" || plan.status === "weapon" || plan.status === "consonance" ? plan : null;
+  const ready = verdict.kind === "ready" && preview !== null;
   const verdictTitle: Record<Exclude<Verdict["kind"], "empty" | "ready">, string> = {
     format: t("titleFormat"),
-    unsupported: t("titleUnsupported"),
     invalid: t("titleInvalid"),
     place: t("titlePlace"),
     full: t("titleFull"),
@@ -188,7 +204,9 @@ export function GameCodeImportDialog({
       ? t("targetCharacter", { name: characterName })
       : target.kind === "weapon"
         ? t("targetWeapon", { weapon: target.weaponName })
-        : t("targetAny");
+        : target.kind === "consonance"
+          ? t("targetConsonance", { weapon: target.weaponName })
+          : t("targetAny");
 
   return (
     <DnaDialog
@@ -264,7 +282,7 @@ export function GameCodeImportDialog({
               </p>
               <p className="mt-1 text-xs leading-relaxed text-parch/90">{verdict.text}</p>
               {verdict.kind === "place" && verdict.action ? (
-                <DnaButton variant="ghost" className="mt-2.5 px-3 py-1.5 text-xs" onClick={verdict.action.run}>
+                <DnaButton variant="ghost" size="sm" className="mt-2.5" onClick={verdict.action.run}>
                   {verdict.action.label}
                 </DnaButton>
               ) : null}
@@ -276,7 +294,9 @@ export function GameCodeImportDialog({
               <p className="text-xs font-medium text-parch">
                 {preview.status === "weapon"
                   ? t("previewWeapon", { name: preview.weapon.name })
-                  : t("previewCharacter", { name: characterName })}
+                  : preview.status === "consonance"
+                    ? t("previewConsonance", { name: preview.weapon.name })
+                    : t("previewCharacter", { name: characterName })}
               </p>
               <PiecesPreview
                 slots={preview.slots}

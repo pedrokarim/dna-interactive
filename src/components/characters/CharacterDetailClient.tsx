@@ -102,7 +102,7 @@ import {
 import { BuildLocalizedText } from "@/components/characters/BuildLocalizedText";
 import { CLIP_LEFT, CLIP_RIGHT, DemonWedgeLayout } from "@/components/characters/DemonWedgeLayout";
 import type { CommunityBuildPayload } from "@/lib/community-builds/validation";
-import { characterGameCode, gameCharIdFor, weaponGameCode } from "@/lib/community-builds/game-code";
+import { characterGameCode, consonanceGameCode, gameCharIdFor, weaponGameCode } from "@/lib/community-builds/game-code";
 import { GameCodeCopyButton } from "@/components/game-code/GameCodeCopyButton";
 import {
   charactersFavoritesAtom,
@@ -1552,6 +1552,9 @@ export function BuildTabContent({
     build.demonWedges.slots.map((slot) => ({ position: slot.position, itemId: slot.item?.itemId })),
     build.demonWedges.centerItem?.itemId,
   );
+  const consonanceCode = build.consonanceWeapon
+    ? consonanceGameCode(build.consonanceWeapon.slots.map((slot) => slot.itemId))
+    : null;
 
   return (
     <div className="space-y-3 md:space-y-5">
@@ -1814,10 +1817,13 @@ export function BuildTabContent({
       {/* --- Consonance Weapon --- */}
       {hasConsonance && build.consonanceWeapon && (
         <section className="relative border border-line/25 bg-panel/85 backdrop-blur-sm p-3 md:p-5 [&:has(.group:hover)]:z-50">
-          <h2 className="flex items-center gap-2 text-base md:text-lg font-semibold text-parch">
-            <Swords className="h-4 w-4 text-gold/80" />
-            {t('consonanceTitle')}
-          </h2>
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <h2 className="flex items-center gap-2 pt-1 text-base md:text-lg font-semibold text-parch">
+              <Swords className="h-4 w-4 text-gold/80" />
+              {t('consonanceTitle')}
+            </h2>
+            <GameCodeCopyButton code={consonanceCode} source="character-build" />
+          </div>
           {build.consonanceWeapon.slots.length > 0 && (() => {
             const cw = build.consonanceWeapon!;
             const weaponIcon = cw.icon;
