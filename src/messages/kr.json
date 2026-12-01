@@ -2693,7 +2693,7 @@
     "builds": {
       "remove": "빌드 {label} 제거",
       "removeTitle": "이 빌드를 제거할까요?",
-      "removeMessage": "'{label}'만 요구하는 항목이 플랜에서 빠집니다. 나머지는 유지됩니다."
+      "removeMessage": "‘{label}’만 요구하는 항목이 플랜에서 빠집니다. 나머지는 유지됩니다."
     },
     "reset": {
       "button": "플랜 비우기",
@@ -2703,7 +2703,7 @@
     "undo": {
       "step": "{name}: {step} 완료.",
       "remove": "{name}을(를) 플랜에서 뺐습니다.",
-      "removeBuild": "빌드 '{label}'을(를) 플랜에서 뺐습니다.",
+      "removeBuild": "빌드 ‘{label}’을(를) 플랜에서 뺐습니다.",
       "reset": "플랜을 비웠습니다.",
       "button": "실행 취소",
       "dismiss": "닫기"
@@ -2747,7 +2747,7 @@
     },
     "view": {
       "only": "이 빌드만 보기",
-      "active": "빌드 '{label}'만 표시 중입니다.",
+      "active": "빌드 ‘{label}’만 표시 중입니다.",
       "all": "전체 플랜"
     }
   },
@@ -2891,7 +2891,7 @@
     "titlePlace": "이 코드를 넣을 곳이 아닙니다",
     "titleFull": "빌드에 자리가 없습니다",
     "errorPrefix": "게임 코드는 C(캐릭터), W(무기), U(컨소넌스 무기) 중 하나로 시작합니다. 이 코드는 「{letter}」(으)로 시작합니다.",
-    "errorDye": "이것은 외형 염색 코드이며 악마의 쐐기 코드가 아닙니다. 사이트는 염색 코드를 읽지 않습니다. 게임의 염색 화면에서 불러오세요.",
+    "errorDye": "이것은 외형 염색 코드이며 악마의 쐐기 코드가 아닙니다. 사이트의 외형 페이지에서 읽거나 게임의 염색 화면에서 불러오세요.",
     "errorCharacters": "게임 코드에는 숫자와 알파벳만 들어갑니다. 이 코드에 포함된 문자: {characters}",
     "errorLength": "이 코드는 {length}자입니다. {kind, select, character {캐릭터} consonance {컨소넌스 무기} other {무기}} 코드는 {expected}자이므로, 잘렸거나 두 번 붙여 넣은 것 같습니다.",
     "errorNoPieces": "형식은 맞지만, 이 코드의 쐐기는 사이트에 없거나 이 빌드에 장착할 수 없습니다.",
@@ -2907,5 +2907,39 @@
     "previewConsonance": "컨소넌스 무기: {name}",
     "targetConsonance": "컨소넌스 무기 「{weapon}」의 데몬 웨지에 불러옵니다",
     "importedConsonance": "게임 코드에서 컨소넌스 무기 「{name}」의 데몬 웨지를 불러왔습니다."
+  },
+  "dyeCode": {
+    "title": "염색",
+    "intro": "게임의 염색 화면에서 복사한 코드를 붙여 넣거나, {count}개 부위마다 색을 고르세요. 게임에 붙여 넣을 코드를 사이트가 만들어 줍니다.",
+    "placeholder": "게임 염색 코드",
+    "readButton": "코드 읽기",
+    "lookupTitle": "염색 코드 읽기",
+    "lookupIntro": "게임의 염색 화면에서 복사한 코드를 붙여 넣으면 그 의상·헤어·무기 스킨을 색과 함께 엽니다.",
+    "lookupButton": "열기",
+    "errorEmpty": "먼저 코드를 붙여 넣으세요.",
+    "errorPrefix": "염색 코드는 C(의상), H(헤어), W(무기 스킨)로 시작합니다. 이 코드는 ‘{letter}’(으)로 시작합니다.",
+    "errorCharacters": "염색 코드에는 숫자와 영문자만 들어갑니다. 불필요한 문자: {characters}",
+    "errorLength": "이 코드는 {length}자라 길이가 맞지 않습니다. 잘렸거나 두 번 붙여 넣은 것 같습니다.",
+    "otherSkin": "이 코드는 ‘{name}’의 코드입니다.",
+    "openOther": "그 페이지를 색과 함께 열기",
+    "unknownSkin": "이 코드는 사이트에 없는 외형을 가리킵니다(ID {id}).",
+    "read": "{count, plural, =0 {코드를 읽었습니다. 염색된 부위가 없습니다.} other {코드를 읽었습니다. 염색된 부위 #개.}}",
+    "copyFailed": "브라우저가 복사를 막았습니다. 코드를 직접 선택하세요.",
+    "zonesTitle": "부위",
+    "resetAll": "모두 원래대로",
+    "zoneLabel": "부위 {number}: {color}",
+    "original": "원래 색",
+    "paletteTitle": "부위 {number}의 색",
+    "restrictedPart": "게임에서 이 부위에는 이 색들만 쓸 수 있습니다.",
+    "colorLabel": "{dye}, 색 {index}",
+    "codeTitle": "게임용 코드",
+    "copyCode": "코드 복사",
+    "copyLink": "링크 복사",
+    "copiedCode": "코드를 복사했습니다.",
+    "copiedLink": "링크를 복사했습니다. 이 페이지를 이 색으로 엽니다.",
+    "howToImport": "게임에서 염색 화면의 공유 버튼으로 설정을 불러온 뒤 코드를 붙여 넣으세요.",
+    "usageTitle": "사용하는 염료",
+    "usageEmpty": "염색된 부위가 없습니다.",
+    "zonesCount": "{count, plural, other {#개 부위}}"
   }
 }

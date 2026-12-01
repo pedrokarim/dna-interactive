@@ -3,15 +3,18 @@ import { getTranslations } from "next-intl/server";
 import { ChevronRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import BannersShowcase from "@/components/cosmetics/BannersShowcase";
+import DyeCodeLookup from "@/components/cosmetics/DyeCodeLookup";
 import { DnaCornerBrackets } from "@/components/dna/CornerBrackets";
 import { DnaSectionLabel } from "@/components/dna/SectionLabel";
 import { GameGlyph } from "@/components/icons/GameGlyph";
 import { getCosmeticsCatalog, subcategoryLabel } from "@/lib/cosmetics/catalog";
 import { getBannerSummaries } from "@/lib/cosmetics/banners";
+import { getDyeTargets } from "@/lib/cosmetics/dye-view";
 
 export default async function CosmeticsHubPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations("cosmetics");
+  const tDye = await getTranslations("dyeCode");
   const lang = locale.toUpperCase();
   const catalog = getCosmeticsCatalog();
   const banners = getBannerSummaries(lang);
@@ -48,6 +51,12 @@ export default async function CosmeticsHubPage({ params }: { params: Promise<{ l
           </Link>
         </div>
         <BannersShowcase banners={banners} />
+      </section>
+
+      {/* Code de teinture copié en jeu : ouvre la fiche de l'apparence avec ses couleurs */}
+      <section className="space-y-4">
+        <DnaSectionLabel>{tDye("lookupTitle")}</DnaSectionLabel>
+        <DyeCodeLookup targets={getDyeTargets(lang)} />
       </section>
 
       {/* Catégories de la garde-robe */}

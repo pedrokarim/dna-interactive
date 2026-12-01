@@ -853,3 +853,9 @@ body:has(.map-page) .grecaptcha-badge {
   .dna-sheet { animation-name: dna-sheet-in-up; }
 }
 .dna-fade-in { animation: dna-fade-in 0.2s ease-out both; }
+
+/* Zone de teinture laissée à la couleur d'origine : hachures, pour la distinguer
+   d'une teinte claire (CosmeticDyePanel). */
+.dna-dye-original {
+  background: repeating-linear-gradient(45deg, rgb(255 255 255 / 0.22) 0 3px, transparent 3px 6px);
+}

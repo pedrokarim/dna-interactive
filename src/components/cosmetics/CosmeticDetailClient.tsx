@@ -2,7 +2,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ComponentProps } from "react";
 import { ArrowLeft, Box, EyeOff, Heart } from "lucide-react";
 import { useAtom } from "jotai";
 import type { CosmeticDetailView } from "@/lib/cosmetics/detail";
@@ -17,12 +17,19 @@ import { DnaItemIcon } from "@/components/dna/ItemIcon";
 import { RARITIES, rarityAttr, toRarityLevel } from "@/components/dna/rarity";
 import { cn } from "@/components/dna/cn";
 import BannerStatusTag from "./BannerStatusTag";
+import CosmeticDyePanel from "./CosmeticDyePanel";
 
 /** Ordre des visuels dans le sélecteur de la scène. */
 const VISUAL_ORDER: VisualKey[] = ["bust", "portrait", "wide", "icon"];
 type StageView = VisualKey | "model3d";
 
-export default function CosmeticDetailClient({ cosmetic }: { cosmetic: CosmeticDetailView }) {
+export default function CosmeticDetailClient({
+  cosmetic,
+  dye = null,
+}: {
+  cosmetic: CosmeticDetailView;
+  dye?: ComponentProps<typeof CosmeticDyePanel> | null;
+}) {
   const t = useTranslations("cosmetics");
   const tc = useTranslations("common");
   const locale = useLocale();
@@ -265,6 +272,8 @@ export default function CosmeticDetailClient({ cosmetic }: { cosmetic: CosmeticD
           <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-parch/85 md:text-base">{cosmetic.description}</p>
         </DnaPanel>
       ) : null}
+
+      {dye ? <CosmeticDyePanel {...dye} /> : null}
 
       {cosmetic.characters.length > 1 ? (
         <DnaPanel className="p-4 md:p-6">

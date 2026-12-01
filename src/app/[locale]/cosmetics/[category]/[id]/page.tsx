@@ -6,6 +6,8 @@ import CosmeticDetailClient from "@/components/cosmetics/CosmeticDetailClient";
 import ItemsSuspenseFallback from "@/components/items/ItemsSuspenseFallback";
 import { getCosmetic, pickText } from "@/lib/cosmetics/catalog";
 import { buildCosmeticDetailView } from "@/lib/cosmetics/detail";
+import { dyeKindForCategory } from "@/lib/cosmetics/dye-code";
+import { getDyeItems, getDyeTargets } from "@/lib/cosmetics/dye-view";
 import { generatePageMetadata } from "@/lib/metadata";
 
 type CosmeticDetailPageProps = {
@@ -50,10 +52,15 @@ export default async function CosmeticDetailPage({ params }: CosmeticDetailPageP
   if (!item) notFound();
   const tc = await getTranslations("common");
   const view = buildCosmeticDetailView(item, locale.toUpperCase());
+  // Tenues, coiffures et skins d'arme se teignent : panneau de lecture des codes de teinture.
+  const dyeKind = dyeKindForCategory(category);
+  const dye = dyeKind
+    ? { kind: dyeKind, skinId: item.gameId, dyeItems: getDyeItems(locale.toUpperCase()), targets: getDyeTargets(locale.toUpperCase()) }
+    : null;
 
   return (
     <Suspense fallback={<ItemsSuspenseFallback title={tc("loading")} />}>
-      <CosmeticDetailClient cosmetic={view} />
+      <CosmeticDetailClient cosmetic={view} dye={dye} />
     </Suspense>
   );
 }

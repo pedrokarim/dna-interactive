@@ -12,6 +12,8 @@
 // (code copié en jeu par Karim le 30/11/2026 : U000016FU16FW16FT16IM) : le code
 // ne dit donc pas à quel personnage il appartient.
 
+import { looksLikeDyeCode } from "@/lib/cosmetics/dye-code";
+
 export type GameCodeKind = "character" | "weapon" | "consonance";
 
 export interface GameCodeSlot {
@@ -98,19 +100,8 @@ export function encodeGameCode(code: GameCode): string | null {
   return parts.join("");
 }
 
-// Le jeu partage aussi les teintures d'une apparence (ModModel_DyePlanCopyModeComp.lua,
-// GenerateShareCommunityCopyCode) : C tenue, W skin d'arme, H coiffure, puis l'ID de
-// l'apparence sur 10 caractères base 36, puis 2 caractères par zone de couleur.
-// Il partage les lettres C et W avec les Demon Wedges, mais un ID d'apparence tient
-// sur 6 caractères : ses 4 premiers valent toujours 0000, ce qu'aucun personnage ni
-// aucune arme n'a (code copié en jeu par Karim le 01/12/2026 : C000000BD12000000000000000000).
-function isDyeCode(value: string): boolean {
-  const letter = value[0];
-  if (letter !== "C" && letter !== "W" && letter !== "H") return false;
-  if (value.length < 11 || (value.length - 11) % 2 !== 0) return false;
-  return letter === "H" || value.slice(1, 5) === "0000";
-}
-
+// Le jeu partage aussi les teintures d'une apparence par un code en C, W ou H : il est
+// reconnu (src/lib/cosmetics/dye-code.ts) pour dire au joueur qu'il s'est trompé d'outil.
 /**
  * Lit un code collé par un joueur. Tolère les espaces et les minuscules ; ne
  * vérifie pas que les ID existent, c'est le rôle de l'appelant.
@@ -119,7 +110,7 @@ export function decodeGameCode(raw: string): GameCodeDecodeResult {
   const value = raw.replace(/\s+/g, "").toUpperCase();
   if (!value) return { ok: false, error: { reason: "empty" } };
   const letter = value[0];
-  if (isDyeCode(value)) return { ok: false, error: { reason: "dye" } };
+  if (looksLikeDyeCode(value)) return { ok: false, error: { reason: "dye" } };
   const kind: GameCodeKind | undefined = KIND_BY_LETTER[letter];
   if (!kind) return { ok: false, error: { reason: "prefix", letter } };
   const strange = value.match(/[^0-9A-Z]/g);
