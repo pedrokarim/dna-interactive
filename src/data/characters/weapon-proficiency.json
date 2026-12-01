@@ -583,6 +583,18 @@
         "Katana"
       ]
     },
+    "3203": {
+      "base": [
+        "Swordwhip",
+        "Pistol"
+      ],
+      "extra": [
+        "Sword",
+        "Polearm",
+        "Dualblade",
+        "Katana"
+      ]
+    },
     "3301": {
       "base": [
         "Polearm",

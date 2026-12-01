@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-10-20T09:39:39.686Z",
- "gameVersion": 170,
+ "generatedAt": "2026-12-01T18:52:51.717Z",
+ "gameVersion": 180,
  "categories": [
   {
    "kind": "outfit",
    "slug": "outfits",
-   "count": 62,
+   "count": 66,
    "tabIcon": "/assets/cosmetics/tab/T_Tab_Fashion_Clothing.png",
-   "sample": "/assets/cosmetics/outfit/T_Head_SpLise.png",
+   "sample": "/assets/cosmetics/outfit/T_Head_Kajia.png",
    "subcategories": [
     {
      "id": "series",
@@ -16,12 +16,12 @@
     },
     {
      "id": "signature",
-     "count": 21,
+     "count": 24,
      "label": null
     },
     {
      "id": "default",
-     "count": 33,
+     "count": 34,
      "label": null
     }
    ]
@@ -29,15 +29,15 @@
   {
    "kind": "hairstyle",
    "slug": "hairstyles",
-   "count": 50,
+   "count": 51,
    "tabIcon": "/assets/cosmetics/tab/T_Tab_Fashion_Hair.png",
-   "sample": "/assets/cosmetics/hairstyle/T_Fashion_SPLise_01.png",
+   "sample": "/assets/cosmetics/hairstyle/T_Fashion_Kajia_01.png",
    "subcategories": []
   },
   {
    "kind": "accessory",
    "slug": "accessories",
-   "count": 511,
+   "count": 554,
    "tabIcon": "/assets/cosmetics/tab/T_Tab_Accessory.png",
    "sample": "/assets/cosmetics/accessory/T_Fashion_Waist15.png",
    "subcategories": [
@@ -56,7 +56,7 @@
     },
     {
      "id": "head",
-     "count": 154,
+     "count": 161,
      "label": {
       "FR": "Tête",
       "EN": "Head",
@@ -69,7 +69,7 @@
     },
     {
      "id": "face",
-     "count": 101,
+     "count": 113,
      "label": {
       "FR": "Visage",
       "EN": "Face",
@@ -82,7 +82,7 @@
     },
     {
      "id": "back",
-     "count": 71,
+     "count": 79,
      "label": {
       "FR": "Accessoire dorsal – Haut",
       "EN": "Upper-Backpiece",
@@ -95,7 +95,7 @@
     },
     {
      "id": "tail",
-     "count": 73,
+     "count": 85,
      "label": {
       "FR": "Accessoire dorsal – Bas",
       "EN": "Lower-Backpiece",
@@ -108,7 +108,7 @@
     },
     {
      "id": "waist",
-     "count": 66,
+     "count": 70,
      "label": {
       "FR": "Taille",
       "EN": "Waist",
@@ -137,7 +137,7 @@
   {
    "kind": "effect",
    "slug": "effects",
-   "count": 103,
+   "count": 114,
    "tabIcon": "/assets/cosmetics/tab/T_Tab_Fashion_Fx.png",
    "sample": "/assets/cosmetics/effect/T_Fashion_Fx08_01.png",
    "subcategories": [
@@ -156,7 +156,7 @@
     },
     {
      "id": "footprint",
-     "count": 35,
+     "count": 39,
      "label": {
       "FR": "Effets de pas",
       "EN": "Footprint Effects",
@@ -169,7 +169,7 @@
     },
     {
      "id": "aura",
-     "count": 35,
+     "count": 39,
      "label": {
       "FR": "Aura",
       "EN": "Aura",
@@ -182,7 +182,7 @@
     },
     {
      "id": "plunging-attack",
-     "count": 9,
+     "count": 10,
      "label": {
       "FR": "Effet d’attaque plongeante",
       "EN": "Plunging Attack Effect",
@@ -195,7 +195,7 @@
     },
     {
      "id": "helix-leap",
-     "count": 18,
+     "count": 20,
      "label": {
       "FR": "Effet de Bond Cyclonique",
       "EN": "Helix Leap Effect",
@@ -232,7 +232,7 @@
   {
    "kind": "weaponSkin",
    "slug": "weapon-skins",
-   "count": 76,
+   "count": 78,
    "tabIcon": "/assets/cosmetics/tab/T_Tab_CloseIn_Weapons.png",
    "sample": "/assets/cosmetics/weaponSkin/T_Head_Claymore_Qunxing.png",
    "subcategories": [
@@ -316,7 +316,7 @@
     },
     {
      "id": "pistol",
-     "count": 2,
+     "count": 4,
      "label": {
       "FR": "Pistolet",
       "EN": "Pistol",

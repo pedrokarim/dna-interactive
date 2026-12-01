@@ -447,9 +447,9 @@
         "intronEffects": [
           "[Arcshot] shots have no recoil. Firing an [Electrified Sniper Bullet] with [Arcshot] additionally triggers [Surge Strike] once. This trigger consumes no Sanity and does not end [Deadeye Domain].",
           "While in [Deadeye Domain], gain Invisibility if other allies are detectable by enemies. Hold the Combat Skill to automatically lock onto elite enemies. Hold the Combat Skill again or exit [Deadeye Domain] to cancel the lock.\nWhile in [Deadeye Domain], when Skill Speed exceeds #1, Skill DMG dealt gains an independent damage multiplier equal to [Skill Speed × #5]%.",
-          "[Surge Strike] Level +2; [Vortex Shot] Level +1.",
+          "[Surge Strike] Level +2; [Electro Coordination] Level +1.",
           "While in [Deadeye Domain], gain a additional stack of [Steady Aim] every #2s. Each stack of [Steady Aim] additionally grants +#3 Morale.",
-          "[Electro Coordination] Level +2; [Vortex Shot] Level +1.",
+          "[Vortex Shot] Level +2; [Electro Coordination] Level +1.",
           "Enemies within a radius of #6 can be seen through terrain, and [Surge Strike] can deal damage through terrain. While in [Deadeye Domain], increase Rhythm's PEN stats by #4."
         ]
       },
@@ -462,9 +462,9 @@
         "intronEffects": [
           "[Arcshot] shots have no recoil. Firing an [Electrified Sniper Bullet] with [Arcshot] additionally triggers [Surge Strike] once. This trigger consumes no Sanity and does not end [Deadeye Domain].",
           "While in [Deadeye Domain], gain Invisibility if other allies are detectable by enemies. Hold the Combat Skill to automatically lock onto elite enemies. Hold the Combat Skill again or exit [Deadeye Domain] to cancel the lock.\nWhile in [Deadeye Domain], when Skill Speed exceeds #1, Skill DMG dealt gains an independent damage multiplier equal to [Skill Speed × #5]%.",
-          "[Surge Strike] Level +2; [Vortex Shot] Level +1.",
+          "[Surge Strike] Level +2; [Electro Coordination] Level +1.",
           "While in [Deadeye Domain], gain a additional stack of [Steady Aim] every #2s. Each stack of [Steady Aim] additionally grants +#3 Morale.",
-          "[Electro Coordination] Level +2; [Vortex Shot] Level +1.",
+          "[Vortex Shot] Level +2; [Electro Coordination] Level +1.",
           "Enemies within a radius of #6 can be seen through terrain, and [Surge Strike] can deal damage through terrain. While in [Deadeye Domain], increase Rhythm's PEN stats by #4."
         ]
       },
@@ -477,9 +477,9 @@
         "intronEffects": [
           "[Arcshot] shots have no recoil. Firing an [Electrified Sniper Bullet] with [Arcshot] additionally triggers [Surge Strike] once. This trigger consumes no Sanity and does not end [Deadeye Domain].",
           "While in [Deadeye Domain], gain Invisibility if other allies are detectable by enemies. Hold the Combat Skill to automatically lock onto elite enemies. Hold the Combat Skill again or exit [Deadeye Domain] to cancel the lock.\nWhile in [Deadeye Domain], when Skill Speed exceeds #1, Skill DMG dealt gains an independent damage multiplier equal to [Skill Speed × #5]%.",
-          "[Surge Strike] Level +2; [Vortex Shot] Level +1.",
+          "[Surge Strike] Level +2; [Electro Coordination] Level +1.",
           "While in [Deadeye Domain], gain a additional stack of [Steady Aim] every #2s. Each stack of [Steady Aim] additionally grants +#3 Morale.",
-          "[Electro Coordination] Level +2; [Vortex Shot] Level +1.",
+          "[Vortex Shot] Level +2; [Electro Coordination] Level +1.",
           "Enemies within a radius of #6 can be seen through terrain, and [Surge Strike] can deal damage through terrain. While in [Deadeye Domain], increase Rhythm's PEN stats by #4."
         ]
       },
@@ -492,9 +492,9 @@
         "intronEffects": [
           "Les tirs du [Fusil de précision] n’ont plus de recul. Lorsque le [Fusil de précision] tire une [Balle de précision renforcée], vous libérez 1 [Tir fulgurant] supplémentaire. Cette utilisation ne consomme pas de Lucidité et ne vous fait pas quitter le [Mode sniper].",
           "Pendant le [Mode sniper], si d’autres alliés peuvent être détectés par les ennemis, vous ne pouvez pas être détecté. Maintenez la compétence pour verrouiller automatiquement les ennemis d’élite. Maintenez à nouveau la compétence ou quittez le [Mode sniper] pour annuler le verrouillage.\nEn [Mode sniper], si votre Vitesse de compétence dépasse #1, les Dégâts de compétence infligés bénéficient d’un bonus indépendant selon le multiplicateur [Vitesse de compétence × #5] %.",
-          "[Tir fulgurant] niveau +2 ; [Tir vortex] niveau +1.",
+          "[Tir fulgurant] niveau +2 ; [Synergie électrique] niveau +1.",
           "Pendant le [Mode sniper], vous obtenez 1 cumul supplémentaire de [Concentration] toutes les #2 s. Chaque cumul de [Concentration] augmente également la Vigueur de #3.",
-          "[Synergie électrique] niveau +2 ; [Tir vortex] niveau +1.",
+          "[Tir vortex] niveau +2 ; [Synergie électrique] niveau +1.",
           "Les ennemis dans un rayon de #6 peuvent être vus à travers le décor, et [Tir fulgurant] peut infliger des dégâts à travers le décor. Pendant le [Mode sniper], votre Pénétration de tous les attributs augmente de #4."
         ]
       },
@@ -507,9 +507,9 @@
         "intronEffects": [
           "[狙撃銃]の射撃時に反動が発生しなくなる。[狙撃銃]で[強化狙撃弾]を発射すると、[バースト射撃]を追加で1回発動する。この発動ではSPを消費せず、[狙撃モード]も解除されない。",
           "[狙撃モード]中、敵に発見可能な他の味方がいる場合、自身は敵に発見されない。バトルスキルを長押しすると強敵を自動ロックオンし、再度長押しするか[狙撃モード]を解除するとロックオンを解除する。[狙撃モード]中、自身のスキル速度が#1を上回っている場合、スキルダメージがアップする（独立）。アップ率は[スキル速度の属性値×#5]%。",
-          "[バースト射撃]のLv.+2、[渦流狙撃]のLv.+1。",
+          "[バースト射撃]のLv.+2、[電能連携]のLv.+1。",
           "[狙撃モード]中、#2秒ごとに[集中]を追加で1スタック獲得し、[集中]1スタックごとに高揚がさらに#3アップする。",
-          "[電能連携]のLv.+2、[渦流狙撃]のLv.+1。",
+          "[渦流狙撃]のLv.+2、[電能連携]のLv.+1。",
           "半径#6以内の敵を障害物越しに透視できるようになり、[バースト射撃]も障害物を貫通してダメージを与えられるようになる。[狙撃モード]中、自身の全属性貫通が#4アップする。"
         ]
       },
@@ -522,9 +522,9 @@
         "intronEffects": [
           "[저격총] 사격 시 더 이상 반동이 발생하지 않는다. [강화 저격탄] 발사 시 [전광 일격]을 1회 추가로 시전한다. 이때 정신력은 소모되지 않고 [저격 모드]도 종료되지 않는다.",
           "[저격 모드] 중 적에게 노출될 수 있는 다른 팀원이 있으면 자신은 적에게 발각되지 않는다. 전투 스킬을 길게 누르면 강적을 자동으로 조준하며, 다시 길게 누르거나 [저격 모드]를 종료하면 조준이 해제된다.\n[저격 모드] 중 자신의 스킬 속도가 #1을 초과하면 입히는 스킬 대미지가 상승하며(독립), 상승 배율은 [스킬 속도 속성치×#5]%이다.",
-          "[전광 일격] 레벨+2, [와전류 저격] 레벨+1.",
+          "[전광 일격] 레벨+2, [에너지 시너지] 레벨+1.",
           "[저격 모드] 중 #2초마다 [집중] 1단계를 추가로 획득한다. [집중] 1단계마다 격양이 #3 추가로 상승한다.",
-          "[에너지 시너지] 레벨+2, [와전류 저격] 레벨+1.",
+          "[와전류 저격] 레벨+2, [에너지 시너지] 레벨+1.",
           "반경 #6 이내의 적을 지형 너머로 투시할 수 있으며, [전광 일격]은 지형을 관통해 대미지를 입힐 수 있다. [저격 모드] 유지 중, 자신의 모든 속성 관통이 #4 상승한다."
         ]
       },
@@ -537,9 +537,9 @@
         "intronEffects": [
           "[狙擊槍]射擊時不再有後坐力，[狙擊槍]射出[強化狙擊子彈]時，額外釋放1次[迸發射擊]，此次釋放不消耗神智且不會退出[狙擊模式]。",
           "[狙擊模式]期間，若有其他可被敵人發現的隊友，自身無法被敵人發現。長按戰技可自動鎖定強敵，再次使用長按或退出[狙擊模式]取消鎖定。\n[狙擊模式]期間，若自身技能速度高於#1，造成的技能傷害提高(獨立)，提高倍率為[技能速度屬性值×#5]%。",
-          "[迸發射擊]等級+2，[渦流狙擊]等級+1。",
+          "[迸發射擊]等級+2，[電能協同]等級+1。",
           "[狙擊模式]期間，每#2秒額外獲得1層[專注]，每層[專注]額外提供昂揚提高#3。",
-          "[電能協同]等級+2，[渦流狙擊]等級+1。",
+          "[渦流狙擊]等級+2，[電能協同]等級+1。",
           "半徑#6以內的敵人可被穿過場景透視，且[迸發射擊]可以穿過場景造成傷害；[狙擊模式]期間，自身獲得全屬性穿透提高#4。"
         ]
       }
@@ -2623,7 +2623,39 @@
         "publicPath": "/assets/characters/charpiece/T_CharPiece_Heitao.png"
       }
     },
-    "consonanceWeapons": [],
+    "consonanceWeapons": [
+      {
+        "weaponId": 110101,
+        "nameKey": "UI_WEAPON_NAME_110101",
+        "rarity": 5,
+        "icon": {
+          "publicPath": "/assets/weapons/consonance/T_Head_Heitao_WP.png"
+        },
+        "translations": {
+          "DE": {
+            "name": "Ymir"
+          },
+          "EN": {
+            "name": "Ymir"
+          },
+          "ES": {
+            "name": "Ymir"
+          },
+          "FR": {
+            "name": "Ymir"
+          },
+          "JP": {
+            "name": "ユミル"
+          },
+          "KR": {
+            "name": "이미르"
+          },
+          "TC": {
+            "name": "伊彌爾"
+          }
+        }
+      }
+    ],
     "skillIcons": {
       "skill1": {
         "publicPath": "/assets/characters/skills/T_Skill_Heitao01.png"
@@ -4515,12 +4547,7 @@
       "Uweapon",
       "WeaponDPS"
     ],
-    "recommendAttr": [
-      "ATK_Fire",
-      "SkillIntensity",
-      "SkillEfficiency",
-      "SkillSustain"
-    ],
+    "recommendAttr": [],
     "ascensionLevels": [
       20,
       30,
@@ -4556,7 +4583,39 @@
         "publicPath": "/assets/characters/charpiece/T_CharPiece_Linen.png"
       }
     },
-    "consonanceWeapons": [],
+    "consonanceWeapons": [
+      {
+        "weaponId": 310101,
+        "nameKey": "UI_WEAPON_NAME_310101",
+        "rarity": 5,
+        "icon": {
+          "publicPath": "/assets/weapons/consonance/T_Head_Linen_WP.png"
+        },
+        "translations": {
+          "DE": {
+            "name": "Hansel und Gretel"
+          },
+          "EN": {
+            "name": "Hansel and Gretel"
+          },
+          "ES": {
+            "name": "Hansel y Gretel"
+          },
+          "FR": {
+            "name": "Hansel et Gretel"
+          },
+          "JP": {
+            "name": "ヘンゼル&グレーテル"
+          },
+          "KR": {
+            "name": "헨젤과 그레텔"
+          },
+          "TC": {
+            "name": "漢塞爾與格雷特"
+          }
+        }
+      }
+    ],
     "skillIcons": {
       "skill1": {
         "publicPath": "/assets/characters/skills/T_Skill_Linen01.png"
@@ -5323,14 +5382,14 @@
         "attrName": "MultiShootModifierRate",
         "value": 0.15,
         "iconPath": "/assets/characters/skills/T_SkillTalent_06.png",
-        "nameKey": "MultiShootModifierRate"
+        "nameKey": "ADDONATTR_310203_NAME"
       },
       {
         "attrId": 310204,
         "attrName": "MultiShootModifierRate",
         "value": 0.225,
         "iconPath": "/assets/characters/skills/T_SkillTalent_06.png",
-        "nameKey": "MultiShootModifierRate"
+        "nameKey": "ADDONATTR_310204_NAME"
       }
     ],
     "positioning": [
@@ -5496,6 +5555,280 @@
           "釋放「傾情服務」時，額外生成2座「輕型清掃機」，[輕型清掃機]持續時間變為無限。",
           "「傾情服務」等級+2，「自動保潔」等級+1。",
           "「高溫清掃」持續期間，自身全屬性穿透提高#4。"
+        ]
+      }
+    }
+  },
+  {
+    "id": "char-kajia",
+    "charId": 3203,
+    "internalName": "Kajia",
+    "element": {
+      "key": "Fire",
+      "label": "Pyro"
+    },
+    "weaponTags": [
+      "Swordwhip",
+      "Pistol"
+    ],
+    "camp": {
+      "key": "Tongmeng",
+      "nameKey": "Camp_Name_Tongmeng",
+      "iconGamePath": "Texture2D'/Game/UI/Texture/Dynamic/Image/Camp/T_Gacha_CampIcon_Tongmeng.T_Gacha_CampIcon_Tongmeng'"
+    },
+    "rarity": 5,
+    "maxLevel": 80,
+    "colorVar": "Pink",
+    "gender": true,
+    "sortPriority": 5006,
+    "charPieceId": 1003203,
+    "unlockRequiredPiece": 30,
+    "intronLevels": [
+      {
+        "cardLevel": 0,
+        "resourceId": 1003203,
+        "resourceNum": 30
+      },
+      {
+        "cardLevel": 1,
+        "resourceId": 1003203,
+        "resourceNum": 30
+      },
+      {
+        "cardLevel": 2,
+        "resourceId": 1003203,
+        "resourceNum": 30
+      },
+      {
+        "cardLevel": 3,
+        "resourceId": 1003203,
+        "resourceNum": 30
+      },
+      {
+        "cardLevel": 4,
+        "resourceId": 1003203,
+        "resourceNum": 30
+      },
+      {
+        "cardLevel": 5,
+        "resourceId": 1003203,
+        "resourceNum": 30
+      }
+    ],
+    "intronDescriptionKeys": [
+      "GRADEUP_3203_01",
+      "GRADEUP_3203_02",
+      "GRADEUP_3203_03",
+      "GRADEUP_3203_04",
+      "GRADEUP_3203_05",
+      "GRADEUP_3203_06"
+    ],
+    "intronParameters": [
+      "$#PassiveEffect[320301].Vars.Grade1InitAddSecSp$",
+      "$#PassiveEffect[320301].Vars.Grade1AtkAddSecSp$",
+      "$#PassiveEffect[320301].Vars.Grade2DmgRate*100$%",
+      "$#PassiveEffect[320301].Vars.MaxGrade2DmgRate*100$%",
+      "$#PassiveEffect[320301].Vars.Grade6CheckSecSp$",
+      "$#Buff[320341].AddAttrs[1].Value*100$%"
+    ],
+    "baseStats": {
+      "atk": 26,
+      "atkGrowCurve": "ATKA",
+      "def": 265,
+      "defGrowCurve": "DEFS",
+      "maxHp": 80,
+      "maxHpGrowCurve": "MaxHpS",
+      "maxES": 80,
+      "maxESGrowCurve": "MaxESS",
+      "maxSp": 200
+    },
+    "addonAttrs": [
+      {
+        "attrId": 320301,
+        "attrName": "ATK",
+        "rate": 0.2,
+        "iconPath": "/assets/characters/skills/T_SkillTalent_08.png",
+        "nameKey": "ADDONATTR_320301_NAME"
+      },
+      {
+        "attrId": 320302,
+        "attrName": "ATK",
+        "rate": 0.3,
+        "iconPath": "/assets/characters/skills/T_SkillTalent_08.png",
+        "nameKey": "ADDONATTR_320302_NAME"
+      },
+      {
+        "attrId": 320303,
+        "attrName": "MultiShootModifierRate",
+        "value": 0.15,
+        "iconPath": "/assets/characters/skills/T_SkillTalent_06.png",
+        "nameKey": "ADDONATTR_320303_NAME"
+      },
+      {
+        "attrId": 320304,
+        "attrName": "MultiShootModifierRate",
+        "value": 0.225,
+        "iconPath": "/assets/characters/skills/T_SkillTalent_06.png",
+        "nameKey": "ADDONATTR_320304_NAME"
+      }
+    ],
+    "positioning": [
+      "DPS",
+      "SkillDPS",
+      "Support"
+    ],
+    "recommendAttr": [],
+    "ascensionLevels": [
+      20,
+      30,
+      40,
+      50,
+      60,
+      70
+    ],
+    "textKeys": {
+      "nameKey": "UI_CHAR_NAME_3203",
+      "subtitleKey": "UI_CHAR_SUBTITLE_3203",
+      "birthdayKey": "UI_CHAR_BIRTH_3203",
+      "forceKey": "UI_CHAR_FORCE_3203",
+      "campNameKey": "Camp_Name_Tongmeng"
+    },
+    "portraits": {
+      "gacha": {
+        "publicPath": "/assets/characters/gacha/T_Gacha_AvatarKajia.png"
+      },
+      "head": {
+        "publicPath": "/assets/characters/head/T_Head_Kajia.png"
+      },
+      "icon": {
+        "publicPath": "/assets/characters/icon/T_Icon_Kajia.png"
+      },
+      "bust": {
+        "publicPath": "/assets/characters/bust/T_Bust_Kajia.png"
+      },
+      "phantom": {
+        "publicPath": "/assets/characters/phantom/T_Phantom_Kajia.png"
+      },
+      "charpiece": {
+        "publicPath": "/assets/characters/charpiece/T_CharPiece_Kajia.png"
+      }
+    },
+    "consonanceWeapons": [],
+    "skillIcons": {
+      "skill1": {
+        "publicPath": "/assets/characters/skills/T_Skill_Kajia01.png"
+      },
+      "skill2": {
+        "publicPath": "/assets/characters/skills/T_Skill_Kajia02_On.png"
+      },
+      "skill3": {
+        "publicPath": "/assets/characters/skills/T_Skill_Kajia03.png"
+      }
+    },
+    "translations": {
+      "DE": {
+        "name": "Katya",
+        "subtitle": "Beast-King of the Rabble",
+        "birthday": "Hyperborean Empire",
+        "force": "The Forsakens",
+        "campName": "The Forsakens",
+        "intronEffects": [
+          "Starts with #1 [Destructive Inspiration]. When a weapon attack triggers an elemental bonus effect, gains #2 [Destructive Inspiration].",
+          "Increases Skill DMG by [Multishot] × #3 (independent), up to #4.",
+          "[Today's Surprise!] Level +2; [Love at First Mark!] Level +1.",
+          "When [Ashen Mark] triggers, the marked target gains 1 stack of [Pyro Disruption].",
+          "[Ready, Aim, Meow!] Level +2; [Love at First Mark!] Level +1.",
+          "When [Destructive Inspiration] exceeds #5, Katya gains #6 PEN stats."
+        ]
+      },
+      "EN": {
+        "name": "Katya",
+        "subtitle": "Beast-King of the Rabble",
+        "birthday": "Hyperborean Empire",
+        "force": "The Forsakens",
+        "campName": "The Forsakens",
+        "intronEffects": [
+          "Starts with #1 [Destructive Inspiration]. When a weapon attack triggers an elemental bonus effect, gains #2 [Destructive Inspiration].",
+          "Increases Skill DMG by [Multishot] × #3 (independent), up to #4.",
+          "[Today's Surprise!] Level +2; [Love at First Mark!] Level +1.",
+          "When [Ashen Mark] triggers, the marked target gains 1 stack of [Pyro Disruption].",
+          "[Ready, Aim, Meow!] Level +2; [Love at First Mark!] Level +1.",
+          "When [Destructive Inspiration] exceeds #5, Katya gains #6 PEN stats."
+        ]
+      },
+      "ES": {
+        "name": "Katya",
+        "subtitle": "Beast-King of the Rabble",
+        "birthday": "Hyperborean Empire",
+        "force": "The Forsakens",
+        "campName": "The Forsakens",
+        "intronEffects": [
+          "Starts with #1 [Destructive Inspiration]. When a weapon attack triggers an elemental bonus effect, gains #2 [Destructive Inspiration].",
+          "Increases Skill DMG by [Multishot] × #3 (independent), up to #4.",
+          "[Today's Surprise!] Level +2; [Love at First Mark!] Level +1.",
+          "When [Ashen Mark] triggers, the marked target gains 1 stack of [Pyro Disruption].",
+          "[Ready, Aim, Meow!] Level +2; [Love at First Mark!] Level +1.",
+          "When [Destructive Inspiration] exceeds #5, Katya gains #6 PEN stats."
+        ]
+      },
+      "FR": {
+        "name": "Katya",
+        "subtitle": "Roi des Bêtes de la Plèbe",
+        "birthday": "Empire Hyperboréen",
+        "force": "Les Déchus",
+        "campName": "Les Déchus",
+        "intronEffects": [
+          "Vous commencez avec #1 points d’[Inspiration destructrice]. Lorsqu’une attaque d’arme déclenche un Effet supplémentaire élémentaire, vous obtenez #2 points d’[Inspiration destructrice].",
+          "Vos Dégâts de compétence augmentent de [Tir multiple] × #3 (bonus indépendant), jusqu’à un maximum de #4.",
+          "[Surprise du jour !] niveau +2 ; [Marque palpitante !] niveau +1.",
+          "Lorsque [Marque de cendres] se déclenche, la cible portant [Marque de cendres] reçoit 1 cumul de [Désordre Pyro].",
+          "[Tourelles félines, à l’attaque !] niveau +2 ; [Marque palpitante !] niveau +1.",
+          "Lorsque vous avez plus de #5 points d’[Inspiration destructrice], vous obtenez #6 de Pénétration de tous les attributs."
+        ]
+      },
+      "JP": {
+        "name": "カーチャ",
+        "subtitle": "有象無象の獣王",
+        "birthday": "ヒュペリア帝国",
+        "force": "フォーセイクン同盟",
+        "campName": "フォーセイクン同盟",
+        "intronEffects": [
+          "初期状態で[破滅のインスピレーション]を#1ポイント獲得する。武器攻撃で属性追加効果が発動すると、[破滅のインスピレーション]を#2ポイント獲得する。",
+          "自身のスキルダメージが上昇する（独立乗算）。上昇量は[多重射撃]×#3、上限は#4。",
+          "[デイリーサプライズ！]のレベル+2、[ときめきの刻印！]のレベル+1。",
+          "[灰燼の印]が発動した時、[灰燼の印]が付与されている対象に[火属性乱調]を1スタック付与する。",
+          "[ネコ顔出撃！]のレベル+2、[ときめきの刻印！]のレベル+1。",
+          "[破滅のインスピレーション]が#5ポイントを超えると、自身に#6の全属性貫通効果を付与する。"
+        ]
+      },
+      "KR": {
+        "name": "카지아",
+        "subtitle": "무리의 야수왕",
+        "birthday": "휘페르보레아 제국",
+        "force": "포세이큰 동맹",
+        "campName": "포세이큰 동맹",
+        "intronEffects": [
+          "초기에 [파멸의 영감]을 #1 획득한다. 무기 공격으로 속성 추가 효과 발동 시 [파멸의 영감]을 #2 획득한다.",
+          "자신의 스킬 대미지가 상승하며(독립), 상승 수치는 [다중 사격]×#3이다. 최대 #4.",
+          "[오늘의 서프라이즈!] 레벨+2, [두근두근 표식!] 레벨+1",
+          "[잿더미 표식]이 발동 시 [잿더미 표식]이 부여된 대상에게 [불 속성 혼돈]을 1단계 부여한다.",
+          "[냐옹 출격!] 레벨+2, [두근두근 표식!] 레벨+1",
+          "[파멸의 영감]이 #5 이상일 때 자신이 모든 속성 관통을 #6 획득한다."
+        ]
+      },
+      "TC": {
+        "name": "卡嘉",
+        "subtitle": "群氓的牲王",
+        "birthday": "海伯利亞帝國",
+        "force": "神棄者同盟",
+        "campName": "神棄者同盟",
+        "intronEffects": [
+          "初始獲得#1點[毀滅靈感]。武器攻擊觸發屬性額外效果時，獲得#2點[毀滅靈感]。",
+          "自身技能傷害提高（獨立），數值為[多重射擊]×#3，上限#4。",
+          "[今日驚喜！]等級+2，[心動印記！]等級+1。",
+          "[灰燼標記]觸發時，對被施加[灰燼標記]的目標施加1層[火屬性紊亂]。",
+          "[貓貓頭出擊！]等級+2，[心動印記！]等級+1。",
+          "[毀滅靈感]大於#5點時，自身獲得#6全屬性穿透效果。"
         ]
       }
     }
@@ -6490,7 +6823,39 @@
         "publicPath": "/assets/characters/charpiece/T_CharPiece_Saiqi.png"
       }
     },
-    "consonanceWeapons": [],
+    "consonanceWeapons": [
+      {
+        "weaponId": 530101,
+        "nameKey": "UI_WEAPON_NAME_530101",
+        "rarity": 5,
+        "icon": {
+          "publicPath": "/assets/weapons/consonance/T_Head_Saiqi_WP.png"
+        },
+        "translations": {
+          "DE": {
+            "name": "Icarus"
+          },
+          "EN": {
+            "name": "Icarus"
+          },
+          "ES": {
+            "name": "Icarus"
+          },
+          "FR": {
+            "name": "Icare"
+          },
+          "JP": {
+            "name": "イカルス"
+          },
+          "KR": {
+            "name": "이카루스"
+          },
+          "TC": {
+            "name": "伊卡洛斯"
+          }
+        }
+      }
+    ],
     "skillIcons": {
       "skill1": {
         "publicPath": "/assets/characters/skills/T_Skill_Saiqi01_1.png"
@@ -7587,7 +7952,39 @@
         "publicPath": "/assets/characters/charpiece/T_CharPiece_Baonu.png"
       }
     },
-    "consonanceWeapons": [],
+    "consonanceWeapons": [
+      {
+        "weaponId": 150101,
+        "nameKey": "UI_WEAPON_NAME_150101",
+        "rarity": 5,
+        "icon": {
+          "publicPath": "/assets/weapons/consonance/T_Head_Baonu_WP.png"
+        },
+        "translations": {
+          "DE": {
+            "name": "Samael"
+          },
+          "EN": {
+            "name": "Samael"
+          },
+          "ES": {
+            "name": "Samael"
+          },
+          "FR": {
+            "name": "Samaël"
+          },
+          "JP": {
+            "name": "サマエル"
+          },
+          "KR": {
+            "name": "사마엘"
+          },
+          "TC": {
+            "name": "薩麥爾"
+          }
+        }
+      }
+    ],
     "skillIcons": {
       "skill1": {
         "publicPath": "/assets/characters/skills/T_Skill_Baonu01.png"

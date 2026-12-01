@@ -28,6 +28,7 @@ import charKami from "./char-kami.json";
 import charFuluo from "./char-fuluo.json";
 import charXier from "./char-xier.json";
 import charSplise from "./char-splise.json";
+import charKajia from "./char-kajia.json";
 // Protagonistes multi-éléments : chaque entrée de build porte un champ
 // `element` ("Dark", "Light"…) ; la fiche n'affiche que les builds de
 // l'élément actif (cf. activeBuilds dans CharacterDetailClient).
@@ -40,6 +41,7 @@ import charProtagonistMale from "./char-protagonist-male.json";
 
 export const allBuilds = [
   ...charSplise,
+  ...charKajia,
   ...charFalu,
   ...charWeitaf,
   ...charWeitam,

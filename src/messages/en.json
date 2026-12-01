@@ -1,5 +1,11 @@
 {
   "characterShowcase": {
+    "katya": {
+      "subtitle": "Beast-King of the Rabble",
+      "description": "A civilian conscripted by the Empire to maintain Lonza Fortress, she joined the Forsakens who freed her. In Icelake, her bombs at Bloomfield Station drew the guards to the Jackdaw and left an ordinary train for her to hijack. She now holds the title of Beast-King, and no one yet knows why she wants a Heaventree set ablaze.",
+      "camp": "The Forsakens",
+      "name": "Katya"
+    },
     "flamewrought": {
       "subtitle": "First-Light Farer",
       "description": "A Warrant Officer of the Escort in Icelake, she lived by military discipline until the Sixth Legion's lies swallowed someone dear to her. She left the uniform behind and gave herself a commission of her own: knocking on door after door, bringing warmth to those within.",

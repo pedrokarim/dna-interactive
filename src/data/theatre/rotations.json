@@ -143,6 +143,24 @@
         "kind": "weapon",
         "id": "weapons-10199"
       }
+    },
+    {
+      "seasonId": 1017,
+      "startsAt": "2026-11-30T09:00:00.000Z",
+      "endsAt": "2026-12-22T02:00:00.000Z",
+      "featured": {
+        "kind": "character",
+        "id": "char-kajia"
+      }
+    },
+    {
+      "seasonId": 1018,
+      "startsAt": "2026-12-22T02:00:00.000Z",
+      "endsAt": "2027-01-11T09:00:00.000Z",
+      "featured": {
+        "kind": "weapon",
+        "id": "weapons-10699"
+      }
     }
   ]
 }

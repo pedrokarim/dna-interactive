@@ -1,5 +1,260 @@
 [
  {
+  "id": "3203",
+  "kind": "outfit",
+  "category": "outfits",
+  "subcategory": "default",
+  "gameId": 3203,
+  "rarity": 5,
+  "name": {
+   "FR": "Tenue de Katya",
+   "EN": "Katya's Accessory",
+   "JP": "カーチャのコスチューム",
+   "KR": "카지아의 의상",
+   "TC": "卡嘉的衣飾",
+   "DE": "Katya's Accessory",
+   "ES": "Katya's Accessory"
+  },
+  "description": {
+   "FR": "Les horloges et engrenages qui ornent la jeune fille gardent la trace du temps qui passe tout en égrenant les secondes jusqu’à la destruction.",
+   "EN": "The clocks and gears the girl wears mark the passage of time, even as they count down to destruction.",
+   "JP": "少女が身につける時計と歯車は、流れゆく過去を刻むと同時に、破滅までのカウントダウンを数えている。",
+   "KR": "소녀가 몸에 두른 시계와 톱니바퀴는 흘러간 과거를 기록하는 동시에, 파멸까지 남은 찰나를 차근차근 헤아리고 있다.",
+   "TC": "少女身上的鐘表與齒輪，記錄流逝過往的同時，也在細數著距離毀滅的倒計時。",
+   "DE": "The clocks and gears the girl wears mark the passage of time, even as they count down to destruction.",
+   "ES": "The clocks and gears the girl wears mark the passage of time, even as they count down to destruction."
+  },
+  "obtain": {
+   "methods": [
+    "default"
+   ],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": 180,
+  "variant": null,
+  "characters": [
+   {
+    "charId": 3203,
+    "gameId": 3203,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Head_Kajia.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarKajia.webp"
+    }
+   }
+  ],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/outfit/T_Head_Kajia.png",
+   "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarKajia.webp"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Char028_Kajia/Mesh/Kajia_Face_SM",
+    "/Game/Asset/Char/Player/Char028_Kajia/Mesh/Kajia_Body_SM",
+    "/Game/Asset/Char/Player/Char028_Kajia/Mesh/Kajia_Hair_SM"
+   ]
+  }
+ },
+ {
+  "id": "240102",
+  "kind": "outfit",
+  "category": "outfits",
+  "subcategory": "signature",
+  "gameId": 240102,
+  "rarity": 5,
+  "name": {
+   "FR": "Floraison lunaire",
+   "EN": "Lunar Allure",
+   "JP": "月華爛漫",
+   "KR": "달빛 어린 밤",
+   "TC": "月華夭夭",
+   "DE": "Lunar Allure",
+   "ES": "Lunar Allure"
+  },
+  "description": {
+   "FR": "À la lueur de la lune, un seul regard en arrière suffit à faire chavirer les cœurs.",
+   "EN": "A moonlit glance, a thousand hearts enchanted.",
+   "JP": "月明かりの下で振り返れば、誰もが心を奪われる。",
+   "KR": "달빛 아래 스치는 눈길 하나로 모두의 마음을 빼앗네.",
+   "TC": "月下回眸，傾心傾城。",
+   "DE": "A moonlit glance, a thousand hearts enchanted.",
+   "ES": "A moonlit glance, a thousand hearts enchanted."
+  },
+  "obtain": {
+   "methods": [],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": 180,
+  "variant": null,
+  "characters": [
+   {
+    "charId": 2401,
+    "gameId": 240102,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Head_Baiheng02.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarBaiheng02.webp"
+    }
+   }
+  ],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/outfit/T_Head_Baiheng02.png",
+   "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarBaiheng02.webp"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Char015_Baiheng/Mesh/Baiheng_Face_SM",
+    "/Game/Asset/Char/Player/Common/Suit/Body/SP19/Mesh/ZNF01_SP19_Body_SM",
+    "/Game/Asset/Char/Player/Char015_Baiheng/Mesh/Baiheng_Hair_SM",
+    "/Game/Asset/Char/Player/Char015_Baiheng/Mesh/Baiheng_Part03_SM",
+    "/Game/Asset/Char/Player/Common/Suit/Hat/Mesh/SP19_Hat01_SM"
+   ]
+  }
+ },
+ {
+  "id": "310202",
+  "kind": "outfit",
+  "category": "outfits",
+  "subcategory": "signature",
+  "gameId": 310202,
+  "rarity": 5,
+  "name": {
+   "FR": "Floraison lunaire",
+   "EN": "Lunar Allure",
+   "JP": "月華爛漫",
+   "KR": "달빛 어린 밤",
+   "TC": "月華夭夭",
+   "DE": "Lunar Allure",
+   "ES": "Lunar Allure"
+  },
+  "description": {
+   "FR": "À la lueur de la lune, un seul regard en arrière suffit à faire chavirer les cœurs.",
+   "EN": "A moonlit glance, a thousand hearts enchanted.",
+   "JP": "月明かりの下で振り返る、その美しさに心を奪われる。",
+   "KR": "달빛 아래 스치는 눈길 하나로 모두의 마음을 빼앗네.",
+   "TC": "月下回眸，傾心傾城。",
+   "DE": "A moonlit glance, a thousand hearts enchanted.",
+   "ES": "A moonlit glance, a thousand hearts enchanted."
+  },
+  "obtain": {
+   "methods": [],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": 180,
+  "variant": null,
+  "characters": [
+   {
+    "charId": 3102,
+    "gameId": 310202,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Head_Xier02.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarXier02.webp"
+    }
+   }
+  ],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/outfit/T_Head_Xier02.png",
+   "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarXier02.webp"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Char023_Xier/Mesh/Xier_Face_SM",
+    "/Game/Asset/Char/Player/Common/Suit/Body/SP19/Mesh/ZNF01_SP19_Body_SM",
+    "/Game/Asset/Char/Player/Common/Suit/Hat/Mesh/SP19_Hat01_SM",
+    "/Game/Asset/Char/Player/Char023_Xier/Mesh/Xier_Hair_SM"
+   ]
+  }
+ },
+ {
+  "id": "320301",
+  "kind": "outfit",
+  "category": "outfits",
+  "subcategory": "signature",
+  "gameId": 320301,
+  "rarity": 5,
+  "name": {
+   "FR": "Ange espiègle",
+   "EN": "Darling Disaster",
+   "JP": "いたずら天使",
+   "KR": "짓궂은 천사",
+   "TC": "惡作劇天使",
+   "DE": "Darling Disaster",
+   "ES": "Darling Disaster"
+  },
+  "description": {
+   "FR": "Transformons le monde en un conte de fées aussi doux que dangereux.",
+   "EN": "Let's turn the whole world into one delicious yet dangerous fairy tale!",
+   "JP": "世界を、甘く危険な童話に仕立て上げましょう。",
+   "KR": "세상을 달콤하고도 위험한 동화 한 편으로 빚어 보자.",
+   "TC": "把世界，揉成一段甜美而危險的童話吧。",
+   "DE": "Let's turn the whole world into one delicious yet dangerous fairy tale!",
+   "ES": "Let's turn the whole world into one delicious yet dangerous fairy tale!"
+  },
+  "obtain": {
+   "methods": [
+    "banner",
+    "prismExchange"
+   ],
+   "label": null
+  },
+  "shop": [
+   {
+    "price": 25,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 111,
+   "amount": 25
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": 180,
+  "variant": null,
+  "characters": [
+   {
+    "charId": 3203,
+    "gameId": 320301,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Head_Kajia01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarKajia01.webp",
+     "bust": "/assets/cosmetics/bust/T_Bust_Kajia01.webp"
+    }
+   }
+  ],
+  "series": null,
+  "banners": [
+   9010
+  ],
+  "visuals": {
+   "icon": "/assets/cosmetics/outfit/T_Head_Kajia01.png",
+   "portrait": "/assets/cosmetics/portrait/T_Gacha_AvatarKajia01.webp",
+   "bust": "/assets/cosmetics/bust/T_Bust_Kajia01.webp"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Suit/Body/SP18/Mesh/QNF_SP18_Face_SM",
+    "/Game/Asset/Char/Player/Common/Suit/Body/SP18/Mesh/QNF_SP18_Body_SM",
+    "/Game/Asset/Char/Player/Char028_Kajia/Mesh/Kajia_SP01_Hair_SM"
+   ]
+  }
+ },
+ {
   "id": "4103",
   "kind": "outfit",
   "category": "outfits",
@@ -67,7 +322,7 @@
   "gameId": 150101,
   "rarity": 5,
   "name": {
-   "FR": "Sucreries à foison : Lisbell",
+   "FR": "Sucreries à foison — Lisbell",
    "EN": "Treats Galore: Lisbell",
    "JP": "お菓子の家・リズベル",
    "KR": "캔디 풀하우스·리사벨",
@@ -203,7 +458,7 @@
   "gameId": 510102,
   "rarity": 5,
   "name": {
-   "FR": "Sucreries à foison : Truffle et Filbert",
+   "FR": "Sucreries à foison — Truffle et Filbert",
    "EN": "Treats Galore: Truffle and Filbert",
    "JP": "お菓子の家・トリュフ&ヘーゼルナッツ",
    "KR": "캔디 풀하우스·트러플과 헤이즐넛",
@@ -476,7 +731,10 @@
     "end": "2026-10-26T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 111,
+   "amount": 25
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": 160,
   "variant": null,
@@ -572,7 +830,7 @@
   "kind": "outfit",
   "category": "outfits",
   "subcategory": "series",
-  "gameId": 11020161,
+  "gameId": 11010161,
   "rarity": 5,
   "name": {
    "FR": "Code urbain",
@@ -616,6 +874,14 @@
   "variant": null,
   "characters": [
    {
+    "charId": 1101,
+    "gameId": 11010161,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Pack_Police.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP08.webp"
+    }
+   },
+   {
     "charId": 1102,
     "gameId": 11020161,
     "visuals": {
@@ -648,6 +914,14 @@
     }
    },
    {
+    "charId": 2101,
+    "gameId": 21010161,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Pack_Police.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP08.webp"
+    }
+   },
+   {
     "charId": 2102,
     "gameId": 21020161,
     "visuals": {
@@ -674,6 +948,14 @@
    {
     "charId": 3102,
     "gameId": 31020161,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Pack_Police.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP08.webp"
+    }
+   },
+   {
+    "charId": 3104,
+    "gameId": 31040161,
     "visuals": {
      "icon": "/assets/cosmetics/outfit/T_Pack_Police.png",
      "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP08.webp"
@@ -728,6 +1010,14 @@
     }
    },
    {
+    "charId": 5301,
+    "gameId": 53010161,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Pack_Police.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP08.webp"
+    }
+   },
+   {
     "charId": 5401,
     "gameId": 54010161,
     "visuals": {
@@ -744,9 +1034,9 @@
   },
   "model": {
    "paths": [
-    "/Game/Asset/Char/Player/Char016_Fuluo/Mesh/Fuluo_Face_SM",
+    "/Game/Asset/Char/Player/Char001_Heitao_J/Mesh/Heitao_Face_SM",
     "/Game/Asset/Char/Player/Common/Suit/Body/TP08/Mesh/QNF01_TP08_SM",
-    "/Game/Asset/Char/Player/Char016_Fuluo/Mesh/Fuluo_Hair_SM"
+    "/Game/Asset/Char/Player/Char001_Heitao_J/Mesh/Heitao_Hair_SM"
    ]
   }
  },
@@ -1587,7 +1877,7 @@
   "gameId": 310101,
   "rarity": 5,
   "name": {
-   "FR": "Sept jours d’alliance : Lynn",
+   "FR": "Sept jours d’alliance — Lynn",
    "EN": "Seven-Day Covenant: Lynn",
    "JP": "セブンデイズ・コヴェナント・リーン",
    "KR": "거룩한 7일의 약속·린",
@@ -4998,6 +5288,14 @@
     }
    },
    {
+    "charId": 1102,
+    "gameId": 11020181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
     "charId": 1103,
     "gameId": 11030010,
     "visuals": {
@@ -5030,6 +5328,22 @@
     }
    },
    {
+    "charId": 1503,
+    "gameId": 15030181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Pack_Christmas02.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nanzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 1504,
+    "gameId": 15040181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
     "charId": 1801,
     "gameId": 18010010,
     "visuals": {
@@ -5046,8 +5360,32 @@
     }
    },
    {
+    "charId": 2102,
+    "gameId": 21020181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 2201,
+    "gameId": 22010181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
     "charId": 2301,
     "gameId": 23010010,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 2401,
+    "gameId": 24010181,
     "visuals": {
      "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
      "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
@@ -5062,6 +5400,14 @@
     }
    },
    {
+    "charId": 3102,
+    "gameId": 31020181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
     "charId": 3103,
     "gameId": 31030010,
     "visuals": {
@@ -5070,8 +5416,32 @@
     }
    },
    {
+    "charId": 3104,
+    "gameId": 31040181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
     "charId": 3201,
     "gameId": 32010010,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 3202,
+    "gameId": 32020181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 3203,
+    "gameId": 32030181,
     "visuals": {
      "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
      "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
@@ -5091,6 +5461,30 @@
     "visuals": {
      "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
      "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 4102,
+    "gameId": 41020181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 4103,
+    "gameId": 41030181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nvzhu_TP01.webp"
+    }
+   },
+   {
+    "charId": 4201,
+    "gameId": 42010181,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nanzhu_TP01.webp"
     }
    },
    {
@@ -5148,6 +5542,14 @@
      "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
      "portrait": "/assets/cosmetics/portrait/T_Gacha_Nanzhu_TP01.webp"
     }
+   },
+   {
+    "charId": 220101,
+    "gameId": 22010281,
+    "visuals": {
+     "icon": "/assets/cosmetics/outfit/T_Skin_TP01.png",
+     "portrait": "/assets/cosmetics/portrait/T_Gacha_Nanzhu_TP01.webp"
+    }
    }
   ],
   "series": "BP_01",
@@ -5161,6 +5563,44 @@
     "/Game/Asset/Char/Player/Char001_Heitao_J/Mesh/Heitao_Face_SM",
     "/Game/Asset/Char/Player/Common/Suit/Body/TP01/Mesh/QNF00_TP01_SM",
     "/Game/Asset/Char/Player/Char001_Heitao_J/Mesh/Heitao_Hair_SM"
+   ]
+  }
+ },
+ {
+  "id": "320392",
+  "kind": "hairstyle",
+  "category": "hairstyles",
+  "subcategory": null,
+  "gameId": 320392,
+  "rarity": 5,
+  "name": {
+   "FR": "Ange espiègle",
+   "EN": "Darling Disaster",
+   "JP": "いたずら天使",
+   "KR": "짓궂은 천사",
+   "TC": "惡作劇天使",
+   "DE": "Darling Disaster",
+   "ES": "Darling Disaster"
+  },
+  "description": null,
+  "obtain": {
+   "methods": [],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": 180,
+  "variant": null,
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/hairstyle/T_Fashion_Kajia_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Char028_Kajia/Mesh/Kajia_SP01_Hair_SM"
    ]
   }
  },
@@ -7820,9 +8260,9 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 2
   },
-  "hiddenUntilOwned": true,
+  "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
   "characters": [],
@@ -7887,7 +8327,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 16
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -8993,7 +9433,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 16
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -9581,7 +10024,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 6
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -9648,7 +10094,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 10
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -9715,7 +10164,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 10
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -10397,7 +10849,7 @@
    "FR": "Esprit du mutisme – Pourpre profond",
    "EN": "Hushed Shade: Violet",
    "ES": "Accesorio de Loto de invierno",
-   "JP": "蓮草の髪飾り",
+   "JP": "黙する怪霊・レッドパープル",
    "KR": "금언의 사령·보라",
    "TC": "噤言詭靈·絳紫",
    "DE": "Hushed Shade: Violet"
@@ -11966,6 +12418,183 @@
   }
  },
  {
+  "id": "10170",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "head",
+  "gameId": 10170,
+  "rarity": 5,
+  "name": {
+   "FR": "Oreilles d’ourson – Caramel",
+   "EN": "Teddy Headpiece: Caramel",
+   "JP": "くまの髪飾り・キャラメル",
+   "KR": "곰돌이 머리 장식·캐러멜",
+   "TC": "熊熊髮飾·焦糖",
+   "DE": "Teddy Headpiece: Caramel",
+   "ES": "Teddy Headpiece: Caramel"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles d’ourson. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、熊耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 곰돌이 귀 앞에서는 빛을 잃는다. 그것이 바로 곰돌이 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在熊耳朵的面前都會顯得黯淡無光，這就是熊耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Head/Mesh/Player_Head_Part77_SM|Teddy Headpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Head77_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Head/Mesh/Player_Head_Part77_SM"
+   ]
+  }
+ },
+ {
+  "id": "10171",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "head",
+  "gameId": 10171,
+  "rarity": 5,
+  "name": {
+   "FR": "Oreilles d’ourson – Blanc ivoire",
+   "EN": "Teddy Headpiece: Opaque White",
+   "JP": "くまの髪飾り・アイボリー",
+   "KR": "곰돌이 머리 장식·아이보리",
+   "TC": "熊熊髮飾·涅白",
+   "DE": "Teddy Headpiece: Opaque White",
+   "ES": "Teddy Headpiece: Opaque White"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles d’ourson. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、熊耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 곰돌이 귀 앞에서는 빛을 잃는다. 그것이 바로 곰돌이 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在熊耳朵的面前都會顯得黯淡無光，這就是熊耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Head/Mesh/Player_Head_Part77_SM|Teddy Headpiece",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Head77_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Head/Mesh/Player_Head_Part77_SM"
+   ]
+  }
+ },
+ {
+  "id": "10172",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "head",
+  "gameId": 10172,
+  "rarity": 5,
+  "name": {
+   "FR": "Oreilles d’ourson – Jade noir",
+   "EN": "Teddy Headpiece: Dark Jade",
+   "JP": "くまの髪飾り・ジェットブラック",
+   "KR": "곰돌이 머리 장식·제트 블랙",
+   "TC": "熊熊髮飾·墨玉",
+   "DE": "Teddy Headpiece: Dark Jade",
+   "ES": "Teddy Headpiece: Dark Jade"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles d’ourson. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、熊耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 곰돌이 귀 앞에서는 빛을 잃는다. 그것이 바로 곰돌이 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在熊耳朵的面前都會顯得黯淡無光，這就是熊耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bear ears. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Head/Mesh/Player_Head_Part77_SM|Teddy Headpiece",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Head77_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Head/Mesh/Player_Head_Part77_SM"
+   ]
+  }
+ },
+ {
   "id": "12012",
   "kind": "accessory",
   "category": "accessories",
@@ -12562,7 +13191,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 10
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -12631,7 +13263,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 23
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -12699,7 +13331,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 23
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -12766,7 +13401,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 23
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -13097,11 +13735,14 @@
     "price": 680,
     "currencyId": 99,
     "limit": 1,
-    "start": "2026-04-06T02:00:00.000Z",
-    "end": "2026-06-01T09:00:00.000Z"
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 10
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -13159,8 +13800,19 @@
     "TC": "通過商店獲得"
    }
   },
-  "shop": [],
-  "duplicateRefund": null,
+  "shop": [
+   {
+    "price": 680,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 16
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -13223,11 +13875,14 @@
     "price": 680,
     "currencyId": 99,
     "limit": 1,
-    "start": "2026-04-06T02:00:00.000Z",
-    "end": "2026-06-01T09:00:00.000Z"
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 23
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -13296,7 +13951,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 23
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -13656,6 +14311,65 @@
   }
  },
  {
+  "id": "13038",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13038,
+  "rarity": 5,
+  "name": {
+   "FR": "Reliquaire sacré – Rouille",
+   "EN": "Sacred Remains: Rust Red",
+   "JP": "聖潔の遺骸・ペルシアンレッド",
+   "KR": "성결한 유해·러스트 레드",
+   "TC": "聖潔遺骸·銹紅",
+   "DE": "Sacred Remains: Rust Red",
+   "ES": "Sacred Remains: Rust Red"
+  },
+  "description": {
+   "FR": "Les dieux ont abandonné leur corps au monde des hommes, laissant derrière eux une chaleur qui ne s’éteint jamais.",
+   "EN": "The divine form was left to the mortal world, a warmth beyond fading.",
+   "ES": "La deidad abandonó su cuerpo en el mundo mortal y se convirtió en un calor implacable.",
+   "JP": "神はその御身を人の世に捨て置き、永遠に消えぬ温もりとなられた。",
+   "KR": "신은 몸을 인간 세상에 내던지고, 꺼지지 않는 온기가 된다.",
+   "TC": "神將軀體棄於人間，化作不息的餘溫。",
+   "DE": "The divine form was left to the mortal world, a warmth beyond fading."
+  },
+  "obtain": {
+   "methods": [
+    "event"
+   ],
+   "label": {
+    "FR": "Disponible via les événements",
+    "EN": "Available from events",
+    "ES": "Obtenido a través de eventos",
+    "JP": "イベントで入手",
+    "KR": "이벤트를 통해 획득",
+    "TC": "透過活動獲得",
+    "DE": "Available from events"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back/Mesh/Player_Back_Part37_SM|Sacred Remains",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Waist33_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back/Mesh/Player_Back_Part37_SM"
+   ]
+  }
+ },
+ {
   "id": "13039",
   "kind": "accessory",
   "category": "accessories",
@@ -13980,6 +14694,283 @@
   "model": {
    "paths": [
     "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part45_SM"
+   ]
+  }
+ },
+ {
+  "id": "13045",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13045,
+  "rarity": 5,
+  "name": {
+   "FR": "Traîne du serment – Blanc ivoire",
+   "EN": "Train of Vows: Opaque White",
+   "JP": "誓約の軌跡・アイボリー",
+   "KR": "서약의 궤적·아이보리",
+   "TC": "誓約拖尾·涅白",
+   "DE": "Train of Vows: Opaque White",
+   "ES": "Train of Vows: Opaque White"
+  },
+  "description": {
+   "FR": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+   "EN": "Blessings trail across the ground, tracing a path to happiness.",
+   "JP": "祝福されたトレーンが地面をなぞり、幸せへと続く道を描き出す。",
+   "KR": "축복의 자락이 바닥을 스치며, 행복으로 이어지는 길을 수놓는다.",
+   "TC": "祝福的拖尾划過地面，勾勒出一條通往幸福的道路。",
+   "DE": "Blessings trail across the ground, tracing a path to happiness.",
+   "ES": "Blessings trail across the ground, tracing a path to happiness."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2023-11-30T02:00:00.000Z",
+    "end": "2023-12-30T02:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM|Train of Vows",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back45_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM"
+   ]
+  }
+ },
+ {
+  "id": "13046",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13046,
+  "rarity": 5,
+  "name": {
+   "FR": "Traîne du serment – Bleu indigo",
+   "EN": "Train of Vows: Azure",
+   "JP": "誓約の軌跡・インディゴ",
+   "KR": "서약의 궤적·다크 블루",
+   "TC": "誓約拖尾·黛藍",
+   "DE": "Train of Vows: Azure",
+   "ES": "Train of Vows: Azure"
+  },
+  "description": {
+   "FR": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+   "EN": "Blessings trail across the ground, tracing a path to happiness.",
+   "JP": "祝福されたトレーンが地面をなぞり、幸せへと続く道を描き出す。",
+   "KR": "축복의 자락이 바닥을 스치며, 행복으로 이어지는 길을 수놓는다.",
+   "TC": "祝福的拖尾划過地面，勾勒出一條通往幸福的道路。",
+   "DE": "Blessings trail across the ground, tracing a path to happiness.",
+   "ES": "Blessings trail across the ground, tracing a path to happiness."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 1280,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM|Train of Vows",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back45_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM"
+   ]
+  }
+ },
+ {
+  "id": "13047",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13047,
+  "rarity": 5,
+  "name": {
+   "FR": "Traîne du serment – Rouille",
+   "EN": "Train of Vows: Rust Red",
+   "JP": "誓約の軌跡・ペルシアンレッド",
+   "KR": "서약의 궤적·러스트 레드",
+   "TC": "誓約拖尾·銹紅",
+   "DE": "Train of Vows: Rust Red",
+   "ES": "Train of Vows: Rust Red"
+  },
+  "description": {
+   "FR": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+   "EN": "Blessings trail across the ground, tracing a path to happiness.",
+   "JP": "祝福されたトレーンが地面をなぞり、幸せへと続く道を描き出す。",
+   "KR": "축복의 자락이 바닥을 스치며, 행복으로 이어지는 길을 수놓는다.",
+   "TC": "祝福的拖尾划過地面，勾勒出一條通往幸福的道路。",
+   "DE": "Blessings trail across the ground, tracing a path to happiness.",
+   "ES": "Blessings trail across the ground, tracing a path to happiness."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 1280,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM|Train of Vows",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back45_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM"
+   ]
+  }
+ },
+ {
+  "id": "13048",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13048,
+  "rarity": 5,
+  "name": {
+   "FR": "Traîne du serment – Jade noir",
+   "EN": "Train of Vows: Dark Jade",
+   "JP": "誓約の軌跡・ジェットブラック",
+   "KR": "서약의 궤적·제트 블랙",
+   "TC": "誓約拖尾·墨玉",
+   "DE": "Train of Vows: Dark Jade",
+   "ES": "Train of Vows: Dark Jade"
+  },
+  "description": {
+   "FR": "La traîne bénie effleure le sol, dessinant un chemin vers le bonheur.",
+   "EN": "Blessings trail across the ground, tracing a path to happiness.",
+   "JP": "祝福されたトレーンが地面をなぞり、幸せへと続く道を描き出す。",
+   "KR": "축복의 자락이 바닥을 스치며, 행복으로 이어지는 길을 수놓는다.",
+   "TC": "祝福的拖尾划過地面，勾勒出一條通往幸福的道路。",
+   "DE": "Blessings trail across the ground, tracing a path to happiness.",
+   "ES": "Blessings trail across the ground, tracing a path to happiness."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 1280,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM|Train of Vows",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back45_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part40_SM"
    ]
   }
  },
@@ -14429,6 +15420,433 @@
   }
  },
  {
+  "id": "13060",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13060,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire de taille de Plume Porte-Lumière – Gris plomb",
+   "EN": "Lightborne Plume Waistpiece: Leaden Grey",
+   "JP": "ルミナスウイングの腰飾り・鉛灰",
+   "KR": "빛을 머금은 날개 허리 장식·그레이",
+   "TC": "銜光飛羽腰飾·鉛灰",
+   "DE": "Lightborne Plume Waistpiece: Leaden Grey",
+   "ES": "Lightborne Plume Waistpiece: Leaden Grey"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM|Lightborne Plume Waistpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back59_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM"
+   ]
+  }
+ },
+ {
+  "id": "13061",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13061,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire de taille de Plume Porte-Lumière – Blanc sakura",
+   "EN": "Lightborne Plume Waistpiece: White Sakura",
+   "JP": "ルミナスウイングの腰飾り・チェリーホワイト",
+   "KR": "빛을 머금은 날개 허리 장식·벚꽃",
+   "TC": "銜光飛羽腰飾·白櫻",
+   "DE": "Lightborne Plume Waistpiece: White Sakura",
+   "ES": "Lightborne Plume Waistpiece: White Sakura"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM|Lightborne Plume Waistpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back59_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM"
+   ]
+  }
+ },
+ {
+  "id": "13062",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13062,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire de taille de Plume Porte-Lumière – Doré",
+   "EN": "Lightborne Plume Waistpiece: Gilt",
+   "JP": "ルミナスウイングの腰飾り・マリーゴールド",
+   "KR": "빛을 머금은 날개 허리 장식·골드",
+   "TC": "銜光飛羽腰飾·鎏金",
+   "DE": "Lightborne Plume Waistpiece: Gilt",
+   "ES": "Lightborne Plume Waistpiece: Gilt"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM|Lightborne Plume Waistpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back59_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM"
+   ]
+  }
+ },
+ {
+  "id": "13063",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13063,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire de taille de Plume Porte-Lumière – Pourpre profond",
+   "EN": "Lightborne Plume Waistpiece: Violet",
+   "JP": "ルミナスウイングの腰飾り・レッドパープル",
+   "KR": "빛을 머금은 날개 허리 장식·보라",
+   "TC": "銜光飛羽腰飾·絳紫",
+   "DE": "Lightborne Plume Waistpiece: Violet",
+   "ES": "Lightborne Plume Waistpiece: Violet"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM|Lightborne Plume Waistpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back59_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM"
+   ]
+  }
+ },
+ {
+  "id": "13064",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13064,
+  "rarity": 5,
+  "name": {
+   "FR": "Queues de renard mystique – Blanc ivoire",
+   "EN": "Elffox Tail: Opaque White",
+   "JP": "霊狐のふわふわ尻尾・アイボリー",
+   "KR": "앙큼한 여우 꼬리·아이보리",
+   "TC": "靈狐絨尾·涅白",
+   "DE": "Elffox Tail: Opaque White",
+   "ES": "Elffox Tail: Opaque White"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux queues de renard. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、狐のしっぽの持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 여우 꼬리 앞에서는 빛을 잃는다. 그것이 바로 여우 꼬리가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在狐狸尾巴的面前都會顯得黯淡無光，這就是狐狸尾巴那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part51_SM|Elffox Tail",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back60_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part51_SM"
+   ]
+  }
+ },
+ {
+  "id": "13065",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13065,
+  "rarity": 5,
+  "name": {
+   "FR": "Queues de renard mystique – Rouille",
+   "EN": "Elffox Tail: Rust Red",
+   "JP": "霊狐のふわふわ尻尾・ペルシアンレッド",
+   "KR": "앙큼한 여우 꼬리·러스트 레드",
+   "TC": "靈狐絨尾·銹紅",
+   "DE": "Elffox Tail: Rust Red",
+   "ES": "Elffox Tail: Rust Red"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux queues de renard. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、狐のしっぽの持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 여우 꼬리 앞에서는 빛을 잃는다. 그것이 바로 여우 꼬리가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在狐狸尾巴的面前都會顯得黯淡無光，這就是狐狸尾巴那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part51_SM|Elffox Tail",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back60_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part51_SM"
+   ]
+  }
+ },
+ {
+  "id": "13066",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "tail",
+  "gameId": 13066,
+  "rarity": 5,
+  "name": {
+   "FR": "Queues de renard mystique – Jade noir",
+   "EN": "Elffox Tail: Dark Jade",
+   "JP": "霊狐のふわふわ尻尾・ジェットブラック",
+   "KR": "앙큼한 여우 꼬리·제트 블랙",
+   "TC": "靈狐絨尾·墨玉",
+   "DE": "Elffox Tail: Dark Jade",
+   "ES": "Elffox Tail: Dark Jade"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux queues de renard. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、狐のしっぽの持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 여우 꼬리 앞에서는 빛을 잃는다. 그것이 바로 여우 꼬리가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在狐狸尾巴的面前都會顯得黯淡無光，這就是狐狸尾巴那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of a fox tail. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part51_SM|Elffox Tail",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back60_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part51_SM"
+   ]
+  }
+ },
+ {
   "id": "20026",
   "kind": "accessory",
   "category": "accessories",
@@ -14807,7 +16225,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 10
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -15685,7 +17103,10 @@
     "end": "2026-06-01T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 6
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -15751,7 +17172,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 16
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -15807,8 +17228,19 @@
     "TC": "通過商店獲得"
    }
   },
-  "shop": [],
-  "duplicateRefund": null,
+  "shop": [
+   {
+    "price": 480,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2023-11-30T02:00:00.000Z",
+    "end": "2024-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 6
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -15874,7 +17306,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 16
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -17019,6 +18451,65 @@
   "banners": [],
   "visuals": {
    "icon": "/assets/cosmetics/accessory/T_Fashion_Face26_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part29_SM"
+   ]
+  }
+ },
+ {
+  "id": "20085",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20085,
+  "rarity": 5,
+  "name": {
+   "FR": "Radiance sacrée – Rouille",
+   "EN": "Sacred Radiance: Rust Red",
+   "JP": "聖潔の輝き・ペルシアンレッド",
+   "KR": "성결한 빛·러스트 레드",
+   "TC": "聖潔光輝·銹紅",
+   "DE": "Sacred Radiance: Rust Red",
+   "ES": "Sacred Radiance: Rust Red"
+  },
+  "description": {
+   "FR": "Les dieux ont abandonné leur lumière au monde, attendant silencieusement la réponse de la foi.",
+   "EN": "The deity casts its light among mortals, waiting for faith to answer.",
+   "ES": "El dios abandonó su luz en el mundo de los mortales, a la espera del eco de la fe.",
+   "JP": "神は光を人の世に捨て置き、信仰のこだまを静かに待つ。",
+   "KR": "신은 빛을 인간 세상에 버리고, 신앙의 메아리를 기다린다.",
+   "TC": "神將光芒棄於人間，靜待信仰的迴響。",
+   "DE": "The deity casts its light among mortals, waiting for faith to answer."
+  },
+  "obtain": {
+   "methods": [
+    "event"
+   ],
+   "label": {
+    "FR": "Disponible via les événements",
+    "EN": "Available from events",
+    "ES": "Obtenido a través de eventos",
+    "JP": "イベントで入手",
+    "KR": "이벤트를 통해 획득",
+    "TC": "透過活動獲得",
+    "DE": "Available from events"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part29_SM|Sacred Radiance",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face26_01.png"
   },
   "model": {
    "paths": [
@@ -18515,6 +20006,451 @@
   }
  },
  {
+  "id": "20113",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20113,
+  "rarity": 5,
+  "name": {
+   "FR": "Pulsation malicieuse – Blanc sakura",
+   "EN": "Devilish Pulse: White Sakura",
+   "JP": "いたずらパルス・チェリーホワイト",
+   "KR": "장난의 박동·벚꽃",
+   "TC": "惡作劇脈動·白櫻",
+   "DE": "Devilish Pulse: White Sakura",
+   "ES": "Devilish Pulse: White Sakura"
+  },
+  "description": {
+   "FR": "Boum boum... Le cœur s’emballe après une farce réussie.",
+   "EN": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "JP": "ドキドキ。いたずらが成功したあとの、胸躍る鼓動。",
+   "KR": "두근두근, 장난이 제대로 먹혔을 때의 그 짜릿한 박동이라니!",
+   "TC": "撲通撲通，這是惡作劇得逞之後興奮的脈動。",
+   "DE": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "ES": "Thump, thump. That's your heart racing with the thrill of a prank well played."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 4,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM|Devilish Pulse",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face33_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM"
+   ]
+  }
+ },
+ {
+  "id": "20114",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20114,
+  "rarity": 5,
+  "name": {
+   "FR": "Pulsation malicieuse – Bleu indigo",
+   "EN": "Devilish Pulse: Azure",
+   "JP": "いたずらパルス・インディゴ",
+   "KR": "장난의 박동·다크 블루",
+   "TC": "惡作劇脈動·黛藍",
+   "DE": "Devilish Pulse: Azure",
+   "ES": "Devilish Pulse: Azure"
+  },
+  "description": {
+   "FR": "Boum boum... Le cœur s’emballe après une farce réussie.",
+   "EN": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "JP": "ドキドキ。いたずらが成功したあとの、胸躍る鼓動。",
+   "KR": "두근두근, 장난이 제대로 먹혔을 때의 그 짜릿한 박동이라니!",
+   "TC": "撲通撲通，這是惡作劇得逞之後興奮的脈動。",
+   "DE": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "ES": "Thump, thump. That's your heart racing with the thrill of a prank well played."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 4,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM|Devilish Pulse",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face33_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM"
+   ]
+  }
+ },
+ {
+  "id": "20115",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20115,
+  "rarity": 5,
+  "name": {
+   "FR": "Pulsation malicieuse – Doré",
+   "EN": "Devilish Pulse: Gilt",
+   "JP": "いたずらパルス・マリーゴールド",
+   "KR": "장난의 박동·골드",
+   "TC": "惡作劇脈動·鎏金",
+   "DE": "Devilish Pulse: Gilt",
+   "ES": "Devilish Pulse: Gilt"
+  },
+  "description": {
+   "FR": "Boum boum... Le cœur s’emballe après une farce réussie.",
+   "EN": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "JP": "ドキドキ。いたずらが成功したあとの、胸躍る鼓動。",
+   "KR": "두근두근, 장난이 제대로 먹혔을 때의 그 짜릿한 박동이라니!",
+   "TC": "撲通撲通，這是惡作劇得逞之後興奮的脈動。",
+   "DE": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "ES": "Thump, thump. That's your heart racing with the thrill of a prank well played."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 4,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM|Devilish Pulse",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face33_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM"
+   ]
+  }
+ },
+ {
+  "id": "20116",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20116,
+  "rarity": 5,
+  "name": {
+   "FR": "Pulsation malicieuse – Blanc ivoire",
+   "EN": "Devilish Pulse: Opaque White",
+   "JP": "いたずらパルス・アイボリー",
+   "KR": "장난의 박동·아이보리",
+   "TC": "惡作劇脈動·涅白",
+   "DE": "Devilish Pulse: Opaque White",
+   "ES": "Devilish Pulse: Opaque White"
+  },
+  "description": {
+   "FR": "Boum boum... Le cœur s’emballe après une farce réussie.",
+   "EN": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "JP": "ドキドキ。いたずらが成功したあとの、胸躍る鼓動。",
+   "KR": "두근두근, 장난이 제대로 먹혔을 때의 그 짜릿한 박동이라니!",
+   "TC": "撲通撲通，這是惡作劇得逞之後興奮的脈動。",
+   "DE": "Thump, thump. That's your heart racing with the thrill of a prank well played.",
+   "ES": "Thump, thump. That's your heart racing with the thrill of a prank well played."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 4,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM|Devilish Pulse",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face33_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part35_SM"
+   ]
+  }
+ },
+ {
+  "id": "20117",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20117,
+  "rarity": 5,
+  "name": {
+   "FR": "Masque de renard mystique – Blanc ivoire",
+   "EN": "Elffox Mask: Opaque White",
+   "JP": "霊狐のお面・アイボリー",
+   "KR": "앙큼한 여우 복면·아이보리",
+   "TC": "靈狐覆面·涅白",
+   "DE": "Elffox Mask: Opaque White",
+   "ES": "Elffox Mask: Opaque White"
+  },
+  "description": {
+   "FR": "Même le plus adorable des visages ne peut dissimuler la malice qui brille dans le regard.",
+   "EN": "That adorable face can't hide the cunning in those eyes.",
+   "JP": "可愛らしい顔でも、瞳に潜むいたずら心は隠せない。",
+   "KR": "귀여운 얼굴로도, 눈빛에 서린 앙큼함만큼은 감출 수 없다.",
+   "TC": "可愛的面容也藏不住眼底的狡黠。",
+   "DE": "That adorable face can't hide the cunning in those eyes.",
+   "ES": "That adorable face can't hide the cunning in those eyes."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part37_SM|Elffox Mask",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face34_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part37_SM"
+   ]
+  }
+ },
+ {
+  "id": "20118",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20118,
+  "rarity": 5,
+  "name": {
+   "FR": "Masque de renard mystique – Rouille",
+   "EN": "Elffox Mask: Rust Red",
+   "JP": "霊狐のお面・ペルシアンレッド",
+   "KR": "앙큼한 여우 복면·러스트 레드",
+   "TC": "靈狐覆面·銹紅",
+   "DE": "Elffox Mask: Rust Red",
+   "ES": "Elffox Mask: Rust Red"
+  },
+  "description": {
+   "FR": "Même le plus adorable des visages ne peut dissimuler la malice qui brille dans le regard.",
+   "EN": "That adorable face can't hide the cunning in those eyes.",
+   "JP": "可愛らしい顔でも、瞳に潜むいたずら心は隠せない。",
+   "KR": "귀여운 얼굴로도, 눈빛에 서린 앙큼함만큼은 감출 수 없다.",
+   "TC": "可愛的面容也藏不住眼底的狡黠。",
+   "DE": "That adorable face can't hide the cunning in those eyes.",
+   "ES": "That adorable face can't hide the cunning in those eyes."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part37_SM|Elffox Mask",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face34_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part37_SM"
+   ]
+  }
+ },
+ {
+  "id": "20119",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20119,
+  "rarity": 5,
+  "name": {
+   "FR": "Masque de renard mystique – Doré",
+   "EN": "Elffox Mask: Gilt",
+   "JP": "霊狐のお面・マリーゴールド",
+   "KR": "앙큼한 여우 복면·골드",
+   "TC": "靈狐覆面·鎏金",
+   "DE": "Elffox Mask: Gilt",
+   "ES": "Elffox Mask: Gilt"
+  },
+  "description": {
+   "FR": "Même le plus adorable des visages ne peut dissimuler la malice qui brille dans le regard.",
+   "EN": "That adorable face can't hide the cunning in those eyes.",
+   "JP": "可愛らしい顔でも、瞳に潜むいたずら心は隠せない。",
+   "KR": "귀여운 얼굴로도, 눈빛에 서린 앙큼함만큼은 감출 수 없다.",
+   "TC": "可愛的面容也藏不住眼底的狡黠。",
+   "DE": "That adorable face can't hide the cunning in those eyes.",
+   "ES": "That adorable face can't hide the cunning in those eyes."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part37_SM|Elffox Mask",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face34_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part37_SM"
+   ]
+  }
+ },
+ {
   "id": "30016",
   "kind": "accessory",
   "category": "accessories",
@@ -18771,7 +20707,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 16
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -19460,7 +21396,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 16
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -20892,6 +22831,283 @@
   }
  },
  {
+  "id": "30066",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "waist",
+  "gameId": 30066,
+  "rarity": 5,
+  "name": {
+   "FR": "Sac à la rose – Blanc ivoire",
+   "EN": "Rosette Letter: Opaque White",
+   "JP": "ローズバッグ・アイボリー",
+   "KR": "장미 핸드백·아이보리",
+   "TC": "玫瑰挎包·涅白",
+   "DE": "Rosette Letter: Opaque White",
+   "ES": "Rosette Letter: Opaque White"
+  },
+  "description": {
+   "FR": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+   "EN": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "JP": "バラの下の秘密をしまった、上品で精巧な小さなバッグ。",
+   "KR": "장미 아래 감춰진 비밀을 품은 작은 가방. 우아한 디자인에 세공도 정교하다.",
+   "TC": "典雅精緻的小包，裝著玫瑰之下的秘密。",
+   "DE": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "ES": "An elegant, finely crafted little bag that holds secrets beneath the roses."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2023-11-30T02:00:00.000Z",
+    "end": "2023-12-30T02:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM|Rosette Letter",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back46_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM"
+   ]
+  }
+ },
+ {
+  "id": "30067",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "waist",
+  "gameId": 30067,
+  "rarity": 5,
+  "name": {
+   "FR": "Sac à la rose – Bleu indigo",
+   "EN": "Rosette Letter: Azure",
+   "JP": "ローズバッグ・インディゴ",
+   "KR": "장미 핸드백·다크 블루",
+   "TC": "玫瑰挎包·黛藍",
+   "DE": "Rosette Letter: Azure",
+   "ES": "Rosette Letter: Azure"
+  },
+  "description": {
+   "FR": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+   "EN": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "JP": "バラの下の秘密をしまった、上品で精巧な小さなバッグ。",
+   "KR": "장미 아래 감춰진 비밀을 품은 작은 가방. 우아한 디자인에 세공도 정교하다.",
+   "TC": "典雅精緻的小包，裝著玫瑰之下的秘密。",
+   "DE": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "ES": "An elegant, finely crafted little bag that holds secrets beneath the roses."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 680,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 10
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM|Rosette Letter",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back46_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM"
+   ]
+  }
+ },
+ {
+  "id": "30068",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "waist",
+  "gameId": 30068,
+  "rarity": 5,
+  "name": {
+   "FR": "Sac à la rose – Rouille",
+   "EN": "Rosette Letter: Rust Red",
+   "JP": "ローズバッグ・ペルシアンレッド",
+   "KR": "장미 핸드백·러스트 레드",
+   "TC": "玫瑰挎包·銹紅",
+   "DE": "Rosette Letter: Rust Red",
+   "ES": "Rosette Letter: Rust Red"
+  },
+  "description": {
+   "FR": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+   "EN": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "JP": "バラの下の秘密をしまった、上品で精巧な小さなバッグ。",
+   "KR": "장미 아래 감춰진 비밀을 품은 작은 가방. 우아한 디자인에 세공도 정교하다.",
+   "TC": "典雅精緻的小包，裝著玫瑰之下的秘密。",
+   "DE": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "ES": "An elegant, finely crafted little bag that holds secrets beneath the roses."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 680,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 10
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM|Rosette Letter",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back46_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM"
+   ]
+  }
+ },
+ {
+  "id": "30069",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "waist",
+  "gameId": 30069,
+  "rarity": 5,
+  "name": {
+   "FR": "Sac à la rose – Jade noir",
+   "EN": "Rosette Letter: Dark Jade",
+   "JP": "ローズバッグ・ジェットブラック",
+   "KR": "장미 핸드백·제트 블랙",
+   "TC": "玫瑰挎包·墨玉",
+   "DE": "Rosette Letter: Dark Jade",
+   "ES": "Rosette Letter: Dark Jade"
+  },
+  "description": {
+   "FR": "Un petit sac élégant et raffiné, renfermant les secrets cachés sous la rose.",
+   "EN": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "JP": "バラの下の秘密をしまった、上品で精巧な小さなバッグ。",
+   "KR": "장미 아래 감춰진 비밀을 품은 작은 가방. 우아한 디자인에 세공도 정교하다.",
+   "TC": "典雅精緻的小包，裝著玫瑰之下的秘密。",
+   "DE": "An elegant, finely crafted little bag that holds secrets beneath the roses.",
+   "ES": "An elegant, finely crafted little bag that holds secrets beneath the roses."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 680,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 16
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM|Rosette Letter",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back46_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Waist_Spring/Mesh/Player_Waist_Part20_SM"
+   ]
+  }
+ },
+ {
   "id": "40001",
   "kind": "accessory",
   "category": "accessories",
@@ -21263,7 +23479,7 @@
   ],
   "duplicateRefund": {
    "currencyId": 110,
-   "amount": 20
+   "amount": 33
   },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
@@ -21377,7 +23593,10 @@
     "end": "2026-02-09T20:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 2
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -22878,7 +25097,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -23014,7 +25236,7 @@
   "gameId": 40037,
   "rarity": 5,
   "name": {
-   "FR": "Déploiement perfide – Pourpre profond",
+   "FR": "Stratagème déployé – Pourpre profond",
    "EN": "Array of Designs: Violet",
    "JP": "鬼道伏兵・レッドパープル",
    "KR": "간악한 하수인·보라",
@@ -23108,7 +25330,7 @@
   "releaseVersion": null,
   "variant": {
    "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM|Lightborne Plume Backpiece",
-   "index": 1
+   "index": 2
   },
   "characters": [],
   "series": null,
@@ -23178,7 +25400,7 @@
   "releaseVersion": null,
   "variant": {
    "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM|Lightborne Plume Backpiece",
-   "index": 1
+   "index": 3
   },
   "characters": [],
   "series": null,
@@ -23248,7 +25470,7 @@
   "releaseVersion": null,
   "variant": {
    "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM|Lightborne Plume Backpiece",
-   "index": 1
+   "index": 4
   },
   "characters": [],
   "series": null,
@@ -23318,7 +25540,7 @@
   "releaseVersion": null,
   "variant": {
    "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM|Lightborne Plume Waistpiece",
-   "index": 1
+   "index": 2
   },
   "characters": [],
   "series": null,
@@ -23388,7 +25610,7 @@
   "releaseVersion": null,
   "variant": {
    "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM|Lightborne Plume Waistpiece",
-   "index": 1
+   "index": 3
   },
   "characters": [],
   "series": null,
@@ -23458,7 +25680,7 @@
   "releaseVersion": null,
   "variant": {
    "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part20_SM|Lightborne Plume Waistpiece",
-   "index": 1
+   "index": 4
   },
   "characters": [],
   "series": null,
@@ -24059,7 +26281,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 23
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -24126,7 +26351,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 23
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -24193,7 +26421,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 23
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": {
@@ -26563,6 +28794,554 @@
   }
  },
  {
+  "id": "40097",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40097,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire dorsal de Plume Porte-Lumière – Gris plomb",
+   "EN": "Lightborne Plume Backpiece: Leaden Grey",
+   "JP": "ルミナスウイングの背飾り・鉛灰",
+   "KR": "빛을 머금은 날개 등 장식·그레이",
+   "TC": "銜光飛羽背飾·鉛灰",
+   "DE": "Lightborne Plume Backpiece: Leaden Grey",
+   "ES": "Lightborne Plume Backpiece: Leaden Grey"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM|Lightborne Plume Backpiece",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back58_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM"
+   ]
+  }
+ },
+ {
+  "id": "40098",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40098,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire dorsal de Plume Porte-Lumière – Blanc sakura",
+   "EN": "Lightborne Plume Backpiece: White Sakura",
+   "JP": "ルミナスウイングの背飾り・チェリーホワイト",
+   "KR": "빛을 머금은 날개 등 장식·벚꽃",
+   "TC": "銜光飛羽背飾·白櫻",
+   "DE": "Lightborne Plume Backpiece: White Sakura",
+   "ES": "Lightborne Plume Backpiece: White Sakura"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM|Lightborne Plume Backpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back58_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM"
+   ]
+  }
+ },
+ {
+  "id": "40099",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40099,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire dorsal de Plume Porte-Lumière – Doré",
+   "EN": "Lightborne Plume Backpiece: Gilt",
+   "JP": "ルミナスウイングの背飾り・マリーゴールド",
+   "KR": "빛을 머금은 날개 등 장식·골드",
+   "TC": "銜光飛羽背飾·鎏金",
+   "DE": "Lightborne Plume Backpiece: Gilt",
+   "ES": "Lightborne Plume Backpiece: Gilt"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM|Lightborne Plume Backpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back58_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM"
+   ]
+  }
+ },
+ {
+  "id": "40100",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40100,
+  "rarity": 5,
+  "name": {
+   "FR": "Accessoire dorsal de Plume Porte-Lumière – Pourpre profond",
+   "EN": "Lightborne Plume Backpiece: Violet",
+   "JP": "ルミナスウイングの背飾り・レッドパープル",
+   "KR": "빛을 머금은 날개 등 장식·보라",
+   "TC": "銜光飛羽背飾·絳紫",
+   "DE": "Lightborne Plume Backpiece: Violet",
+   "ES": "Lightborne Plume Backpiece: Violet"
+  },
+  "description": {
+   "FR": "Ô ailes douces comme celles d’un oisillon, emportez mon désir et volez vers l’horizon où brille la lumière.",
+   "EN": "O wings, soft as a fledgling's, carry my longing and fly towards the horizon where the light awaits.",
+   "DE": "Oh Flügel, weich wie die eines Kükens, tragt meine Sehnsucht und fliegt zum Horizont, wo das Licht wartet.",
+   "ES": "Oh alas suaves como las de un pajarillo, llevad mi deseo y volad hacia el horizonte donde brilla la luz.",
+   "JP": "雛の羽のように、そっと柔らかな翼よ。この想いを背に、あの光さす空の彼方まで、どうか──",
+   "KR": "아기 새처럼 여린 날개여, 나의 소망을 싣고 빛나는 하늘을 향해 날아올라 다오.",
+   "TC": "雛鳥般柔軟的翅膀啊，請你載著我的渴盼，飛向那光芒所在的天際。"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 980,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 33
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM|Lightborne Plume Backpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back58_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part11_SM"
+   ]
+  }
+ },
+ {
+  "id": "40101",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40101,
+  "rarity": 5,
+  "name": {
+   "FR": "Sceptre malicieux – Blanc sakura",
+   "EN": "Devilish Wand: White Sakura",
+   "JP": "いたずらステッキ・チェリーホワイト",
+   "KR": "장난의 지팡이·벚꽃",
+   "TC": "惡作劇手杖·白櫻",
+   "DE": "Devilish Wand: White Sakura",
+   "ES": "Devilish Wand: White Sakura"
+  },
+  "description": {
+   "FR": "Ton cœur espiègle est ta magie.",
+   "EN": "Your mischievous heart is your magic.",
+   "JP": "いたずら心こそ、あなたの魔法。",
+   "KR": "장난기 가득한 마음, 그게 바로 너만의 마법이지.",
+   "TC": "搗蛋的心就是你的魔法。",
+   "DE": "Your mischievous heart is your magic.",
+   "ES": "Your mischievous heart is your magic."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM|Devilish Wand",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back57_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM"
+   ]
+  }
+ },
+ {
+  "id": "40102",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40102,
+  "rarity": 5,
+  "name": {
+   "FR": "Sceptre malicieux – Bleu indigo",
+   "EN": "Devilish Wand: Azure",
+   "JP": "いたずらステッキ・インディゴ",
+   "KR": "장난의 지팡이·다크 블루",
+   "TC": "惡作劇手杖·黛藍",
+   "DE": "Devilish Wand: Azure",
+   "ES": "Devilish Wand: Azure"
+  },
+  "description": {
+   "FR": "Ton cœur espiègle est ta magie.",
+   "EN": "Your mischievous heart is your magic.",
+   "JP": "いたずら心こそ、あなたの魔法。",
+   "KR": "장난기 가득한 마음, 그게 바로 너만의 마법이지.",
+   "TC": "搗蛋的心就是你的魔法。",
+   "DE": "Your mischievous heart is your magic.",
+   "ES": "Your mischievous heart is your magic."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM|Devilish Wand",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back57_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM"
+   ]
+  }
+ },
+ {
+  "id": "40103",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40103,
+  "rarity": 5,
+  "name": {
+   "FR": "Sceptre malicieux – Doré",
+   "EN": "Devilish Wand: Gilt",
+   "JP": "いたずらステッキ・マリーゴールド",
+   "KR": "장난의 지팡이·골드",
+   "TC": "惡作劇手杖·鎏金",
+   "DE": "Devilish Wand: Gilt",
+   "ES": "Devilish Wand: Gilt"
+  },
+  "description": {
+   "FR": "Ton cœur espiègle est ta magie.",
+   "EN": "Your mischievous heart is your magic.",
+   "JP": "いたずら心こそ、あなたの魔法。",
+   "KR": "장난기 가득한 마음, 그게 바로 너만의 마법이지.",
+   "TC": "搗蛋的心就是你的魔法。",
+   "DE": "Your mischievous heart is your magic.",
+   "ES": "Your mischievous heart is your magic."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM|Devilish Wand",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back57_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM"
+   ]
+  }
+ },
+ {
+  "id": "40104",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "back",
+  "gameId": 40104,
+  "rarity": 5,
+  "name": {
+   "FR": "Sceptre malicieux – Rouille",
+   "EN": "Devilish Wand: Rust Red",
+   "JP": "いたずらステッキ・ペルシアンレッド",
+   "KR": "장난의 지팡이·러스트 레드",
+   "TC": "惡作劇手杖·銹紅",
+   "DE": "Devilish Wand: Rust Red",
+   "ES": "Devilish Wand: Rust Red"
+  },
+  "description": {
+   "FR": "Ton cœur espiègle est ta magie.",
+   "EN": "Your mischievous heart is your magic.",
+   "JP": "いたずら心こそ、あなたの魔法。",
+   "KR": "장난기 가득한 마음, 그게 바로 너만의 마법이지.",
+   "TC": "搗蛋的心就是你的魔法。",
+   "DE": "Your mischievous heart is your magic.",
+   "ES": "Your mischievous heart is your magic."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM|Devilish Wand",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Back57_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Back_Spring/Mesh/Player_Back_Part52_SM"
+   ]
+  }
+ },
+ {
   "id": "10001",
   "kind": "accessory",
   "category": "accessories",
@@ -26623,6 +29402,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -26695,6 +29475,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -26767,6 +29548,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -26839,6 +29621,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -27585,6 +30368,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -27657,6 +30441,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -27726,6 +30511,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -28216,6 +31002,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -31263,6 +34050,286 @@
   }
  },
  {
+  "id": "10166",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "head",
+  "gameId": 10166,
+  "rarity": 4,
+  "name": {
+   "FR": "Oreilles de lapin – Rouille",
+   "EN": "Bunny Headpiece: Rust Red",
+   "JP": "うさ耳・ペルシアンレッド",
+   "KR": "달토끼 머리 장식·러스트 레드",
+   "TC": "兔兔髮飾·銹紅",
+   "DE": "Bunny Headpiece: Rust Red",
+   "ES": "Bunny Headpiece: Rust Red"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、兎耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 달토끼 귀 앞에서는 빛을 잃는다. 그것이 바로 달토끼 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在兔耳朵的面前都會顯得黯淡無光，這就是兔耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM|Bunny Headpiece",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Head78_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM"
+   ]
+  }
+ },
+ {
+  "id": "10167",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "head",
+  "gameId": 10167,
+  "rarity": 4,
+  "name": {
+   "FR": "Oreilles de lapin – Pourpre profond",
+   "EN": "Bunny Headpiece: Violet",
+   "JP": "うさ耳・レッドパープル",
+   "KR": "달토끼 머리 장식·보라",
+   "TC": "兔兔髮飾·絳紫",
+   "DE": "Bunny Headpiece: Violet",
+   "ES": "Bunny Headpiece: Violet"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、兎耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 달토끼 귀 앞에서는 빛을 잃는다. 그것이 바로 달토끼 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在兔耳朵的面前都會顯得黯淡無光，這就是兔耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 6
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM|Bunny Headpiece",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Head78_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM"
+   ]
+  }
+ },
+ {
+  "id": "10168",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "head",
+  "gameId": 10168,
+  "rarity": 4,
+  "name": {
+   "FR": "Oreilles de lapin – Bleu indigo",
+   "EN": "Bunny Headpiece: Azure",
+   "JP": "うさ耳・インディゴ",
+   "KR": "달토끼 머리 장식·다크 블루",
+   "TC": "兔兔髮飾·黛藍",
+   "DE": "Bunny Headpiece: Azure",
+   "ES": "Bunny Headpiece: Azure"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、兎耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 달토끼 귀 앞에서는 빛을 잃는다. 그것이 바로 달토끼 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在兔耳朵的面前都會顯得黯淡無光，這就是兔耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 6
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM|Bunny Headpiece",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Head78_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM"
+   ]
+  }
+ },
+ {
+  "id": "10169",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "head",
+  "gameId": 10169,
+  "rarity": 4,
+  "name": {
+   "FR": "Oreilles de lapin – Jaune abricot",
+   "EN": "Bunny Headpiece: Apricot",
+   "JP": "うさ耳・アンズ",
+   "KR": "달토끼 머리 장식·오렌지",
+   "TC": "兔兔髮飾·杏黃",
+   "DE": "Bunny Headpiece: Apricot",
+   "ES": "Bunny Headpiece: Apricot"
+  },
+  "description": {
+   "FR": "Vives, adorables, espiègles, ravissantes... Tous les mots du monde pâlissent face aux oreilles de lapin. Voilà leur charme irrésistible... Tiens, cette réplique me dit quelque chose... Enfin, sûrement une impression.",
+   "EN": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "JP": "しなやかで、明るくキュートで、美しい……世の中のすべての萌えが色あせて見える。これこそ、兎耳の持つ抗えない魔力……この台詞、どこかで言った気がするけど、気のせいだよね。",
+   "KR": "귀엽다, 깜찍하다, 발랄하다, 아름답다... 세간의 온갖 미사여구도 달토끼 귀 앞에서는 빛을 잃는다. 그것이 바로 달토끼 귀가 가진 거부할 수 없는 매력이다... 어디서 들어 본 대사 같다면, 아마 기분 탓이다.",
+   "TC": "靈動、可愛、活潑、美麗……世上一切對美好的形容詞在兔耳朵的面前都會顯得黯淡無光，這就是兔耳朵那讓人無法拒絕的魔力……這台詞總感覺在哪裡說過，應該是錯覺吧。",
+   "DE": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination.",
+   "ES": "Vivacious, adorable, lively, beautiful... No words in the world can do justice to the irresistible allure of these bunny ears. Hang on... why does that sound weirdly familiar? Must be my imagination."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 10
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM|Bunny Headpiece",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Head78_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Head_Spring/Mesh/Player_Head_Part74_SM"
+   ]
+  }
+ },
+ {
   "id": "12001",
   "kind": "accessory",
   "category": "accessories",
@@ -31306,11 +34373,14 @@
     "price": 480,
     "currencyId": 99,
     "limit": 1,
-    "start": "2026-02-09T02:00:00.000Z",
-    "end": "2026-04-06T09:00:00.000Z"
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": null
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -31370,11 +34440,14 @@
     "price": 480,
     "currencyId": 99,
     "limit": 1,
-    "start": "2026-02-09T02:00:00.000Z",
-    "end": "2026-04-06T09:00:00.000Z"
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": null
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -31434,11 +34507,14 @@
     "price": 480,
     "currencyId": 99,
     "limit": 1,
-    "start": "2026-02-09T02:00:00.000Z",
-    "end": "2026-04-06T09:00:00.000Z"
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": null
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -31498,11 +34574,14 @@
     "price": 480,
     "currencyId": 99,
     "limit": 1,
-    "start": "2026-02-09T02:00:00.000Z",
-    "end": "2026-04-06T09:00:00.000Z"
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": null
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -35190,6 +38269,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35262,6 +38342,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35334,6 +38415,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35616,6 +38698,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35688,6 +38771,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35760,6 +38844,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35832,6 +38917,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35904,6 +38990,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -35976,6 +39063,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -36048,6 +39136,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -36120,6 +39209,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -36472,6 +39562,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -36541,6 +39632,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -36610,6 +39702,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -36679,6 +39772,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -37291,6 +40385,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -37634,6 +40729,286 @@
   "model": {
    "paths": [
     "/Game/Asset/Char/Player/Common/Part/Face/Mesh/Player_Face_Part26_SM"
+   ]
+  }
+ },
+ {
+  "id": "20098",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20098,
+  "rarity": 4,
+  "name": {
+   "FR": "Pain du matin – Blanc ivoire",
+   "EN": "Toastie: Opaque White",
+   "JP": "朝食パン・アイボリー",
+   "KR": "모닝 토스트·아이보리",
+   "TC": "早餐麵包·涅白",
+   "DE": "Toastie: Opaque White",
+   "ES": "Toastie: Opaque White"
+  },
+  "description": {
+   "FR": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
+   "EN": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "JP": "ふわふわで美味しいパン。地面に落とさないように。",
+   "KR": "폭신하고 맛있는 빵. 바닥에 떨어뜨리지 않도록 조심 또 조심.",
+   "TC": "鬆軟可口的麵包，注意不要掉到地上。",
+   "DE": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "ES": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 2
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM|Toastie",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face28_03.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM"
+   ]
+  }
+ },
+ {
+  "id": "20099",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20099,
+  "rarity": 4,
+  "name": {
+   "FR": "Pain du matin – Menthe",
+   "EN": "Toastie: Mint",
+   "JP": "朝食パン・ミント",
+   "KR": "모닝 토스트·민트",
+   "TC": "早餐麵包·薄荷",
+   "DE": "Toastie: Mint",
+   "ES": "Toastie: Mint"
+  },
+  "description": {
+   "FR": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
+   "EN": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "JP": "ふわふわで美味しいパン。地面に落とさないように。",
+   "KR": "폭신하고 맛있는 빵. 바닥에 떨어뜨리지 않도록 조심 또 조심.",
+   "TC": "鬆軟可口的麵包，注意不要掉到地上。",
+   "DE": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "ES": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM|Toastie",
+   "index": 2
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face28_02.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM"
+   ]
+  }
+ },
+ {
+  "id": "20100",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20100,
+  "rarity": 4,
+  "name": {
+   "FR": "Pain du matin – Caramel",
+   "EN": "Toastie: Caramel",
+   "JP": "朝食パン・キャラメル",
+   "KR": "모닝 토스트·캐러멜",
+   "TC": "早餐麵包·焦糖",
+   "DE": "Toastie: Caramel",
+   "ES": "Toastie: Caramel"
+  },
+  "description": {
+   "FR": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
+   "EN": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "JP": "ふわふわで美味しいパン。地面に落とさないように。",
+   "KR": "폭신하고 맛있는 빵. 바닥에 떨어뜨리지 않도록 조심 또 조심.",
+   "TC": "鬆軟可口的麵包，注意不要掉到地上。",
+   "DE": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "ES": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM|Toastie",
+   "index": 3
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face28_04.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM"
+   ]
+  }
+ },
+ {
+  "id": "20101",
+  "kind": "accessory",
+  "category": "accessories",
+  "subcategory": "face",
+  "gameId": 20101,
+  "rarity": 4,
+  "name": {
+   "FR": "Pain du matin – Blanc sakura",
+   "EN": "Toastie: White Sakura",
+   "JP": "朝食パン・チェリーホワイト",
+   "KR": "모닝 토스트·벚꽃",
+   "TC": "早餐麵包·白櫻",
+   "DE": "Toastie: White Sakura",
+   "ES": "Toastie: White Sakura"
+  },
+  "description": {
+   "FR": "Un pain moelleux et savoureux. Attention à ne pas le faire tomber par terre.",
+   "EN": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "JP": "ふわふわで美味しいパン。地面に落とさないように。",
+   "KR": "폭신하고 맛있는 빵. 바닥에 떨어뜨리지 않도록 조심 또 조심.",
+   "TC": "鬆軟可口的麵包，注意不要掉到地上。",
+   "DE": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!",
+   "ES": "Soft, fluffy, delicious bread. Careful not to drop it on the ground!"
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 300,
+    "currencyId": 99,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-11T09:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 4
+  },
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM|Toastie",
+   "index": 4
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/accessory/T_Fashion_Face28_01.png"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Part/Face_Spring/Mesh/Player_Face_Part32_SM"
    ]
   }
  },
@@ -39260,6 +42635,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -39332,6 +42708,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -39404,6 +42781,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -39476,6 +42854,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -39825,7 +43204,10 @@
    }
   },
   "shop": [],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 112,
+   "amount": 20
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -40790,6 +44172,7 @@
    9007,
    9008,
    9009,
+   9010,
    90021
   ],
   "visuals": {
@@ -41683,6 +45066,66 @@
   "banners": [],
   "visuals": {
    "icon": "/assets/cosmetics/effect/T_Fashion_Fx50.png"
+  },
+  "model": null
+ },
+ {
+  "id": "11011",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "plunging-attack",
+  "gameId": 11011,
+  "rarity": 5,
+  "name": {
+   "FR": "Battement envoûtant",
+   "EN": "Devilish Beat",
+   "JP": "魔女の鼓動",
+   "KR": "사악한 두근거림",
+   "TC": "邪魅心跳",
+   "DE": "Devilish Beat",
+   "ES": "Devilish Beat"
+  },
+  "description": {
+   "FR": "Éclot au terme de la destruction.",
+   "EN": "In full bloom at destruction's end.",
+   "JP": "破滅の果てに咲き誇る。",
+   "KR": "파멸의 끝자락에서 만개한다.",
+   "TC": "盛放在毀滅的盡頭。",
+   "DE": "In full bloom at destruction's end.",
+   "ES": "In full bloom at destruction's end."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": null,
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx59.png"
   },
   "model": null
  },
@@ -42639,6 +46082,121 @@
   "banners": [],
   "visuals": {
    "icon": "/assets/cosmetics/effect/T_Fashion_Fx49.png"
+  },
+  "model": null
+ },
+ {
+  "id": "21021",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "helix-leap",
+  "gameId": 21021,
+  "rarity": 5,
+  "name": {
+   "FR": "Sillage envoûtant",
+   "EN": "Trail of Trouble",
+   "JP": "魔女の軌跡",
+   "KR": "사악한 궤적",
+   "TC": "邪魅軌跡",
+   "DE": "Trail of Trouble",
+   "ES": "Trail of Trouble"
+  },
+  "description": {
+   "FR": "Gravez votre trace dans le cœur de vos ennemis.",
+   "EN": "Etch your trail into the hearts of your enemies.",
+   "JP": "敵の心に、自分の軌跡を刻み込む。",
+   "KR": "적의 마음속에 자기만의 궤적을 새겨라.",
+   "TC": "在敵人的心頭，刻入自己的軌跡。",
+   "DE": "Etch your trail into the hearts of your enemies.",
+   "ES": "Etch your trail into the hearts of your enemies."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": null,
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx58.png"
+  },
+  "model": null
+ },
+ {
+  "id": "21022",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "helix-leap",
+  "gameId": 21022,
+  "rarity": 5,
+  "name": {
+   "FR": "Sillage sacré – Blanc ivoire",
+   "EN": "Sacred Wake: Opaque White",
+   "JP": "聖潔の軌跡・アイボリー",
+   "KR": "성결한 궤적·아이보리",
+   "TC": "聖潔軌跡·涅白",
+   "DE": "Sacred Wake: Opaque White",
+   "ES": "Sacred Wake: Opaque White"
+  },
+  "description": {
+   "FR": "La poussière d’étoiles et les plumes semées dans son sillage sont les braises laissées par une foi répandue à travers le monde.",
+   "EN": "Stardust and fallen feathers scatter behind — embers left behind as faith drifts through the world.",
+   "JP": "背後に降り注ぐ星屑と飛羽は、信仰が人の世に広まった時に残されたエンバー。",
+   "KR": "등 뒤에 흩날리는 별빛과 깃털은 신앙이 인간 세상에 퍼질 때 남긴 잿불이다.",
+   "TC": "身後灑落的星塵與飛羽，是信仰播散人間時留下的餘燼。",
+   "DE": "Stardust and fallen feathers scatter behind — embers left behind as faith drifts through the world.",
+   "ES": "Stardust and fallen feathers scatter behind — embers left behind as faith drifts through the world."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Sacred Wake",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx60.png"
   },
   "model": null
  },
@@ -44876,6 +48434,258 @@
   "model": null
  },
  {
+  "id": "70088",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "footprint",
+  "gameId": 70088,
+  "rarity": 5,
+  "name": {
+   "FR": "Empreintes envoûtantes – Blanc sakura",
+   "EN": "Wicked Wanderings: White Sakura",
+   "JP": "魔女の足跡・チェリーホワイト",
+   "KR": "사악한 발자취·벚꽃",
+   "TC": "邪魅足跡·白櫻",
+   "DE": "Wicked Wanderings: White Sakura",
+   "ES": "Wicked Wanderings: White Sakura"
+  },
+  "description": {
+   "FR": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+   "EN": "Every wicked scheme takes shape one step at a time.",
+   "JP": "新たな悪だくみは、一歩ずつ考えていくもの。",
+   "KR": "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+   "TC": "新的邪惡計劃，總是一步一步想出來的。",
+   "DE": "Every wicked scheme takes shape one step at a time.",
+   "ES": "Every wicked scheme takes shape one step at a time."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Wicked Wanderings",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx57_01.png"
+  },
+  "model": null
+ },
+ {
+  "id": "70089",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "footprint",
+  "gameId": 70089,
+  "rarity": 5,
+  "name": {
+   "FR": "Empreintes envoûtantes – Doré",
+   "EN": "Wicked Wanderings: Gilt",
+   "JP": "魔女の足跡・マリーゴールド",
+   "KR": "사악한 발자취·골드",
+   "TC": "邪魅足跡·鎏金",
+   "DE": "Wicked Wanderings: Gilt",
+   "ES": "Wicked Wanderings: Gilt"
+  },
+  "description": {
+   "FR": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+   "EN": "Every wicked scheme takes shape one step at a time.",
+   "JP": "新たな悪だくみは、一歩ずつ考えていくもの。",
+   "KR": "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+   "TC": "新的邪惡計劃，總是一步一步想出來的。",
+   "DE": "Every wicked scheme takes shape one step at a time.",
+   "ES": "Every wicked scheme takes shape one step at a time."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Wicked Wanderings",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx57_02.png"
+  },
+  "model": null
+ },
+ {
+  "id": "70090",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "footprint",
+  "gameId": 70090,
+  "rarity": 5,
+  "name": {
+   "FR": "Empreintes envoûtantes – Bleu indigo",
+   "EN": "Wicked Wanderings: Azure",
+   "JP": "魔女の足跡・インディゴ",
+   "KR": "사악한 발자취·다크 블루",
+   "TC": "邪魅足跡·黛藍",
+   "DE": "Wicked Wanderings: Azure",
+   "ES": "Wicked Wanderings: Azure"
+  },
+  "description": {
+   "FR": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+   "EN": "Every wicked scheme takes shape one step at a time.",
+   "JP": "新たな悪だくみは、一歩ずつ考えていくもの。",
+   "KR": "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+   "TC": "新的邪惡計劃，總是一步一步想出來的。",
+   "DE": "Every wicked scheme takes shape one step at a time.",
+   "ES": "Every wicked scheme takes shape one step at a time."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Wicked Wanderings",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx57_03.png"
+  },
+  "model": null
+ },
+ {
+  "id": "70091",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "footprint",
+  "gameId": 70091,
+  "rarity": 5,
+  "name": {
+   "FR": "Empreintes envoûtantes – Menthe",
+   "EN": "Wicked Wanderings: Mint",
+   "JP": "魔女の足跡・ミント",
+   "KR": "사악한 발자취·민트",
+   "TC": "邪魅足跡·薄荷",
+   "DE": "Wicked Wanderings: Mint",
+   "ES": "Wicked Wanderings: Mint"
+  },
+  "description": {
+   "FR": "Chaque nouveau plan machiavélique se dessine pas à pas.",
+   "EN": "Every wicked scheme takes shape one step at a time.",
+   "JP": "新たな悪だくみは、一歩ずつ考えていくもの。",
+   "KR": "사악한 계획도 한 걸음 한 걸음 만들어 가는 거야.",
+   "TC": "新的邪惡計劃，總是一步一步想出來的。",
+   "DE": "Every wicked scheme takes shape one step at a time.",
+   "ES": "Every wicked scheme takes shape one step at a time."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Wicked Wanderings",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx57_04.png"
+  },
+  "model": null
+ },
+ {
   "id": "80001",
   "kind": "effect",
   "category": "effects",
@@ -47044,6 +50854,258 @@
   "banners": [],
   "visuals": {
    "icon": "/assets/cosmetics/effect/T_Fashion_Fx47_01.png"
+  },
+  "model": null
+ },
+ {
+  "id": "80074",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "aura",
+  "gameId": 80074,
+  "rarity": 5,
+  "name": {
+   "FR": "Complices maléfiques – Blanc sakura",
+   "EN": "Purrfect Accomplice: White Sakura",
+   "JP": "ワル仲間・チェリーホワイト",
+   "KR": "악동 단짝·벚꽃",
+   "TC": "邪惡同夥·白櫻",
+   "DE": "Purrfect Accomplice: White Sakura",
+   "ES": "Purrfect Accomplice: White Sakura"
+  },
+  "description": {
+   "FR": "Passe un pacte avec moi, miaou !",
+   "EN": "Make a pact with me, meow.",
+   "JP": "ボクと契約するにゃ。",
+   "KR": "이 몸과 계약을 맺는 거냥.",
+   "TC": "與本喵簽訂契約吧喵。",
+   "DE": "Make a pact with me, meow.",
+   "ES": "Make a pact with me, meow."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Purrfect Accomplice",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx56_01.png"
+  },
+  "model": null
+ },
+ {
+  "id": "80075",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "aura",
+  "gameId": 80075,
+  "rarity": 5,
+  "name": {
+   "FR": "Complices maléfiques – Doré",
+   "EN": "Purrfect Accomplice: Gilt",
+   "JP": "ワル仲間・マリーゴールド",
+   "KR": "악동 단짝·골드",
+   "TC": "邪惡同夥·鎏金",
+   "DE": "Purrfect Accomplice: Gilt",
+   "ES": "Purrfect Accomplice: Gilt"
+  },
+  "description": {
+   "FR": "Passe un pacte avec moi, miaou !",
+   "EN": "Make a pact with me, meow.",
+   "JP": "ボクと契約するにゃ。",
+   "KR": "이 몸과 계약을 맺는 거냥.",
+   "TC": "與本喵簽訂契約吧喵。",
+   "DE": "Make a pact with me, meow.",
+   "ES": "Make a pact with me, meow."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Purrfect Accomplice",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx56_02.png"
+  },
+  "model": null
+ },
+ {
+  "id": "80076",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "aura",
+  "gameId": 80076,
+  "rarity": 5,
+  "name": {
+   "FR": "Complices maléfiques – Bleu indigo",
+   "EN": "Purrfect Accomplice: Azure",
+   "JP": "ワル仲間・インディゴ",
+   "KR": "악동 단짝·다크 블루",
+   "TC": "邪惡同夥·黛藍",
+   "DE": "Purrfect Accomplice: Azure",
+   "ES": "Purrfect Accomplice: Azure"
+  },
+  "description": {
+   "FR": "Passe un pacte avec moi, miaou !",
+   "EN": "Make a pact with me, meow.",
+   "JP": "ボクと契約するにゃ。",
+   "KR": "이 몸과 계약을 맺는 거냥.",
+   "TC": "與本喵簽訂契約吧喵。",
+   "DE": "Make a pact with me, meow.",
+   "ES": "Make a pact with me, meow."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Purrfect Accomplice",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx56_03.png"
+  },
+  "model": null
+ },
+ {
+  "id": "80077",
+  "kind": "effect",
+  "category": "effects",
+  "subcategory": "aura",
+  "gameId": 80077,
+  "rarity": 5,
+  "name": {
+   "FR": "Complices maléfiques – Menthe",
+   "EN": "Purrfect Accomplice: Mint",
+   "JP": "ワル仲間・ミント",
+   "KR": "악동 단짝·민트",
+   "TC": "邪惡同夥·薄荷",
+   "DE": "Purrfect Accomplice: Mint",
+   "ES": "Purrfect Accomplice: Mint"
+  },
+  "description": {
+   "FR": "Passe un pacte avec moi, miaou !",
+   "EN": "Make a pact with me, meow.",
+   "JP": "ボクと契約するにゃ。",
+   "KR": "이 몸과 계약을 맺는 거냥.",
+   "TC": "與本喵簽訂契約吧喵。",
+   "DE": "Make a pact with me, meow.",
+   "ES": "Make a pact with me, meow."
+  },
+  "obtain": {
+   "methods": [
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible via l’échange de Prismes",
+    "EN": "Available through Prism Exchange",
+    "DE": "Über Prismatausch erhältlich",
+    "ES": "Disponible mediante Prisma",
+    "JP": "プリズムの交換で獲得",
+    "KR": "프리즘 교환으로 획득",
+    "TC": "通過稜鏡兌換獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 6,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": {
+   "group": "name|Purrfect Accomplice",
+   "index": 1
+  },
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/effect/T_Fashion_Fx56_04.png"
   },
   "model": null
  },
@@ -50291,7 +54353,10 @@
     "end": "2026-04-06T09:00:00.000Z"
    }
   ],
-  "duplicateRefund": null,
+  "duplicateRefund": {
+   "currencyId": 110,
+   "amount": 43
+  },
   "hiddenUntilOwned": false,
   "releaseVersion": null,
   "variant": null,
@@ -50895,6 +54960,133 @@
   "model": {
    "paths": [
     "/Game/Asset/Char/Player/Common/Weapon/Pistol/Pistol_Maobing/Mesh/Pistol_Maobing_SM"
+   ]
+  }
+ },
+ {
+  "id": "3011102",
+  "kind": "weaponSkin",
+  "category": "weapon-skins",
+  "subcategory": "pistol",
+  "gameId": 3011102,
+  "rarity": 5,
+  "name": {
+   "FR": "Chant du Firmament – Pistolet",
+   "EN": "Verdant Finale – Pistol",
+   "ES": "Final verde: Pistola",
+   "JP": "青空の龍吟・ピストル",
+   "KR": "푸른 하늘의 노래·권총",
+   "TC": "碧霄吟·手槍",
+   "DE": "Verdant Finale – Pistol"
+  },
+  "description": {
+   "FR": "Indemne de la poussière du monde, elle fend les flots d’azur sans jamais faiblir.",
+   "EN": "Above the din, beyond the froth — a solitary cruise on an endless emerald.",
+   "ES": "Ajena al bullicio, rompe las olas color esmeralda",
+   "JP": "俗世の喧騒に染まらず、碧い波を切り裂いて進む。",
+   "KR": "때묻지 않은 짙푸른 물결 너머 그곳.",
+   "TC": "塵囂無染，碧波破浪。",
+   "DE": "Above the din, beyond the froth — a solitary cruise on an endless emerald."
+  },
+  "obtain": {
+   "methods": [
+    "shop"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": null,
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/weaponSkin/T_Head_Pistol_Bixiao.png",
+   "portrait": "/assets/cosmetics/portrait/T_Gacha_Pistol_Bixiao.webp",
+   "bust": "/assets/cosmetics/bust/T_Bust_Pistol_Bixiao.webp"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Weapon/Pistol/Pistol_Bixiao/Mesh/Pistol_Bixiao_SM"
+   ]
+  }
+ },
+ {
+  "id": "3011104",
+  "kind": "weaponSkin",
+  "category": "weapon-skins",
+  "subcategory": "pistol",
+  "gameId": 3011104,
+  "rarity": 5,
+  "name": {
+   "FR": "Dracumiaou",
+   "EN": "Count Dracupurr",
+   "JP": "ドラキュニャン",
+   "KR": "드라큘냥",
+   "TC": "德古喵",
+   "DE": "Count Dracupurr",
+   "ES": "Count Dracupurr"
+  },
+  "description": {
+   "FR": "Miaou... Boum !",
+   "EN": "Meeeow—Boom!",
+   "JP": "ニャー――ドカン！",
+   "KR": "냐옹——쾅!",
+   "TC": "喵嗚——砰！",
+   "DE": "Meeeow—Boom!",
+   "ES": "Meeeow—Boom!"
+  },
+  "obtain": {
+   "methods": [
+    "shop",
+    "prismExchange"
+   ],
+   "label": {
+    "FR": "Disponible dans la boutique",
+    "EN": "Available at Shop",
+    "DE": "Im Shop erhältlich",
+    "ES": "Disponible en la Tienda",
+    "JP": "ショップで獲得",
+    "KR": "상점을 통해 획득",
+    "TC": "通過商店獲得"
+   }
+  },
+  "shop": [
+   {
+    "price": 18,
+    "currencyId": 111,
+    "limit": 1,
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
+   }
+  ],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": null,
+  "characters": [],
+  "series": null,
+  "banners": [
+   9010
+  ],
+  "visuals": {
+   "icon": "/assets/cosmetics/weaponSkin/T_Head_Pistol_Degu.png",
+   "portrait": "/assets/cosmetics/portrait/T_Gacha_Pistol_Degu.webp",
+   "bust": "/assets/cosmetics/bust/T_Bust_Pistol_Degu.webp"
+  },
+  "model": {
+   "paths": [
+    "/Game/Asset/Char/Player/Common/Weapon/Pistol/Pistol_Degu/Mesh/Pistol_Degu_SM"
    ]
   }
  },
@@ -57480,8 +61672,8 @@
     "price": 6,
     "currencyId": 111,
     "limit": 1,
-    "start": "2026-06-01T02:00:00.000Z",
-    "end": "2026-08-02T21:00:00.000Z"
+    "start": "2026-11-30T02:00:00.000Z",
+    "end": "2027-01-17T21:00:00.000Z"
    }
   ],
   "duplicateRefund": {
@@ -60286,6 +64478,48 @@
   "model": null
  },
  {
+  "id": "41027",
+  "kind": "gesture",
+  "category": "gestures",
+  "subcategory": null,
+  "gameId": 41027,
+  "rarity": 5,
+  "name": {
+   "FR": "Acclamer",
+   "EN": "Cheer",
+   "DE": "Jubeln",
+   "ES": "Aplaudir",
+   "JP": "喝采",
+   "KR": "환호",
+   "TC": "喝彩"
+  },
+  "description": {
+   "FR": "Un geste du quotidien servant à acclamer.",
+   "EN": "An everyday gesture — cheer for them!",
+   "DE": "Eine alltägliche Geste, zum Jubeln.",
+   "ES": "Movimientos corporales comunes de la vida diaria que se utilizan para celebrar.",
+   "JP": "日常でよく使われる身振り動作。これは喝采を表す身振り。",
+   "KR": "일상에서 흔히 사용하는 제스처로, 이곳에서는 환호하는 동작으로 사용된다.",
+   "TC": "生活中常用的肢體動作，此為展示喝彩。"
+  },
+  "obtain": {
+   "methods": [],
+   "label": null
+  },
+  "shop": [],
+  "duplicateRefund": null,
+  "hiddenUntilOwned": false,
+  "releaseVersion": null,
+  "variant": null,
+  "characters": [],
+  "series": null,
+  "banners": [],
+  "visuals": {
+   "icon": "/assets/cosmetics/gesture/T_Resource_Gesture_WellDone.png"
+  },
+  "model": null
+ },
+ {
   "id": "41031",
   "kind": "gesture",
   "category": "gestures",
@@ -60920,48 +65154,6 @@
   "banners": [],
   "visuals": {
    "icon": "/assets/cosmetics/gesture/T_Resource_Gesture_NoNoNo.png"
-  },
-  "model": null
- },
- {
-  "id": "41027",
-  "kind": "gesture",
-  "category": "gestures",
-  "subcategory": null,
-  "gameId": 41027,
-  "rarity": 4,
-  "name": {
-   "FR": "Acclamer",
-   "EN": "Cheer",
-   "DE": "Jubeln",
-   "ES": "Aplaudir",
-   "JP": "喝采",
-   "KR": "환호",
-   "TC": "喝彩"
-  },
-  "description": {
-   "FR": "Un geste du quotidien servant à acclamer.",
-   "EN": "An everyday gesture — cheer for them!",
-   "DE": "Eine alltägliche Geste, zum Jubeln.",
-   "ES": "Movimientos corporales comunes de la vida diaria que se utilizan para celebrar.",
-   "JP": "日常でよく使われる身振り動作。これは喝采を表す身振り。",
-   "KR": "일상에서 흔히 사용하는 제스처로, 이곳에서는 환호하는 동작으로 사용된다.",
-   "TC": "生活中常用的肢體動作，此為展示喝彩。"
-  },
-  "obtain": {
-   "methods": [],
-   "label": null
-  },
-  "shop": [],
-  "duplicateRefund": null,
-  "hiddenUntilOwned": false,
-  "releaseVersion": null,
-  "variant": null,
-  "characters": [],
-  "series": null,
-  "banners": [],
-  "visuals": {
-   "icon": "/assets/cosmetics/gesture/T_Resource_Gesture_WellDone.png"
   },
   "model": null
  },

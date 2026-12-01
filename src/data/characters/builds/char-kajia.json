@@ -1,0 +1,362 @@
+[
+  {
+    "characterId": "char-kajia",
+    "buildName": {
+      "FR": "DPS Compétence Pyro",
+      "EN": "Pyro Skill DPS"
+    },
+    "weapons": {
+      "melee": [
+        {
+          "itemId": "weapons-10199",
+          "rank": "best",
+          "note": {
+            "FR": "Le [Mode tir rapide] de ses Tourelles félines donne de la Vitesse de compétence à Katya et à ses alliés, ce qui ouvre les bonus de Dégâts de compétence et de Pénétration d'Énigme insoluble. C'est une épée, hors de ses prédilections : ses Potentiels ne s'activent qu'une fois l'épée débloquée en maîtrise supplémentaire.",
+            "EN": "Her Kitty Cannons' Rapid Fire Mode gives the whole team Skill Speed, which unlocks Endless Enigma's Skill DMG and PEN bonuses. It is a Sword, outside her proficiencies: its Potentials only activate once Sword is unlocked as her additional proficiency."
+          }
+        },
+        {
+          "itemId": "weapons-10206",
+          "rank": "alternative",
+          "note": {
+            "FR": "Puissance de compétence +48 %. Correcte en attendant, mais sans les bonus d'Énigme insoluble ses dégâts restent nettement plus bas.",
+            "EN": "Skill Intensity +48%. Fine in the meantime, but without Endless Enigma's bonuses her damage stays much lower."
+          }
+        }
+      ],
+      "ranged": [
+        {
+          "itemId": "weapons-20105",
+          "rank": "best",
+          "withWedges": true,
+          "note": {
+            "FR": "Arme signature : Tir multiple +75 %. Tirée par un personnage Pyro, elle peut lâcher un projectile de plus selon sa Chance de déclenchement, et quand des Dégâts de compétence déclenchent un Effet supplémentaire, toute l'équipe gagne un cumul de Tir multiple. Son intron II augmente ses Dégâts de compétence selon son Tir multiple.",
+            "EN": "Signature weapon: Multishot +75%. Fired by a Pyro character, it can shoot an extra bullet based on its Weapon Trigger Probability, and when Skill DMG triggers a bonus effect, the whole team gains a Multishot stack. Her Intron II raises her Skill DMG based on her Multishot."
+          }
+        },
+        {
+          "itemId": "weapons-20512",
+          "rank": "alternative",
+          "note": {
+            "FR": "Tir multiple +75 % et Dégâts de compétence quand un personnage Pyro en inflige. Mieux vaut la laisser à Camilla si elle est dans l'équipe.",
+            "EN": "Multishot +75% and Skill DMG whenever a Pyro character deals it. Better left to Camilla if she is on the team."
+          }
+        }
+      ]
+    },
+    "demonWedges": {
+      "slots": [
+        {
+          "position": 1,
+          "itemId": "mods-56134",
+          "track": 2
+        },
+        {
+          "position": 2,
+          "itemId": "mods-51317",
+          "track": null
+        },
+        {
+          "position": 3,
+          "itemId": "mods-51932",
+          "track": 4
+        },
+        {
+          "position": 4,
+          "itemId": "mods-51333",
+          "track": 3
+        },
+        {
+          "position": 5,
+          "itemId": "mods-51431",
+          "track": 1
+        },
+        {
+          "position": 6,
+          "itemId": "mods-51737",
+          "track": 4
+        },
+        {
+          "position": 7,
+          "itemId": "mods-51737",
+          "track": 4
+        },
+        {
+          "position": 8,
+          "itemId": "mods-51737",
+          "track": 4
+        }
+      ],
+      "centerItemId": "mods-51736",
+      "affinity": {
+        "FR": "Raffinement de Quetzalcoatl",
+        "EN": "Feathered Serpent's Refinement"
+      },
+      "note": {
+        "FR": "Puissance de compétence et Vigueur pour les tirs des Tourelles félines. Surabondance · Adresse donne à ses Dégâts de compétence une chance de déclencher un Effet supplémentaire élémentaire, et son passif Ça chauffe ! en ajoute selon la Chance de déclenchement de l'arme à distance ; chaque Effet supplémentaire donne aussi un cumul de Tir multiple avec Rhapsodie d’un génie. Les trois Décision du Pactisant, seule famille qui accepte les doublons, et Désordre infernal font les quatre pièces alignées que demande le centre. Sept Track-Shift Modules, aucun sur la case 2.",
+        "EN": "Skill Intensity and Morale for the Kitty Cannons' shots. Overflow · Finesse gives her Skill DMG a chance to trigger an elemental bonus effect, and her It's on Fire! passive adds more based on her ranged weapon's Trigger Probability; with The Genius's Rhapsody, every bonus effect also grants a Multishot stack. The three Covenanter's Volition, the only family that accepts duplicates, and Inferno Disruption are the four aligned pieces the core needs. Seven Track-Shift Modules, none on slot 2."
+      }
+    },
+    "statsPriority": [
+      "SkillIntensity",
+      "Morale",
+      "SkillEfficiency"
+    ],
+    "team": [
+      {
+        "characterId": "char-kami",
+        "role": "Support",
+        "note": {
+          "FR": "La meilleure partenaire : bonus de dégâts Pyro, Lucidité rendue, dont les Tourelles félines consomment sans arrêt, et de gros dégâts en second DPS.",
+          "EN": "Her best partner: Pyro DMG buffs, Sanity recovery, which the Kitty Cannons drain nonstop, and strong damage as a sub-DPS."
+        }
+      },
+      {
+        "characterId": "char-feina",
+        "role": "Support",
+        "note": {
+          "FR": "Katya déclenche beaucoup d'Effets supplémentaires avec Surabondance et la Chance de déclenchement de son arme : Fina renforce justement ces dégâts.",
+          "EN": "Katya triggers plenty of bonus effects through Overflow and her weapon's Trigger Probability, and Fina empowers exactly that damage."
+        }
+      }
+    ],
+    "genimon": [
+      {
+        "itemId": "genimon-4231",
+        "rank": "best",
+        "traits": [
+          "UI_PetEntry_Title19",
+          "UI_PetEntry_Title23",
+          "UI_PetEntry_Title22"
+        ]
+      },
+      {
+        "itemId": "genimon-4031",
+        "rank": "alternative",
+        "traits": [
+          "UI_PetEntry_Title19",
+          "UI_PetEntry_Title23",
+          "UI_PetEntry_Title22"
+        ]
+      },
+      {
+        "itemId": "genimon-4131",
+        "rank": "alternative",
+        "traits": [
+          "UI_PetEntry_Title19",
+          "UI_PetEntry_Title23",
+          "UI_PetEntry_Title22"
+        ]
+      }
+    ],
+    "skillPriority": [
+      {
+        "skillName": {
+          "FR": "Tourelles félines, à l’attaque !",
+          "EN": "Ready, Aim, Meow!"
+        },
+        "priority": 5,
+        "note": {
+          "FR": "Ses dégâts et ses bonus d'équipe viennent des Tourelles félines : à monter en premier, en DPS comme en soutien. Du niveau 1 au niveau 20, le [Mode tir rapide] passe de 205,7 % à 1 074 % de dégâts et son bonus de Vitesse de compétence de 20,6 % à 108 %.",
+          "EN": "Her damage and team buffs come from the Kitty Cannons: level it first, as DPS or support. From level 1 to 20, [Rapid Fire Mode] goes from 205.7% to 1074% DMG and its Skill Speed bonus from 20.6% to 108%."
+        }
+      },
+      {
+        "skillName": {
+          "FR": "Marque palpitante !",
+          "EN": "Love at First Mark!"
+        },
+        "priority": 4,
+        "note": {
+          "FR": "La Marque de cendres explose quand un allié inflige des dégâts Pyro à la cible : utile avec Camilla ou un DPS Pyro, presque inutile sans autre personnage Pyro.",
+          "EN": "Ashen Mark goes off when an ally deals Pyro DMG to the target: useful with Camilla or a Pyro DPS, close to useless with no other Pyro character."
+        }
+      },
+      {
+        "skillName": {
+          "FR": "Surprise du jour !",
+          "EN": "Today's Surprise!"
+        },
+        "priority": 3,
+        "note": {
+          "FR": "Peu de dégâts. Elle sert surtout à replacer les Tourelles félines quand elles sont à plus de 20 mètres.",
+          "EN": "Little damage. Mostly used to bring the Kitty Cannons back when they are more than 20 metres away."
+        }
+      }
+    ],
+    "notes": {
+      "FR": "Katya invoque trois Tourelles félines qui consomment de la Lucidité et de l'Inspiration destructrice tant qu'elles tirent. Un appui bref sur l'Ultime change leur mode : [Mode tir rapide] (Vitesse de compétence), [Mode perforant] (Vitesse d'attaque) ou [Mode bombardement] (Dégâts Pyro). En DPS, rester en [Mode tir rapide] : les petits projectiles posent la Marque de cendres, et la Vitesse de compétence ouvre les bonus d'Énigme insoluble.",
+      "EN": "Katya summons three Kitty Cannons that drain Sanity and Destructive Inspiration while they fire. A short press on her Ultimate switches their mode: [Rapid Fire Mode] (Skill Speed), [Piercing Mode] (ATK Speed) or [Bombardment Mode] (Pyro DMG). As a DPS, stay in [Rapid Fire Mode]: the small projectiles apply Ashen Mark, and the Skill Speed unlocks Endless Enigma's bonuses."
+    }
+  },
+  {
+    "characterId": "char-kajia",
+    "buildName": {
+      "FR": "Soutien Pyro",
+      "EN": "Pyro Support"
+    },
+    "weapons": {
+      "melee": [
+        {
+          "itemId": "weapons-10206",
+          "rank": "best",
+          "note": {
+            "FR": "Puissance de compétence +48 %, pour renforcer ses Tourelles félines sans réserver Énigme insoluble au soutien.",
+            "EN": "Skill Intensity +48%, to strengthen her Kitty Cannons without spending Endless Enigma on a support."
+          }
+        }
+      ],
+      "ranged": [
+        {
+          "itemId": "weapons-20105",
+          "rank": "best",
+          "withWedges": true,
+          "note": {
+            "FR": "Chaque Effet supplémentaire déclenché par ses Dégâts de compétence donne un cumul de Tir multiple à toute l'équipe.",
+            "EN": "Every bonus effect her Skill DMG triggers gives the whole team a Multishot stack."
+          }
+        }
+      ]
+    },
+    "demonWedges": {
+      "slots": [
+        {
+          "position": 1,
+          "itemId": "mods-56134",
+          "track": 2
+        },
+        {
+          "position": 2,
+          "itemId": "mods-51317",
+          "track": null
+        },
+        {
+          "position": 3,
+          "itemId": "mods-51932",
+          "track": 4
+        },
+        {
+          "position": 4,
+          "itemId": "mods-51333",
+          "track": 3
+        },
+        {
+          "position": 5,
+          "itemId": "mods-51435",
+          "track": 1
+        },
+        {
+          "position": 6,
+          "itemId": "mods-51737",
+          "track": 4
+        },
+        {
+          "position": 7,
+          "itemId": "mods-51737",
+          "track": 4
+        },
+        {
+          "position": 8,
+          "itemId": "mods-51737",
+          "track": 4
+        }
+      ],
+      "centerItemId": "mods-51736",
+      "affinity": {
+        "FR": "Raffinement de Quetzalcoatl",
+        "EN": "Feathered Serpent's Refinement"
+      },
+      "note": {
+        "FR": "Le même ensemble que le build DPS, sauf Apogée · Exaltation à la place d'Apogée · Vigueur : elle augmente les dégâts de Katya et de son coéquipier. Sept Track-Shift Modules, aucun sur la case 2.",
+        "EN": "The same set as the DPS build, except Prime · Uplift instead of Prime · Morale: it raises the damage dealt by Katya and her teammate. Seven Track-Shift Modules, none on slot 2."
+      }
+    },
+    "statsPriority": [
+      "SkillIntensity",
+      "Morale",
+      "SkillEfficiency"
+    ],
+    "team": [
+      {
+        "characterId": "char-falu",
+        "role": "DPS",
+        "note": {
+          "FR": "Katya pose beaucoup de Désordre Pyro et d'Effets supplémentaires, que Falsi exploite. En partenaire de combat, ses Tourelles restent par défaut en [Mode bombardement], qui augmente les Dégâts Pyro.",
+          "EN": "Katya applies plenty of Pyro Disruption and Bonus Effects for Falsi to cash in. As a Combat Partner, her Cannons default to Bombardment Mode, which raises Pyro DMG."
+        }
+      },
+      {
+        "characterId": "char-songlu",
+        "role": "Support",
+        "note": {
+          "FR": "Le second soutien de l'équipe de Falsi.",
+          "EN": "The second support of Falsi's team."
+        }
+      }
+    ],
+    "genimon": [
+      {
+        "itemId": "genimon-4231",
+        "rank": "best",
+        "traits": [
+          "UI_PetEntry_Title19",
+          "UI_PetEntry_Title23",
+          "UI_PetEntry_Title22"
+        ]
+      },
+      {
+        "itemId": "genimon-4031",
+        "rank": "alternative",
+        "traits": [
+          "UI_PetEntry_Title19",
+          "UI_PetEntry_Title23",
+          "UI_PetEntry_Title22"
+        ]
+      },
+      {
+        "itemId": "genimon-4131",
+        "rank": "alternative",
+        "traits": [
+          "UI_PetEntry_Title19",
+          "UI_PetEntry_Title23",
+          "UI_PetEntry_Title22"
+        ]
+      }
+    ],
+    "skillPriority": [
+      {
+        "skillName": {
+          "FR": "Tourelles félines, à l’attaque !",
+          "EN": "Ready, Aim, Meow!"
+        },
+        "priority": 5,
+        "note": {
+          "FR": "Le bonus de dégâts Pyro qu'elle donne à l'équipe vient de cette compétence.",
+          "EN": "The Pyro DMG buff she gives the team comes from this skill."
+        }
+      },
+      {
+        "skillName": {
+          "FR": "Marque palpitante !",
+          "EN": "Love at First Mark!"
+        },
+        "priority": 4,
+        "note": {
+          "FR": "Avec un DPS Pyro, chaque Marque de cendres déclenchée ajoute une frappe de Katya.",
+          "EN": "With a Pyro DPS, every Ashen Mark that goes off adds a hit from Katya."
+        }
+      },
+      {
+        "skillName": {
+          "FR": "Surprise du jour !",
+          "EN": "Today's Surprise!"
+        },
+        "priority": 3
+      }
+    ],
+    "notes": {
+      "FR": "À placer à côté d'un DPS Pyro. Son passif de partenaire de combat, Art prodigieux, augmente les Dégâts de compétence de toute l'équipe.",
+      "EN": "Pair her with a Pyro DPS. Her Combat Partner passive, Novelty, raises Skill DMG for the whole team."
+    }
+  }
+]

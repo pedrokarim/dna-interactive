@@ -51,6 +51,11 @@
       "source": "560808",
       "note": "Fiche du 12/11 : Morale I7 case 6 en Ardeur Decision, modules 1-6 (capture) ; Resolve I7 conforme."
     },
+    "char-kajia": {
+      "verifiedAt": "2026-12-01",
+      "source": "Game8 627407 (MAJ 01/12 03:54) + arme 638828",
+      "note": "créé à la sortie : DPS et soutien, pistes lues sur capture (7 et 6 modules), arme signature incluse"
+    },
     "char-kami": {
       "verifiedAt": "2026-11-23",
       "source": "570658",

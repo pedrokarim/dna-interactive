@@ -13068,6 +13068,486 @@
     }
   },
   {
+    "id": "resources-5001",
+    "categoryId": "resources",
+    "modId": 5001,
+    "archiveId": null,
+    "stats": {
+      "rarity": 3,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_5001",
+      "descriptionKey": "RESOURCE_DESC_5001",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_5001",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key01.T_Resource_Season_Key01",
+      "publicPath": "/assets/items/resources/T_Resource_Season_Key01.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Resource_Season_Key01",
+        "Resource_Season_Key01"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key01.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Basic Key",
+        "description": "Used to open Basic Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Basic Key",
+        "description": "Used to open Basic Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Basic Key",
+        "description": "Used to open Basic Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Clé standard",
+        "description": "Permet d’ouvrir les coffres standards de la Faille cauchemardesque",
+        "demonWedgeName": null,
+        "functionLabel": "Clé permettant d’ouvrir les coffres de la Faille cauchemardesque",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "通常の鍵",
+        "description": "悪夢の迷境の通常の宝箱を開ける際に使用できる",
+        "demonWedgeName": null,
+        "functionLabel": "悪夢の迷境の宝箱を開ける鍵",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "일반 열쇠",
+        "description": "악몽의 아공간 일반 보물 상자를 여는 데 사용할 수 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "악몽의 아공간 보물 상자를 여는 열쇠",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "普通鑰匙",
+        "description": "可用於開啟夢魘迷境的普通寶箱",
+        "demonWedgeName": null,
+        "functionLabel": "開啟夢魘迷境寶箱的鑰匙",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_5001",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_5001",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key01.T_Resource_Season_Key01",
+      "ItemArchiveType": 1,
+      "MaterialClassify": 3,
+      "Rarity": 3,
+      "ResourceId": 5001,
+      "ResourceName": "RESOURCE_NAME_5001",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Rare"
+    }
+  },
+  {
+    "id": "resources-5002",
+    "categoryId": "resources",
+    "modId": 5002,
+    "archiveId": null,
+    "stats": {
+      "rarity": 4,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_5002",
+      "descriptionKey": "RESOURCE_DESC_5002",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_5001",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key02.T_Resource_Season_Key02",
+      "publicPath": "/assets/items/resources/T_Resource_Season_Key02.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Resource_Season_Key02",
+        "Resource_Season_Key02"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key02.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Premium Key",
+        "description": "Used to open Premium Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Premium Key",
+        "description": "Used to open Premium Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Premium Key",
+        "description": "Used to open Premium Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Clé supérieure",
+        "description": "Permet d’ouvrir les coffres supérieurs de la Faille cauchemardesque",
+        "demonWedgeName": null,
+        "functionLabel": "Clé permettant d’ouvrir les coffres de la Faille cauchemardesque",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "上質な鍵",
+        "description": "悪夢の迷境の上質な宝箱を開ける際に使用できる",
+        "demonWedgeName": null,
+        "functionLabel": "悪夢の迷境の宝箱を開ける鍵",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "고급 열쇠",
+        "description": "악몽의 아공간 고급 보물 상자를 여는 데 사용할 수 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "악몽의 아공간 보물 상자를 여는 열쇠",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "優質鑰匙",
+        "description": "可用於開啟夢魘迷境的優質寶箱",
+        "demonWedgeName": null,
+        "functionLabel": "開啟夢魘迷境寶箱的鑰匙",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_5002",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_5001",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key02.T_Resource_Season_Key02",
+      "ItemArchiveType": 1,
+      "MaterialClassify": 3,
+      "Rarity": 4,
+      "ResourceId": 5002,
+      "ResourceName": "RESOURCE_NAME_5002",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Rare"
+    }
+  },
+  {
+    "id": "resources-5003",
+    "categoryId": "resources",
+    "modId": 5003,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_5003",
+      "descriptionKey": "RESOURCE_DESC_5003",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_5001",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key03.T_Resource_Season_Key03",
+      "publicPath": "/assets/items/resources/T_Resource_Season_Key03.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Resource_Season_Key03",
+        "Resource_Season_Key03"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key03.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Deluxe Key",
+        "description": "Used to open Deluxe Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Deluxe Key",
+        "description": "Used to open Deluxe Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Deluxe Key",
+        "description": "Used to open Deluxe Chests in the Nocturnal Labyrinth",
+        "demonWedgeName": null,
+        "functionLabel": "A key for opening chests in the Nocturnal Labyrinth",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Clé de prestige",
+        "description": "Permet d’ouvrir les coffres de prestige de la Faille cauchemardesque",
+        "demonWedgeName": null,
+        "functionLabel": "Clé permettant d’ouvrir les coffres de la Faille cauchemardesque",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "豪華な鍵",
+        "description": "悪夢の迷境の豪華な宝箱を開ける際に使用できる",
+        "demonWedgeName": null,
+        "functionLabel": "悪夢の迷境の宝箱を開ける鍵",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "프리미엄 열쇠",
+        "description": "악몽의 아공간 프리미엄 보물 상자를 여는 데 사용할 수 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "악몽의 아공간 보물 상자를 여는 열쇠",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "豪華鑰匙",
+        "description": "可用於開啟夢魘迷境的豪華寶箱",
+        "demonWedgeName": null,
+        "functionLabel": "開啟夢魘迷境寶箱的鑰匙",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_5003",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_5001",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Season_Key03.T_Resource_Season_Key03",
+      "ItemArchiveType": 1,
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 5003,
+      "ResourceName": "RESOURCE_NAME_5003",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Rare"
+    }
+  },
+  {
     "id": "resources-10001",
     "categoryId": "resources",
     "modId": 10001,
@@ -39399,15 +39879,15 @@
       }
     },
     "icon": {
-      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
-      "publicPath": "/assets/items/resources/T_Range_Weapon_Part02.png",
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part03.T_Melee_Weapon_Part03",
+      "publicPath": "/assets/items/resources/T_Melee_Weapon_Part03.png",
       "placeholderPath": null,
       "candidates": [
-        "T_Range_Weapon_Part02",
-        "Range_Weapon_Part02"
+        "T_Melee_Weapon_Part03",
+        "Melee_Weapon_Part03"
       ],
       "allMatches": [
-        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.png"
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part03.png"
       ]
     },
     "scaling": {
@@ -39501,8 +39981,8 @@
       "ExcludeCollect": true,
       "ExcludeCollectServer": true,
       "FunctionDes": "RESOURCE_FUNCTION_FORGING",
-      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
-      "IpDes": "RESOURCE_TEXT_qiangji",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part03.T_Melee_Weapon_Part03",
+      "IpDes": "RESOURCE_TEXT_gongxian",
       "MaterialClassify": 3,
       "Rarity": 5,
       "ResourceId": 12103,
@@ -39562,15 +40042,15 @@
       }
     },
     "icon": {
-      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
-      "publicPath": "/assets/items/resources/T_Range_Weapon_Part03.png",
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.T_Melee_Weapon_Part01",
+      "publicPath": "/assets/items/resources/T_Melee_Weapon_Part01.png",
       "placeholderPath": null,
       "candidates": [
-        "T_Range_Weapon_Part03",
-        "Range_Weapon_Part03"
+        "T_Melee_Weapon_Part01",
+        "Melee_Weapon_Part01"
       ],
       "allMatches": [
-        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.png"
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.png"
       ]
     },
     "scaling": {
@@ -39664,8 +40144,8 @@
       "ExcludeCollect": true,
       "ExcludeCollectServer": true,
       "FunctionDes": "RESOURCE_FUNCTION_FORGING",
-      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
-      "IpDes": "RESOURCE_TEXT_qiangshen",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.T_Melee_Weapon_Part01",
+      "IpDes": "RESOURCE_TEXT_gongbi",
       "MaterialClassify": 3,
       "Rarity": 5,
       "ResourceId": 12104,
@@ -39725,15 +40205,15 @@
       }
     },
     "icon": {
-      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
-      "publicPath": "/assets/items/resources/T_Range_Weapon_Part01.png",
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.T_Melee_Weapon_Part01",
+      "publicPath": "/assets/items/resources/T_Melee_Weapon_Part01.png",
       "placeholderPath": null,
       "candidates": [
-        "T_Range_Weapon_Part01",
-        "Range_Weapon_Part01"
+        "T_Melee_Weapon_Part01",
+        "Melee_Weapon_Part01"
       ],
       "allMatches": [
-        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.png"
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.png"
       ]
     },
     "scaling": {
@@ -39827,8 +40307,8 @@
       "ExcludeCollect": true,
       "ExcludeCollectServer": true,
       "FunctionDes": "RESOURCE_FUNCTION_FORGING",
-      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
-      "IpDes": "RESOURCE_TEXT_qiangguan",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.T_Melee_Weapon_Part01",
+      "IpDes": "RESOURCE_TEXT_gongbi",
       "MaterialClassify": 3,
       "Rarity": 5,
       "ResourceId": 12105,
@@ -52066,6 +52546,984 @@
     }
   },
   {
+    "id": "resources-12181",
+    "categoryId": "resources",
+    "modId": 12181,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": 2500,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_12181",
+      "descriptionKey": "RESOURCE_DESC_12181",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_FORGING",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
+      "publicPath": "/assets/items/resources/T_Range_Weapon_Part02.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Range_Weapon_Part02",
+        "Range_Weapon_Part02"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Genius's Rhapsody: Bolt",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+        "demonWedgeName": null,
+        "functionLabel": "Waffenkomponente, zum Schmieden von Waffen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "The Genius's Rhapsody: Bolt",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+        "demonWedgeName": null,
+        "functionLabel": "Weapon component, used for forging weapons",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "The Genius's Rhapsody: Bolt",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+        "demonWedgeName": null,
+        "functionLabel": "Componente de arma, se puede usar para forjar armas",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Rhapsodie d’un génie : Verrou",
+        "description": "Assemblé selon les plans de la Rhapsodie d’un génie, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme l’éclair d’une idée de génie devenue irrévocable.",
+        "demonWedgeName": null,
+        "functionLabel": "Composant d’arme — utilisé pour la forge",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "天才の狂想の銃把",
+        "description": "設計図に基づき製造された「天才の狂想」のパーツ。引き金を引けばもう後戻りはできない。――決意を下す瞬間のように。",
+        "demonWedgeName": null,
+        "functionLabel": "武器製造用素材",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "천재의 광상곡 방아쇠",
+        "description": "도면대로 정확히 제작한 천재의 광상곡 부품. 일단 방아쇠를 당기면, 마치 결심을 내린 그 순간처럼 탄환은 절대 뒤를 돌아보지 않는다.",
+        "demonWedgeName": null,
+        "functionLabel": "무기 부품, 무기 주조에 사용",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "天才的狂想的槍機",
+        "description": "嚴格按照圖紙打造的天才的狂想部件。一旦扣下扳機，子彈就不會回頭——就如同人下定決心的那一瞬。",
+        "demonWedgeName": null,
+        "functionLabel": "武器部件，可用於鑄造武器",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "AccessKey": "T.RT_24",
+      "DetailDes": "RESOURCE_DESC_12181",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_FORGING",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
+      "IpDes": "RESOURCE_TEXT_qiangji",
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 12181,
+      "ResourceName": "RESOURCE_NAME_12181",
+      "ResourceSType": "Material",
+      "ResourceToCoinType": 101,
+      "ResourceValue": 2500,
+      "Sound": "SOUND_ITEM_METAL",
+      "Type": "Rare"
+    }
+  },
+  {
+    "id": "resources-12182",
+    "categoryId": "resources",
+    "modId": 12182,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": 2500,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_12182",
+      "descriptionKey": "RESOURCE_DESC_12182",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_FORGING",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
+      "publicPath": "/assets/items/resources/T_Range_Weapon_Part03.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Range_Weapon_Part03",
+        "Range_Weapon_Part03"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Genius's Rhapsody: Frame",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+        "demonWedgeName": null,
+        "functionLabel": "Waffenkomponente, zum Schmieden von Waffen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "The Genius's Rhapsody: Frame",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+        "demonWedgeName": null,
+        "functionLabel": "Weapon component, used for forging weapons",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "The Genius's Rhapsody: Frame",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+        "demonWedgeName": null,
+        "functionLabel": "Componente de arma, se puede usar para forjar armas",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Rhapsodie d’un génie : Armature",
+        "description": "Forgée selon les plans de la Rhapsodie d’un génie, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — le génie consiste aussi à savoir improviser.",
+        "demonWedgeName": null,
+        "functionLabel": "Composant d’arme — utilisé pour la forge",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "天才の狂想の銃底",
+        "description": "設計図に基づき製造された「天才の狂想」のパーツ。鋼鉄製で非常に硬い。弾丸が空になっても鈍器や投げ道具として使用できる。",
+        "demonWedgeName": null,
+        "functionLabel": "武器製造用素材",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "천재의 광상곡 총신",
+        "description": "도면대로 정확히 제작한 천재의 광상곡 부품. 강철로 만들어 매우 단단하기 때문에 탄환이 부족할 때 둔기 또는 투척물로 사용할 수 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "무기 부품, 무기 주조에 사용",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "天才的狂想的槍身",
+        "description": "嚴格按照圖紙打造的天才的狂想部件。由鋼鐵打造，足夠堅硬。當子彈打空，也是一件趁手的鈍器或投擲物。",
+        "demonWedgeName": null,
+        "functionLabel": "武器部件，可用於鑄造武器",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "AccessKey": "T.RT_24",
+      "DetailDes": "RESOURCE_DESC_12182",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_FORGING",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
+      "IpDes": "RESOURCE_TEXT_qiangshen",
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 12182,
+      "ResourceName": "RESOURCE_NAME_12182",
+      "ResourceSType": "Material",
+      "ResourceToCoinType": 101,
+      "ResourceValue": 2500,
+      "Sound": "SOUND_ITEM_METAL",
+      "Type": "Rare"
+    }
+  },
+  {
+    "id": "resources-12183",
+    "categoryId": "resources",
+    "modId": 12183,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": 2500,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_12183",
+      "descriptionKey": "RESOURCE_DESC_12183",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_FORGING",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
+      "publicPath": "/assets/items/resources/T_Range_Weapon_Part01.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Range_Weapon_Part01",
+        "Range_Weapon_Part01"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Genius's Rhapsody: Barrel",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+        "demonWedgeName": null,
+        "functionLabel": "Waffenkomponente, zum Schmieden von Waffen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "The Genius's Rhapsody: Barrel",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+        "demonWedgeName": null,
+        "functionLabel": "Weapon component, used for forging weapons",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "The Genius's Rhapsody: Barrel",
+        "description": "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+        "demonWedgeName": null,
+        "functionLabel": "Componente de arma, se puede usar para forjar armas",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Rhapsodie d’un génie : Canon",
+        "description": "Conçu selon les plans de la Rhapsodie d’un génie, ce canon déverse les balles en rafale ; à chaque tir, le métal et le cœur du combattant s’échauffent à l’unisson, emportés par la même fièvre.",
+        "demonWedgeName": null,
+        "functionLabel": "Composant d’arme — utilisé pour la forge",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "天才の狂想の銃身",
+        "description": "設計図に基づき製造された「天才の狂想」のパーツ。弾丸が飛び出すとき、射撃手の心は銃身と同じくらい熱くなる。",
+        "demonWedgeName": null,
+        "functionLabel": "武器製造用素材",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "천재의 광상곡 총열",
+        "description": "도면대로 정확히 제작한 천재의 광상곡 부품. 탄환이 쏘아져 나갈 때면, 전사의 심장은 그 총열처럼 뜨거워진다.",
+        "demonWedgeName": null,
+        "functionLabel": "무기 부품, 무기 주조에 사용",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "天才的狂想的槍管",
+        "description": "嚴格按照圖紙打造的天才的狂想部件。子彈從這裡傾泄而出，每到此時，槍管與戰士的心同樣滾燙。",
+        "demonWedgeName": null,
+        "functionLabel": "武器部件，可用於鑄造武器",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "AccessKey": "T.RT_24",
+      "DetailDes": "RESOURCE_DESC_12183",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_FORGING",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
+      "IpDes": "RESOURCE_TEXT_qiangguan",
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 12183,
+      "ResourceName": "RESOURCE_NAME_12183",
+      "ResourceSType": "Material",
+      "ResourceToCoinType": 101,
+      "ResourceValue": 2500,
+      "Sound": "SOUND_ITEM_METAL",
+      "Type": "Rare"
+    }
+  },
+  {
+    "id": "resources-12184",
+    "categoryId": "resources",
+    "modId": 12184,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": 2500,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_12184",
+      "descriptionKey": "RESOURCE_DESC_12184",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_FORGING",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
+      "publicPath": "/assets/items/resources/T_Range_Weapon_Part02.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Range_Weapon_Part02",
+        "Range_Weapon_Part02"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Flame Within Iron: Bolt",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+        "demonWedgeName": null,
+        "functionLabel": "Waffenkomponente, zum Schmieden von Waffen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Flame Within Iron: Bolt",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+        "demonWedgeName": null,
+        "functionLabel": "Weapon component, used for forging weapons",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Flame Within Iron: Bolt",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+        "demonWedgeName": null,
+        "functionLabel": "Componente de arma, se puede usar para forjar armas",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Brasier d’acier : Verrou",
+        "description": "Assemblé selon les plans du Brasier d’acier, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme une résolution forgée au feu.",
+        "demonWedgeName": null,
+        "functionLabel": "Composant d’arme — utilisé pour la forge",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "鉄火砲の銃把",
+        "description": "設計図に基づき製造された「鉄火砲」のパーツ。引き金を引けばもう後戻りはできない。――決意を下す瞬間のように。",
+        "demonWedgeName": null,
+        "functionLabel": "武器製造用素材",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "용융된 강철 방아쇠",
+        "description": "도면대로 정확히 제작한 용융된 강철 부품. 일단 방아쇠를 당기면, 마치 결심을 내린 그 순간처럼 탄환은 절대 뒤를 돌아보지 않는다.",
+        "demonWedgeName": null,
+        "functionLabel": "무기 부품, 무기 주조에 사용",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "融火於鐵的槍機",
+        "description": "嚴格按照圖紙打造的融火於鐵部件。一旦扣下扳機，子彈就不會回頭——就如同人下定決心的那一瞬。",
+        "demonWedgeName": null,
+        "functionLabel": "武器部件，可用於鑄造武器",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "AccessKey": "T.RT_24",
+      "DetailDes": "RESOURCE_DESC_12184",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_FORGING",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
+      "IpDes": "RESOURCE_TEXT_qiangji",
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 12184,
+      "ResourceName": "RESOURCE_NAME_12184",
+      "ResourceSType": "Material",
+      "ResourceToCoinType": 101,
+      "ResourceValue": 2500,
+      "Sound": "SOUND_ITEM_METAL",
+      "Type": "Rare"
+    }
+  },
+  {
+    "id": "resources-12185",
+    "categoryId": "resources",
+    "modId": 12185,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": 2500,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_12185",
+      "descriptionKey": "RESOURCE_DESC_12185",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_FORGING",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
+      "publicPath": "/assets/items/resources/T_Range_Weapon_Part03.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Range_Weapon_Part03",
+        "Range_Weapon_Part03"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Flame Within Iron: Frame",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+        "demonWedgeName": null,
+        "functionLabel": "Waffenkomponente, zum Schmieden von Waffen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Flame Within Iron: Frame",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+        "demonWedgeName": null,
+        "functionLabel": "Weapon component, used for forging weapons",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Flame Within Iron: Frame",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+        "demonWedgeName": null,
+        "functionLabel": "Componente de arma, se puede usar para forjar armas",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Brasier d’acier : Armature",
+        "description": "Forgée selon les plans du Brasier d’acier, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — même sans balles, l’acier conserve tout son poids.",
+        "demonWedgeName": null,
+        "functionLabel": "Composant d’arme — utilisé pour la forge",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "鉄火砲の銃底",
+        "description": "設計図に基づき製造された「鉄火砲」のパーツ。鋼鉄製で非常に硬い。弾丸が空になっても鈍器や投げ道具として使用できる。",
+        "demonWedgeName": null,
+        "functionLabel": "武器製造用素材",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "용융된 강철 총신",
+        "description": "도면대로 정확히 제작한 용융된 강철 부품. 강철로 만들어 매우 단단하기 때문에 탄환이 부족할 때 둔기 또는 투척물로 사용할 수 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "무기 부품, 무기 주조에 사용",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "融火於鐵的槍身",
+        "description": "嚴格按照圖紙打造的融火於鐵部件。由鋼鐵打造，足夠堅硬。當子彈打空，也是一件趁手的鈍器或投擲物。",
+        "demonWedgeName": null,
+        "functionLabel": "武器部件，可用於鑄造武器",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "AccessKey": "T.RT_24",
+      "DetailDes": "RESOURCE_DESC_12185",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_FORGING",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
+      "IpDes": "RESOURCE_TEXT_qiangshen",
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 12185,
+      "ResourceName": "RESOURCE_NAME_12185",
+      "ResourceSType": "Material",
+      "ResourceToCoinType": 101,
+      "ResourceValue": 2500,
+      "Sound": "SOUND_ITEM_METAL",
+      "Type": "Rare"
+    }
+  },
+  {
+    "id": "resources-12186",
+    "categoryId": "resources",
+    "modId": 12186,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": 2500,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_12186",
+      "descriptionKey": "RESOURCE_DESC_12186",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_FORGING",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
+      "publicPath": "/assets/items/resources/T_Range_Weapon_Part01.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Range_Weapon_Part01",
+        "Range_Weapon_Part01"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Flame Within Iron: Barrel",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+        "demonWedgeName": null,
+        "functionLabel": "Waffenkomponente, zum Schmieden von Waffen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Flame Within Iron: Barrel",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+        "demonWedgeName": null,
+        "functionLabel": "Weapon component, used for forging weapons",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Flame Within Iron: Barrel",
+        "description": "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+        "demonWedgeName": null,
+        "functionLabel": "Componente de arma, se puede usar para forjar armas",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Brasier d’acier : Canon",
+        "description": "Conçu selon les plans du Brasier d’acier, ce canon déverse les balles dans une rafale brûlante — à chaque tir, le métal et le cœur du combattant s’embrasent d’un même feu.",
+        "demonWedgeName": null,
+        "functionLabel": "Composant d’arme — utilisé pour la forge",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "鉄火砲の銃身",
+        "description": "設計図に基づき製造された「鉄火砲」のパーツ。弾丸が飛び出すとき、射撃手の心は銃身と同じくらい熱くなる。",
+        "demonWedgeName": null,
+        "functionLabel": "武器製造用素材",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "용융된 강철 총열",
+        "description": "도면대로 정확히 제작한 용융된 강철 부품. 탄환이 쏘아져 나갈 때면, 전사의 심장은 그 총열처럼 뜨거워진다.",
+        "demonWedgeName": null,
+        "functionLabel": "무기 부품, 무기 주조에 사용",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "融火於鐵的槍管",
+        "description": "嚴格按照圖紙打造的融火於鐵部件。子彈從這裡傾泄而出，每到此時，槍管與戰士的心同樣滾燙。",
+        "demonWedgeName": null,
+        "functionLabel": "武器部件，可用於鑄造武器",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "AccessKey": "T.RT_24",
+      "DetailDes": "RESOURCE_DESC_12186",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_FORGING",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
+      "IpDes": "RESOURCE_TEXT_qiangguan",
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 12186,
+      "ResourceName": "RESOURCE_NAME_12186",
+      "ResourceSType": "Material",
+      "ResourceToCoinType": 101,
+      "ResourceValue": 2500,
+      "Sound": "SOUND_ITEM_METAL",
+      "Type": "Rare"
+    }
+  },
+  {
     "id": "resources-15001",
     "categoryId": "resources",
     "modId": 15001,
@@ -52839,7 +54297,7 @@
         "typeCompatibilityNames": []
       },
       "JP": {
-        "modName": "夜想・片手剣の原型",
+        "modName": "解なき謎の原型",
         "description": "伝説に語られるカラミティアームズの原型。その一つ。\n その結末は苦く、両刃の剣のように鋭い。\n 特殊な方法で入手でき、カラミティアームズの製錬に使用できる。",
         "demonWedgeName": null,
         "functionLabel": "カラミティアームズの製作と育成に使用",
@@ -53264,15 +54722,17 @@
       }
     },
     "icon": {
-      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
-      "publicPath": "/assets/items/resources/T_Range_Weapon_Part01.png",
+      "gamePath": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Weapon_Katana_Zaie.T_Weapon_Katana_Zaie'",
+      "publicPath": "/assets/items/resources/T_Weapon_Katana_Zaie.png",
       "placeholderPath": null,
       "candidates": [
-        "T_Range_Weapon_Part01",
-        "Range_Weapon_Part01"
+        "T_Weapon_Katana_Zaie",
+        "Weapon_Katana_Zaie",
+        "T_Weapon_Katana_Zaie'",
+        "Weapon_Katana_Zaie'"
       ],
       "allMatches": [
-        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.png"
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Weapon_Katana_Zaie.png"
       ]
     },
     "scaling": {
@@ -53290,7 +54750,7 @@
     },
     "translations": {
       "DE": {
-        "modName": "Prototype: Nocturne – Katana",
+        "modName": "Prototype: Unfathomed Zenith",
         "description": "RESOURCE_DESC_HYPERWEAPONPROTOTYPE",
         "demonWedgeName": null,
         "functionLabel": "Used to craft and upgrade Calamity Weapons",
@@ -53300,7 +54760,7 @@
         "typeCompatibilityNames": []
       },
       "EN": {
-        "modName": "Prototype: Nocturne – Katana",
+        "modName": "Prototype: Unfathomed Zenith",
         "description": "RESOURCE_DESC_HYPERWEAPONPROTOTYPE",
         "demonWedgeName": null,
         "functionLabel": "Used to craft and upgrade Calamity Weapons",
@@ -53320,7 +54780,7 @@
         "typeCompatibilityNames": []
       },
       "FR": {
-        "modName": "Prototype : Nocturne – Katana",
+        "modName": "Prototype : Ignorance des limites",
         "description": "L’un des prototypes légendaires à l’origine des Armes de calamité.\nSon destin fut amer comme l’absinthe, acéré comme une épée à double tranchant.\nObtenu par des moyens spéciaux. Peut servir à la fusion des Armes de calamité.",
         "demonWedgeName": null,
         "functionLabel": "Utilisé pour fabriquer et améliorer les Armes de calamité",
@@ -53330,7 +54790,7 @@
         "typeCompatibilityNames": []
       },
       "JP": {
-        "modName": "夜想・太刀の原型",
+        "modName": "限界無明の原型",
         "description": "伝説に語られるカラミティアームズの原型。その一つ。\n その結末は苦く、両刃の剣のように鋭い。\n 特殊な方法で入手でき、カラミティアームズの製錬に使用できる。",
         "demonWedgeName": null,
         "functionLabel": "カラミティアームズの製作と育成に使用",
@@ -53340,7 +54800,7 @@
         "typeCompatibilityNames": []
       },
       "KR": {
-        "modName": "밤의 적막·대도의 원형",
+        "modName": "미답의 경지의 원형",
         "description": "전설 속 재앙 무기의 원형 중 하나이다.\n그의 마지막은 쑥처럼 쓰고, 양날의 검처럼 날카로웠다.\n특수한 경로를 통해 획득하며, 재앙 무기 용해에 사용할 수 있다.",
         "demonWedgeName": null,
         "functionLabel": "재앙 무기의 제작과 육성에 사용",
@@ -53350,7 +54810,7 @@
         "typeCompatibilityNames": []
       },
       "TC": {
-        "modName": "夜寐·太刀的原型",
+        "modName": "限界無明的原型",
         "description": "傳說中災厄武器的原型，此為其中之一。\n他的結局苦如茵陳，利如兩刃的劍。\n透過特殊途徑獲取，可用於災厄武器熔煉。",
         "demonWedgeName": null,
         "functionLabel": "用於災厄武器的製作與養成",
@@ -53366,7 +54826,7 @@
       "ExcludeCollect": true,
       "ExcludeCollectServer": true,
       "FunctionDes": "RESOURCE_FUNCTION_HYPERWEAPON",
-      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
+      "Icon": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Weapon_Katana_Zaie.T_Weapon_Katana_Zaie'",
       "IpDes": "RESOURCE_TEXT_HYPERWEAPONPROTOTYPE",
       "MaterialClassify": 3,
       "Rarity": 5,
@@ -58311,7 +59771,7 @@
       }
     },
     "fields": {
-      "AccessKey": "T.RT_27",
+      "AccessKey": "{\n      \"Dungeon\",\n      \"Shop_Abyss\",\n      \"Shop_Main\",\n      \"Forging\",\n      \"ImpressionShop\"\n    }",
       "DetailDes": "RESOURCE_DESC_TICKET",
       "ExcludeCollect": true,
       "ExcludeCollectServer": true,
@@ -78061,7 +79521,7 @@
         "typeCompatibilityNames": []
       },
       "FR": {
-        "modName": "Coffret d’apparence (Sélection) – En fuite",
+        "modName": "Coffret de sélection d’apparence – En fuite",
         "description": "Permet de choisir une apparence parmi les personnages suivants : Berenica, Phantasio, Lisbell, Dame Nifle, Kezhou, Fina, Rebecca, Tabethe, Fushu, Lynn, Yale et Oliver, Vulcera, Margie, Rhythm, Zhiliu, Yuming, Randy, Sibylle, Truffle et Filbert, l’Étranger, Psyche ou Daphne.",
         "demonWedgeName": null,
         "functionLabel": "Permet d’obtenir une apparence de personnage.",
@@ -78224,7 +79684,7 @@
         "typeCompatibilityNames": []
       },
       "FR": {
-        "modName": "Coffret d’apparence (Sélection) – Hivernal",
+        "modName": "Coffret de sélection d’apparence – Hivernal",
         "description": "Permet de choisir une apparence parmi les personnages suivants : Berenica, Phantasio, Lisbell, Dame Nifle, Kezhou, Fina, Rebecca, Tabethe, Fushu, Lynn, Yale et Oliver, Vulcera, Margie, Rhythm, Zhiliu, Yuming, Randy, Sibylle, Truffle et Filbert, l’Étranger, Psyche ou Daphne.",
         "demonWedgeName": null,
         "functionLabel": "Permet d’obtenir une apparence de personnage.",
@@ -84279,7 +85739,7 @@
       },
       "KR": {
         "modName": "결정 선택 상자 Ⅰ",
-        "description": "사용 후 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+        "description": "사용 후 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
         "demonWedgeName": null,
         "functionLabel": "사용 시 목록에서 결정 하나를 선택할 수 있다.",
         "passiveEffectsDescription": null,
@@ -84768,7 +86228,7 @@
       },
       "KR": {
         "modName": "결정 선택 상자 Ⅱ",
-        "description": "사용 후 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+        "description": "사용 후 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
         "demonWedgeName": null,
         "functionLabel": "사용 시 목록에서 결정 하나를 선택할 수 있다.",
         "passiveEffectsDescription": null,
@@ -87051,7 +88511,7 @@
       },
       "KR": {
         "modName": "결정 선택 상자 Ⅲ",
-        "description": "사용 후 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+        "description": "사용 후 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
         "demonWedgeName": null,
         "functionLabel": "사용 시 목록에서 결정 하나를 선택할 수 있다.",
         "passiveEffectsDescription": null,
@@ -87540,7 +89000,7 @@
       },
       "KR": {
         "modName": "결정 선택 상자 Ⅳ",
-        "description": "사용 후 번개의 결정, 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있습니다.",
+        "description": "사용 후 번개의 결정, 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
         "demonWedgeName": null,
         "functionLabel": "사용 시 목록에서 결정 하나를 선택할 수 있다.",
         "passiveEffectsDescription": null,
@@ -87733,6 +89193,330 @@
       "Type": "Rare",
       "UseEffectType": "SelectGeneralSkin",
       "UseParam": 5011
+    }
+  },
+  {
+    "id": "resources-110078",
+    "categoryId": "resources",
+    "modId": 110078,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_110078",
+      "descriptionKey": "RESOURCE_DESC_GENERALSKIN_10",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_GENERALSKIN_1",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Christmas03.T_Pack_Christmas03'",
+      "publicPath": "/assets/items/resources/T_Pack_Christmas03.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Pack_Christmas03",
+        "Pack_Christmas03",
+        "T_Pack_Christmas03'",
+        "Pack_Christmas03'"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Christmas03.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Character Skin Selection – Starlit Ⅱ",
+        "description": "Grants a character skin for one of the following: Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm: Flamewrought, and Yuming.",
+        "demonWedgeName": null,
+        "functionLabel": "Kann zum Erhalt eines Outfits verwendet werden.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Character Skin Selection – Starlit Ⅱ",
+        "description": "Grants a character skin for one of the following: Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm: Flamewrought, and Yuming.",
+        "demonWedgeName": null,
+        "functionLabel": "Use to claim a character skin.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Character Skin Selection – Starlit Ⅱ",
+        "description": "Grants a character skin for one of the following: Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm: Flamewrought, and Yuming.",
+        "demonWedgeName": null,
+        "functionLabel": "Úsalo para reclamar un aspecto de personaje.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Coffret de sélection d’apparence – Lueur astrale II",
+        "description": "Permet de choisir une apparence parmi les personnages suivants : Flora, Su Yi, Eve, Fushu, Hilda, Falsi, Camilla, Zhiliu, Rhythm – Née des flammes ou Yuming.",
+        "demonWedgeName": null,
+        "functionLabel": "Permet d’obtenir une apparence de personnage.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "スキン選択ボックス・スターライト・Ⅱ",
+        "description": "使用すると、フローラ、スーイー、イブ、フーシュ、ヒルダ、フォルス、カミラ、シリュウ、リズム・焔を纏う者、ユーミンの中から、キャラクタースキンを1セット選べる。",
+        "demonWedgeName": null,
+        "functionLabel": "キャラクターのスキンを獲得できます。",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "선택 코스튬 패키지·별빛 Ⅱ",
+        "description": "사용 시 플로라, 소을, 이브, 부소, 힐다, 펄시, 카밀라, 지류, 리듬·되살아난 불꽃, 욱명 캐릭터 코스튬 중 1세트를 선택할 수 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "캐릭터 코스튬 획득에 사용된다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "自選形象禮箱·星芒·二",
+        "description": "使用後可從芙羅拉，蘇乙，伊薇，扶疏，希爾妲，法露茜，卡蜜拉，止流，黎瑟·浴火，煜明中自選一套角色形象。",
+        "demonWedgeName": null,
+        "functionLabel": "可用於獲取角色形象。",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_GENERALSKIN_10",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_GENERALSKIN_1",
+      "Icon": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_Christmas03.T_Pack_Christmas03'",
+      "MaterialClassify": 7,
+      "Rarity": 5,
+      "ResourceId": 110078,
+      "ResourceName": "RESOURCE_NAME_110078",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Rare",
+      "UseEffectType": "SelectGeneralSkin",
+      "UseParam": 5012
+    }
+  },
+  {
+    "id": "resources-110079",
+    "categoryId": "resources",
+    "modId": 110079,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_110079",
+      "descriptionKey": "RESOURCE_DESC_110079",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_110056",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_ZaieRes03.T_Pack_ZaieRes03'",
+      "publicPath": "/assets/items/resources/T_Pack_ZaieRes03.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Pack_ZaieRes03",
+        "Pack_ZaieRes03",
+        "T_Pack_ZaieRes03'",
+        "Pack_ZaieRes03'"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_ZaieRes03.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Crystal Selection Chest Ⅴ",
+        "description": "Grants 1 of the following: Anemo Crystal, Electro Crystal, Pyro Crystal, Lumino Crystal, Hydro Crystal, or Umbro Crystal.",
+        "demonWedgeName": null,
+        "functionLabel": "Grants a type of Crystals of your choice.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Crystal Selection Chest Ⅴ",
+        "description": "Grants 1 of the following: Anemo Crystal, Electro Crystal, Pyro Crystal, Lumino Crystal, Hydro Crystal, or Umbro Crystal.",
+        "demonWedgeName": null,
+        "functionLabel": "Grants a type of Crystals of your choice.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Crystal Selection Chest Ⅴ",
+        "description": "Grants 1 of the following: Anemo Crystal, Electro Crystal, Pyro Crystal, Lumino Crystal, Hydro Crystal, or Umbro Crystal.",
+        "demonWedgeName": null,
+        "functionLabel": "Al usarlo, podrás elegir un tipo de cristal de la lista.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Coffret de sélection de cristaux V",
+        "description": "Après utilisation, permet de choisir un matériau parmi Cristal Anémo, Cristal Électro, Cristal Pyro, Cristal Lumino, Cristal Hydro et Cristal Umbro.",
+        "demonWedgeName": null,
+        "functionLabel": "Après utilisation, permet de choisir un cristal dans la liste.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "晶塊選択ボックス・その5",
+        "description": "使用すると、風の晶塊、雷の晶塊、火の晶塊、光の晶塊、水の晶塊、闇の晶塊の中から、素材を1種類選べる。",
+        "demonWedgeName": null,
+        "functionLabel": "使用するとリストから任意の晶塊を1つ選んで入手できます。",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "결정 선택 상자 Ⅴ",
+        "description": "사용 후 바람의 결정, 번개의 결정, 불의 결정, 빛의 결정, 물의 결정, 어둠의 결정 중 하나의 재료를 선택해 획득할 수 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "사용 시 목록에서 결정 하나를 선택할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "晶塊自選禮箱·其五",
+        "description": "使用後可從風之晶塊，雷之晶塊，火之晶塊，光之晶塊，水之晶塊，暗之晶塊中自選一種材料。",
+        "demonWedgeName": null,
+        "functionLabel": "使用後可從列表中自選一種晶塊。",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_110079",
+      "FunctionDes": "RESOURCE_FUNCTION_110056",
+      "Icon": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Pack_ZaieRes03.T_Pack_ZaieRes03'",
+      "MaterialClassify": 7,
+      "Rarity": 5,
+      "ResourceId": 110079,
+      "ResourceName": "RESOURCE_NAME_110079",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Rare",
+      "UseEffectType": "SelectResource",
+      "UseParam": 4011
     }
   },
   {
@@ -89041,6 +90825,170 @@
       "Rarity": 5,
       "ResourceId": 120008,
       "ResourceName": "RESOURCE_NAME_120008",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Rare",
+      "UseEffectType": "ShopItemVoucher"
+    }
+  },
+  {
+    "id": "resources-120009",
+    "categoryId": "resources",
+    "modId": 120009,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_120009",
+      "descriptionKey": "RESOURCE_DESC_VOUCHER_5",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_DESC_VOUCHER_120009",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_DiscountTicket_01.T_Resource_DiscountTicket_01'",
+      "publicPath": "/assets/items/resources/T_Resource_DiscountTicket_01.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Resource_DiscountTicket_01",
+        "Resource_DiscountTicket_01",
+        "T_Resource_DiscountTicket",
+        "Resource_DiscountTicket",
+        "T_Resource_DiscountTicket_01'",
+        "Resource_DiscountTicket_01'"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_DiscountTicket_01.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Where the Whistle Calls Coupon",
+        "description": "Spend 480 Phoxene Plumules to save 360",
+        "demonWedgeName": null,
+        "functionLabel": "Offers a discounted price on Headpiece and Bodypiece from \"Where the Whistle Calls\" and past versions.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Where the Whistle Calls Coupon",
+        "description": "Spend 480 Phoxene Plumules to save 360",
+        "demonWedgeName": null,
+        "functionLabel": "Offers a discounted price on Headpiece and Bodypiece from \"Where the Whistle Calls\" and past versions.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Where the Whistle Calls Coupon",
+        "description": "Spend 480 Phoxene Plumules to save 360",
+        "demonWedgeName": null,
+        "functionLabel": "Offers a discounted price on Headpiece and Bodypiece from \"Where the Whistle Calls\" and past versions.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Bon du Sifflet",
+        "description": "Réduction de 360 Gemmes de Phoxène pour tout achat d’au moins 480 Gemmes de Phoxène",
+        "demonWedgeName": null,
+        "functionLabel": "Permet d’acheter à prix réduit des accessoires de tête et de corps issus de « Pour qui retentit le sifflet ? » ainsi que des versions précédentes.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "汽笛は誰のために鳴る割引券",
+        "description": "480月ノ核以上で360月ノ核引きになる",
+        "demonWedgeName": null,
+        "functionLabel": "この券を所持していると、「汽笛は誰のために鳴る」および過去のバージョンのアクセサリー（ヘッド）とボディ装飾をお得な価格で購入できます。",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "누구를 위하여 기적은 울리나 쿠폰",
+        "description": "월석의 싹x480 이상 상품 구매 시 월석의 싹x360 할인",
+        "demonWedgeName": null,
+        "functionLabel": "쿠폰 보유 시 할인된 가격으로 '누구를 위하여 기적은 울리나' 및 이전 버전의 머리 장식과 몸 장식을 구매할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "汽笛為誰而鳴代金券",
+        "description": "商品滿480月石晶胚減360月石晶胚",
+        "demonWedgeName": null,
+        "functionLabel": "持有此券，即可以優惠的價格，購買「汽笛為誰而鳴」及過往版本的頭部裝飾與軀體裝飾。",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_VOUCHER_5",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_DESC_VOUCHER_120009",
+      "Icon": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_DiscountTicket_01.T_Resource_DiscountTicket_01'",
+      "MaterialClassify": 3,
+      "Rarity": 5,
+      "ResourceId": 120009,
+      "ResourceName": "RESOURCE_NAME_120009",
       "ResourceValue": -1,
       "Sound": "SOUND_ITEM_NORMAL",
       "Type": "Rare",
@@ -111895,6 +113843,336 @@
     }
   },
   {
+    "id": "resources-2000140",
+    "categoryId": "resources",
+    "modId": 2000140,
+    "archiveId": null,
+    "stats": {
+      "rarity": 3,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "READ_NAME_2000140",
+      "descriptionKey": "READ_DESC_2000140",
+      "demonWedgeKey": null,
+      "functionKey": "READ_FUNCTION_READ",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Read_01.T_Read_01",
+      "publicPath": "/assets/items/resources/T_Read_01.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Read_01",
+        "Read_01",
+        "T_Read",
+        "Read"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Read_01.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Canticle of the Great Nine (Excerpt)",
+        "description": "READ_DESC_2000140",
+        "demonWedgeName": null,
+        "functionLabel": "Lesbares",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Canticle of the Great Nine (Excerpt)",
+        "description": "READ_DESC_2000140",
+        "demonWedgeName": null,
+        "functionLabel": "Readables",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Canticle of the Great Nine (Excerpt)",
+        "description": "READ_DESC_2000140",
+        "demonWedgeName": null,
+        "functionLabel": "Libros",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Hymne aux Neuf Dieux (extrait)",
+        "description": "READ_DESC_2000140",
+        "demonWedgeName": null,
+        "functionLabel": "Lecture",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『九神讃歌・抜粋』",
+        "description": "READ_DESC_2000140",
+        "demonWedgeName": null,
+        "functionLabel": "書物",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈아홉 신의 송가·발췌〉",
+        "description": "READ_DESC_2000140",
+        "demonWedgeName": null,
+        "functionLabel": "서적",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《九神頌歌·節選》",
+        "description": "READ_DESC_2000140",
+        "demonWedgeName": null,
+        "functionLabel": "書籍",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "BookSeriesId": 1142,
+      "DetailDes": "READ_DESC_2000140",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "READ_FUNCTION_READ",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Read_01.T_Read_01",
+      "ImmediateGet": 1,
+      "IpDes": "READ_TEXT_2000140",
+      "MaterialClassify": 5,
+      "Rarity": 3,
+      "ResourceId": 2000140,
+      "ResourceName": "READ_NAME_2000140",
+      "ResourceSType": "Read",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_PAPER",
+      "Type": "Read"
+    }
+  },
+  {
+    "id": "resources-2000141",
+    "categoryId": "resources",
+    "modId": 2000141,
+    "archiveId": null,
+    "stats": {
+      "rarity": 3,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "READ_NAME_2000141",
+      "descriptionKey": "READ_DESC_2000141",
+      "demonWedgeKey": null,
+      "functionKey": "READ_FUNCTION_READ",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Read_01.T_Read_01",
+      "publicPath": "/assets/items/resources/T_Read_01.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Read_01",
+        "Read_01",
+        "T_Read",
+        "Read"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Read_01.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "A General Treatise on Dreamweaving Rituals: Chapter 1",
+        "description": "READ_DESC_2000141",
+        "demonWedgeName": null,
+        "functionLabel": "Lesbares",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "A General Treatise on Dreamweaving Rituals: Chapter 1",
+        "description": "READ_DESC_2000141",
+        "demonWedgeName": null,
+        "functionLabel": "Readables",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "A General Treatise on Dreamweaving Rituals: Chapter 1",
+        "description": "READ_DESC_2000141",
+        "demonWedgeName": null,
+        "functionLabel": "Libros",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Traité du rituel de tissage des rêves — Chapitre I",
+        "description": "READ_DESC_2000141",
+        "demonWedgeName": null,
+        "functionLabel": "Lecture",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『夢織りの儀式概論・第1章』",
+        "description": "READ_DESC_2000141",
+        "demonWedgeName": null,
+        "functionLabel": "書物",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈직몽 의식 통론·제1장〉",
+        "description": "READ_DESC_2000141",
+        "demonWedgeName": null,
+        "functionLabel": "서적",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《築夢儀式通論·第一章》",
+        "description": "READ_DESC_2000141",
+        "demonWedgeName": null,
+        "functionLabel": "書籍",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "BookSeriesId": 1143,
+      "DetailDes": "READ_DESC_2000141",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "READ_FUNCTION_READ",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Read_01.T_Read_01",
+      "ImmediateGet": 1,
+      "IpDes": "READ_TEXT_2000141",
+      "MaterialClassify": 5,
+      "Rarity": 3,
+      "ResourceId": 2000141,
+      "ResourceName": "READ_NAME_2000141",
+      "ResourceSType": "Read",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_PAPER",
+      "Type": "Read"
+    }
+  },
+  {
     "id": "resources-3000001",
     "categoryId": "resources",
     "modId": 3000001,
@@ -116591,6 +118869,1962 @@
       "UsageMode": "AutoUseWhenAdd",
       "UseEffectType": "UnlockBGM",
       "UseParam": 101411
+    }
+  },
+  {
+    "id": "resources-3101501",
+    "categoryId": "resources",
+    "modId": 3101501,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101501",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "For Vergilius",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "For Vergilius",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "For Vergilius",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Lettre à un ami",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『友への手紙』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈벗에게 보내는 편지〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《致友人的書信》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101501,
+      "ResourceName": "RESOURCE_NAME_3101501",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101501
+    }
+  },
+  {
+    "id": "resources-3101502",
+    "categoryId": "resources",
+    "modId": 3101502,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101502",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Arcana",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Arcana",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Arcana",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Sous l’essence",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『本質の奥に』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈본질 아래〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《本質之下》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101502,
+      "ResourceName": "RESOURCE_NAME_3101502",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101502
+    }
+  },
+  {
+    "id": "resources-3101503",
+    "categoryId": "resources",
+    "modId": 3101503,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101503",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Deep Within the Mountains",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Deep Within the Mountains",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Deep Within the Mountains",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Au cœur des montagnes",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『山々の奥深く』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈깊은 산속〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《群山深處》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101503,
+      "ResourceName": "RESOURCE_NAME_3101503",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101503
+    }
+  },
+  {
+    "id": "resources-3101504",
+    "categoryId": "resources",
+    "modId": 3101504,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101504",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Investigation",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "The Investigation",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "The Investigation",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Enquête",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『調査』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈조사〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《調查》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101504,
+      "ResourceName": "RESOURCE_NAME_3101504",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101504
+    }
+  },
+  {
+    "id": "resources-3101505",
+    "categoryId": "resources",
+    "modId": 3101505,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101505",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Lost Path",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "The Lost Path",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "The Lost Path",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "La voie perdue",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『失われた道』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈사라진 앞길〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《遺失前路》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101505,
+      "ResourceName": "RESOURCE_NAME_3101505",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101505
+    }
+  },
+  {
+    "id": "resources-3101506",
+    "categoryId": "resources",
+    "modId": 3101506,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101506",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Endless Wanderings",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Endless Wanderings",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Endless Wanderings",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Errance sans fin",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『果てなき迷途』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈끝없는 방황〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《無盡迷途》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101506,
+      "ResourceName": "RESOURCE_NAME_3101506",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101506
+    }
+  },
+  {
+    "id": "resources-3101507",
+    "categoryId": "resources",
+    "modId": 3101507,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101507",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Where Laughter Lies in Ruins",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Where Laughter Lies in Ruins",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Where Laughter Lies in Ruins",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Parc d’attractions en ruines",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『廃墟の遊園地』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈버려진 놀이공원〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《廢墟遊樂場》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101507,
+      "ResourceName": "RESOURCE_NAME_3101507",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101507
+    }
+  },
+  {
+    "id": "resources-3101508",
+    "categoryId": "resources",
+    "modId": 3101508,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101508",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Mother Bunny",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Mother Bunny",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Mother Bunny",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Le Lapin blanc écarlate",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『血色の白兎』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈진홍빛 하얀 토끼〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《殷紅的白兔》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101508,
+      "ResourceName": "RESOURCE_NAME_3101508",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101508
+    }
+  },
+  {
+    "id": "resources-3101509",
+    "categoryId": "resources",
+    "modId": 3101509,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101509",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Iron Bones",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Iron Bones",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Iron Bones",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Carcasse d’acier",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『鋼鉄の骸』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈강철 주검〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《鋼鐵屍骸》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101509,
+      "ResourceName": "RESOURCE_NAME_3101509",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101509
+    }
+  },
+  {
+    "id": "resources-3101510",
+    "categoryId": "resources",
+    "modId": 3101510,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101510",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Shuddering Echo",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "The Shuddering Echo",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "The Shuddering Echo",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Écho frémissant",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『戦慄の残響』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈전율의 메아리〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《戰慄的迴音》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101510,
+      "ResourceName": "RESOURCE_NAME_3101510",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101510
+    }
+  },
+  {
+    "id": "resources-3101511",
+    "categoryId": "resources",
+    "modId": 3101511,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101511",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Left Behind",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "The Left Behind",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "The Left Behind",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Les abandonnés",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『見捨てられた者』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈버려진 자〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《被拋棄者》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101511,
+      "ResourceName": "RESOURCE_NAME_3101511",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101511
+    }
+  },
+  {
+    "id": "resources-3101512",
+    "categoryId": "resources",
+    "modId": 3101512,
+    "archiveId": null,
+    "stats": {
+      "rarity": 2,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_3101512",
+      "descriptionKey": "RESOURCE_DESC_MUSIC",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_MUSIC",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "publicPath": "/assets/items/resources/T_Piano_Shop2.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Piano_Shop2",
+        "Piano_Shop2"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Paradise No More",
+        "description": "Ein Notenblatt – die Noten zeichnen eine Geschichte nach, wie Fußspuren im Sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Im Stützpunkt benutzen, um ein Stück auf dem Klavier zu spielen",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "Paradise No More",
+        "description": "A piece of sheet music — its notes trace a story like footprints in the sand.",
+        "demonWedgeName": null,
+        "functionLabel": "Use at the Sanctuary to play a track on the piano",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "Paradise No More",
+        "description": "Una partitura cuyas notas trazan una historia, como huellas dejadas en la arena.",
+        "demonWedgeName": null,
+        "functionLabel": "Se puede usar en el Santuario para tocar la pieza correspondiente en el piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Le Paradis n’est plus",
+        "description": "Une feuille de musique dont les notes tracent une histoire, comme des pas laissés dans le sable.",
+        "demonWedgeName": null,
+        "functionLabel": "Utilisable au Sanctuaire pour jouer le morceau correspondant sur le piano.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "『楽園はもうない』",
+        "description": "一枚の楽譜――音符が物語と軌跡を記す。",
+        "demonWedgeName": null,
+        "functionLabel": "屋敷のピアノで対応する音楽を演奏できます",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "〈사라진 낙원〉",
+        "description": "악보 한 장. 음표로 하나의 이야기와 발자취를 기록하고 있다.",
+        "demonWedgeName": null,
+        "functionLabel": "휴식처의 피아노에서 음악을 재생할 수 있다.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "《樂園不再》",
+        "description": "一張樂譜，用音符記錄著一個故事，一行足跡。",
+        "demonWedgeName": null,
+        "functionLabel": "可於休憩之所鋼琴處播放對應音樂",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "DetailDes": "RESOURCE_DESC_MUSIC",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_MUSIC",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Piano_Shop2.T_Piano_Shop2",
+      "IpDes": "RESOURCE_TEXT_MUSIC",
+      "Rarity": 2,
+      "ResourceId": 3101512,
+      "ResourceName": "RESOURCE_NAME_3101512",
+      "ResourceSType": "Music",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "UsageMode": "AutoUseWhenAdd",
+      "UseEffectType": "UnlockBGM",
+      "UseParam": 101512
     }
   },
   {

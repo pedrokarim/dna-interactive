@@ -2081,8 +2081,8 @@
         ]
       },
       "JP": {
-        "modName": "メタルブレード",
-        "description": "ありふれた片手剣。安価な金属で作られているので、壊れても惜しくない。",
+        "modName": "解なき謎",
+        "description": "武器を手にした者の一人は、名高き賢者であった。父なる神はその思索を称え、彼女を祝福した。真理への渇望に深く囚われた彼女は、人なき真夜中に世界の真実を思索し続けた。幾度となく、繰り返し。\n彼女は一片の漏れも過ちもない、完璧な答えを求めた。しかし、知れば知るほど、未知なるものは増えていった。\n彼女は夜と白紙に時を浸し、思索の道に果てなどあるのだろうかと問い続けた。知り得ぬものへの苦悩に引き裂かれた彼女は、ある長い夜、刃を己に向け、その生涯を絶った。\nそして彼女が残した「解なき謎」は、後にさらなる人々を狂気へと引きずり込むこととなった。",
         "demonWedgeName": null,
         "functionLabel": "近接武器",
         "passiveEffectsDescription": "災厄製錬で武器潜在能力を解放できます。潜在能力は、キャラクターの<H>熟練武器</>がこの武器タイプと同じ場合にのみ有効になります。",
@@ -5691,7 +5691,7 @@
         "description": "清声が雲の彼方に消え、霜衣は月の下に明らかなり。",
         "demonWedgeName": null,
         "functionLabel": "近接武器",
-        "passiveEffectsDescription": "発動確率+<H>#1</>。この武器によるダメージで追加効果が発動した時、<H>#2</>の確率で<H>5</>発の弾薬を回復する。",
+        "passiveEffectsDescription": "体勢削減能力＋<H>#1</>。この武器によるダメージがクリティカルヒットすると、攻撃速度が<H>#2</>、チャージ速度が<H>#3</>アップする。効果は<H>#4</>秒間持続する。他の武器に切り替えると効果を失う。",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [
@@ -7033,7 +7033,7 @@
         "description": "風が吹き、雲が沸き上がる。嵐の中で輝いてるのは、二筋の光。",
         "demonWedgeName": null,
         "functionLabel": "近接武器",
-        "passiveEffectsDescription": "攻撃範囲+<H>#1</>。この武器で溜め攻撃を行う時、<H>#2</>の確率でコンボポイントを消費しない。",
+        "passiveEffectsDescription": "クリティカル率＋<H>#1</>。この武器で溜め攻撃を行うと、消費したコンボポイントを<H>#2</>返還する。",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [
@@ -9879,6 +9879,260 @@
     }
   },
   {
+    "id": "weapons-10699",
+    "categoryId": "weapons",
+    "modId": 10699,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": 80,
+      "cost": null,
+      "openVersion": 18,
+      "releaseVersion": 180
+    },
+    "textKeys": {
+      "modNameKey": "UI_WEAPON_NAME_10699",
+      "descriptionKey": "UI_WEAPON_DESC_10699",
+      "demonWedgeKey": null,
+      "functionKey": "UI_Armory_Meleeweapon",
+      "passiveEffectsDescKey": "SKILL_Psionic_DESC",
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": 106,
+      "textKeys": [
+        "UI_Armory_Meleeweapon",
+        "WeaponType_Katana"
+      ],
+      "tags": [
+        {
+          "key": "UI_Armory_Meleeweapon",
+          "icon": {
+            "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeClose_Combat.T_Armory_WeaponTypeClose_Combat",
+            "publicPath": "/assets/items/weapon-types/T_Armory_WeaponTypeClose_Combat.png",
+            "placeholderPath": null,
+            "candidates": [
+              "T_Armory_WeaponTypeClose_Combat",
+              "Armory_WeaponTypeClose_Combat"
+            ],
+            "allMatches": [
+              "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeClose_Combat.png"
+            ]
+          }
+        },
+        {
+          "key": "WeaponType_Katana",
+          "icon": {
+            "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Katana.T_Armory_WeaponType_Katana",
+            "publicPath": "/assets/items/weapon-types/T_Armory_WeaponType_Katana.png",
+            "placeholderPath": null,
+            "candidates": [
+              "T_Armory_WeaponType_Katana",
+              "Armory_WeaponType_Katana"
+            ],
+            "allMatches": [
+              "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Katana.png"
+            ]
+          }
+        }
+      ]
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Katana_Yemei",
+      "publicPath": "/assets/items/weapons/T_Head_Katana_Yemei.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Head_Katana_Yemei",
+        "Head_Katana_Yemei"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Katana_Yemei.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 5,
+      "availableLevels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "valuesByLevel": {
+        "0": {},
+        "1": {},
+        "2": {},
+        "3": {},
+        "4": {},
+        "5": {}
+      },
+      "attributesByLevel": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Metall-Katana",
+        "description": "Ein gewöhnliches Katana. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht.",
+        "demonWedgeName": null,
+        "functionLabel": "Nahkampfwaffen",
+        "passiveEffectsDescription": "Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's <H>weapon proficiency</> matches this weapon's type.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Nahkampfwaffen",
+          "Katana"
+        ]
+      },
+      "EN": {
+        "modName": "Unfathomed Zenith",
+        "description": "One of those who received the weapon was a blind man, rewarded by the Father for his obsession. He was consumed by the quest to reach the limits of strength. Training, deadly combat, meditation — he exhausted every means he could think of to surpass himself, honing both himself and the sabre in his hand to perfection.\nBut a blade that is too sharp is also too easily broken. Faced with war, he came to understand the limits of one man's strength. He set out alone for the battlefield, where guns and cannon thundered. When the smoke cleared, no one could find the mighty blind man. All they found was a sabre broken in two.",
+        "demonWedgeName": null,
+        "functionLabel": "Melee Weapons",
+        "passiveEffectsDescription": "Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's <H>weapon proficiency</> matches this weapon's type.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Melee Weapons",
+          "Katana"
+        ]
+      },
+      "ES": {
+        "modName": "Katana Metálica",
+        "description": "Una katana común, forjada en metal barato, incluso si se rompe no representa una gran pérdida.",
+        "demonWedgeName": null,
+        "functionLabel": "Armas cuerpo a cuerpo",
+        "passiveEffectsDescription": "Los potenciales del arma pueden desbloquearse mediante la fusión de calamidad.  Un potencial solo se activa si el tipo de arma coincide con el <H>arma preferida</> del personaje.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Armas cuerpo a cuerpo",
+          "Katana"
+        ]
+      },
+      "FR": {
+        "modName": "Ignorance des limites",
+        "description": "L’un des porteurs de cette arme était un homme aveugle. Père Ask récompensa son obsession. Il se consacrait corps et âme à la quête des limites de la puissance. Entraînement, combats à mort, méditation : il usa de tous les moyens imaginables pour dépasser ses propres limites, affûtant son corps et sa lame jusqu’à la perfection.\nMais une lame trop affûtée est aussi une lame trop fragile. Face à la guerre, il comprit les limites de la puissance individuelle. Seul, il se jeta sur un champ de bataille où tonnaient fusils et canons. Lorsque la fumée se dissipa, nul ne retrouva sa trace ; seule demeurait une lame brisée en deux.",
+        "demonWedgeName": null,
+        "functionLabel": "Armes de mêlée",
+        "passiveEffectsDescription": "Les Potentiels d’arme peuvent être débloqués grâce à la Fusion de calamité. Un Potentiel ne prend effet que si le type d’arme correspond à l’<H>arme de prédilection</> du personnage.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Armes de mêlée",
+          "Katana"
+        ]
+      },
+      "JP": {
+        "modName": "限界無明",
+        "description": "武器を授かった者の一人に、盲目の男がいた。父なる神は、その執念を称えた。彼は力の極限を追い求めることに没頭し、鍛錬、死闘、瞑想と、思いつく限りのあらゆる手段で己を超えようとした。自分自身も手にした刀も、極限まで研ぎ澄ましたのである。\nしかし、鋭すぎる刀は折れやすくもある。戦争を前にして、彼は個人の力の限界を悟った。彼は一人、砲火の轟く戦場へと身を投じた。硝煙が晴れた時、あの強き盲人の姿はどこにもなく、ただ二つに折れた刀だけが残されていた。",
+        "demonWedgeName": null,
+        "functionLabel": "近接武器",
+        "passiveEffectsDescription": "災厄製錬で武器潜在能力を解放できます。潜在能力は、キャラクターの<H>熟練武器</>がこの武器タイプと同じ場合にのみ有効になります。",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "近接武器",
+          "太刀"
+        ]
+      },
+      "KR": {
+        "modName": "미답의 경지",
+        "description": "무기를 손에 넣은 이들 중 한 명은 맹인이었고, 아버지 신은 그의 집념을 치하했다. 사내는 힘의 극한을 좇는 데 사로잡혀 있었다. 단련, 사투, 명상. 떠올릴 수 있는 모든 수단을 동원해 자신의 한계를 뛰어넘었고, 그렇게 자신과 손에 쥔 칼을 더없이 날카롭게 벼려 냈다.\n그러나 그렇게 날카롭게 벼린 칼은 정작 부러지기도 쉬웠다. 전쟁을 마주하고서야 한 사람의 힘에는 한계가 있음을 깨달은 사내는, 그럼에도 총포가 울려 퍼지는 전장으로 홀로 향했다. 자욱한 화약 연기가 걷힌 뒤, 사람들이 발견한 것은 그토록 막강한 힘을 지녔던 맹인이 아니라 두 동강 난 칼 한 자루뿐이었다.",
+        "demonWedgeName": null,
+        "functionLabel": "근접 무기",
+        "passiveEffectsDescription": "재앙 용해를 통해 무기의 잠재력을 해제할 수 있으며, 잠재력은 캐릭터의 <H>마스터리 무기</>와 해당 무기의 유형이 일치할 때만 활성화됩니다.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "근접 무기",
+          "대도"
+        ]
+      },
+      "TC": {
+        "modName": "限界無明",
+        "description": "獲得武器的其中一人是名盲人，父神嘉獎他的痴迷。他沉醉於追求力量的極限。鍛鍊、搏殺、冥想，他窮盡所有能想到的手段突破自身，將自己與手中的刀都打磨到極致。\n但過於鋒利的刀也是過於易折的刀，在戰爭面前，他意識到個人力量的極限。他隻身奔赴槍炮轟鳴的戰場，待硝煙散去，人們已找不到這位強大的盲人，只看到一把折成兩段的刀。",
+        "demonWedgeName": null,
+        "functionLabel": "近戰武器",
+        "passiveEffectsDescription": "可透過災厄熔煉解鎖武器潛能，潛能僅在角色的<H>精通武器</>與該武器類型相同時生效。",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "近戰武器",
+          "太刀"
+        ]
+      }
+    },
+    "fields": {
+      "BigIcon": "/Game/UI/Texture/Dynamic/Image/Bust/Weapon/T_Bust_Katana_Yemei",
+      "CollectRewardExp": 400,
+      "DecomposeReward": -1,
+      "GUIPathVariableName": "Yemei",
+      "GUIPathVariableType": "Katana",
+      "GachaIcon": "/Game/UI/Texture/Dynamic/Image/Gacha/Weapon/T_Gacha_Katana_Yemei",
+      "Icon": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Katana_Yemei",
+      "ModSlot": "T.RT_1",
+      "ModSlotUnlock": "T.RT_2",
+      "OpenVersion": 18,
+      "ReleaseVersion": 180,
+      "SkinApplicationType": "T.RT_8",
+      "SortPriority": 10699,
+      "Sound": "SOUND_ITEM_WEAPON",
+      "WeaponDescribe": "UI_WEAPON_DESC_10699",
+      "WeaponId": 10699,
+      "WeaponMaxLevel": 80,
+      "WeaponName": "UI_WEAPON_NAME_10699",
+      "WeaponRarity": 5,
+      "WeaponSubType": "Hyper",
+      "WeaponToCoinType": 101,
+      "WeaponValue": 10000,
+      "Type": "Melee",
+      "ResourceSType": "Katana",
+      "WeaponClassKey": "UI_Armory_Meleeweapon",
+      "WeaponTypeKey": "WeaponType_Katana",
+      "SkinApplicationTypeCodes": [
+        106
+      ],
+      "WeaponClass": "Melee",
+      "WeaponSubtype": "Katana",
+      "BaseATK": 20,
+      "ATKMax": 251,
+      "ATKType": "Psionic",
+      "CRI": 0.22,
+      "CRD": 2.2,
+      "PassiveEffectsDescKey": "SKILL_Psionic_DESC"
+    }
+  },
+  {
     "id": "weapons-20101",
     "categoryId": "weapons",
     "modId": 20101,
@@ -10976,6 +11230,296 @@
       "CRI": 0.23,
       "CRD": 2,
       "PassiveEffectsDescKey": "SKILL_20104_DESC"
+    }
+  },
+  {
+    "id": "weapons-20105",
+    "categoryId": "weapons",
+    "modId": 20105,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": 80,
+      "cost": null,
+      "openVersion": 18,
+      "releaseVersion": 180
+    },
+    "textKeys": {
+      "modNameKey": "UI_WEAPON_NAME_20105",
+      "descriptionKey": "UI_WEAPON_DESC_20105",
+      "demonWedgeKey": null,
+      "functionKey": "UI_Armory_Longrange",
+      "passiveEffectsDescKey": "SKILL_20105_DESC",
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": 201,
+      "textKeys": [
+        "UI_Armory_Longrange",
+        "WeaponType_Pistol"
+      ],
+      "tags": [
+        {
+          "key": "UI_Armory_Longrange",
+          "icon": {
+            "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeLongRange.T_Armory_WeaponTypeLongRange",
+            "publicPath": "/assets/items/weapon-types/T_Armory_WeaponTypeLongRange.png",
+            "placeholderPath": null,
+            "candidates": [
+              "T_Armory_WeaponTypeLongRange",
+              "Armory_WeaponTypeLongRange"
+            ],
+            "allMatches": [
+              "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeLongRange.png"
+            ]
+          }
+        },
+        {
+          "key": "WeaponType_Pistol",
+          "icon": {
+            "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Pistol.T_Armory_WeaponType_Pistol",
+            "publicPath": "/assets/items/weapon-types/T_Armory_WeaponType_Pistol.png",
+            "placeholderPath": null,
+            "candidates": [
+              "T_Armory_WeaponType_Pistol",
+              "Armory_WeaponType_Pistol"
+            ],
+            "allMatches": [
+              "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Pistol.png"
+            ]
+          }
+        }
+      ]
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Pistol_Tiancai",
+      "publicPath": "/assets/items/weapons/T_Head_Pistol_Tiancai.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Head_Pistol_Tiancai",
+        "Head_Pistol_Tiancai"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Pistol_Tiancai.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 5,
+      "availableLevels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "valuesByLevel": {
+        "0": {
+          "1": 37.5,
+          "2": 35,
+          "3": 6.25,
+          "4": 10,
+          "5": 10
+        },
+        "1": {
+          "1": 45,
+          "2": 42,
+          "3": 7.5,
+          "4": 10,
+          "5": 10
+        },
+        "2": {
+          "1": 52.5,
+          "2": 49,
+          "3": 8.75,
+          "4": 10,
+          "5": 10
+        },
+        "3": {
+          "1": 60,
+          "2": 56.00000000000001,
+          "3": 10,
+          "4": 10,
+          "5": 10
+        },
+        "4": {
+          "1": 67.5,
+          "2": 63,
+          "3": 11.25,
+          "4": 10,
+          "5": 10
+        },
+        "5": {
+          "1": 75,
+          "2": 70,
+          "3": 12.5,
+          "4": 10,
+          "5": 10
+        }
+      },
+      "attributesByLevel": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "The Genius's Rhapsody",
+        "description": "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+        "demonWedgeName": null,
+        "functionLabel": "Fernkampfwaffen",
+        "passiveEffectsDescription": "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. When Skill DMG triggers a bonus effect, you and your teammates gain 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. ",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Fernkampfwaffen",
+          "Pistole"
+        ]
+      },
+      "EN": {
+        "modName": "The Genius's Rhapsody",
+        "description": "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+        "demonWedgeName": null,
+        "functionLabel": "Ranged Weapons",
+        "passiveEffectsDescription": "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. When Skill DMG triggers a bonus effect, you and your teammates gain 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. ",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Ranged Weapons",
+          "Pistol"
+        ]
+      },
+      "ES": {
+        "modName": "The Genius's Rhapsody",
+        "description": "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+        "demonWedgeName": null,
+        "functionLabel": "Armas a distancia",
+        "passiveEffectsDescription": "Multishot +<H>#1</>. When fired by a Pyro character, this weapon has a chance to fire 1 extra bullet based on its Weapon Trigger Probability. The extra bullet consumes no ammo and deals area damage equal to <H>#2</> of this weapon's ATK on hit. When Skill DMG triggers a bonus effect, you and your teammates gain 1 stack of Multishot Increase (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. ",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Armas a distancia",
+          "Pistola"
+        ]
+      },
+      "FR": {
+        "modName": "Rhapsodie d’un génie",
+        "description": "Les avancées qui changent le monde naissent parfois d’un éclair de génie, parfois des idées extravagantes d’un fou.",
+        "demonWedgeName": null,
+        "functionLabel": "Armes à distance",
+        "passiveEffectsDescription": "Tir multiple +<H>#1</>. Lorsqu’un personnage Pyro tire avec cette arme, chaque tir a une probabilité (selon sa Chance de déclenchement) de tirer un projectile supplémentaire sans consommer de munitions, infligeant à l’impact des Dégâts de zone équivalents à <H>#2</> de l’ATQ de cette arme. Lorsque des Dégâts de compétence déclenchent un Effet supplémentaire, vous et vos alliés gagnez 1 cumul conférant +<H>#3</> Tir multiple pendant <H>#4</> s, jusqu’à <H>#5</> cumuls.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Armes à distance",
+          "Pistolet"
+        ]
+      },
+      "JP": {
+        "modName": "天才の狂想",
+        "description": "世界を変える進歩は、時に天才のひらめきから、時に狂人の奇想から生まれる。",
+        "demonWedgeName": null,
+        "functionLabel": "遠隔武器",
+        "passiveEffectsDescription": "多重射撃+<H>#1</>。火属性キャラクターがこの武器で射撃する際、この武器の発動確率に基づき、予備弾薬を消費せずに弾丸を1発追加で発射する。命中時、この武器の攻撃力の<H>#2</>の範囲ダメージを与える。スキルダメージで追加効果が発動すると、自身と味方は多重射撃が<H>#3</>アップする効果を1スタック獲得する。<H>#4</>秒間持続し、最大<H>#5</>スタックまで重ねがけできる。",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "遠隔武器",
+          "ピストル"
+        ]
+      },
+      "KR": {
+        "modName": "천재의 광상곡",
+        "description": "세상에 변혁을 가져오는 진보는 때로는 천재의 번뜩이는 영감에서, 때로는 광인의 기상천외한 발상에서 비롯된다.",
+        "demonWedgeName": null,
+        "functionLabel": "원거리 무기",
+        "passiveEffectsDescription": "다중 사격+<H>#1</>. 불 속성 캐릭터가 해당 무기로 사격 시, 무기의 발동 확률에 따라 기존 탄환 소모 없이 탄환 1발을 추가로 발사한다. 추가 탄환이 명중하면 해당 무기 공격력 <H>#2</>의 범위 대미지를 입힌다. 스킬 대미지로 추가 효과가 발동하면 자신과 팀원이 다중 사격 <H>#3</> 상승 효과 1단계를 획득한다. 지속 시간 <H>#4</>초, 최대 <H>#5</>단계 중첩.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "원거리 무기",
+          "권총"
+        ]
+      },
+      "TC": {
+        "modName": "天才的狂想",
+        "description": "為世界帶來變革的進步有時出自天才的靈光一現，有時出自瘋子的奇思妙想。",
+        "demonWedgeName": null,
+        "functionLabel": "遠端武器",
+        "passiveEffectsDescription": "多重射擊+<H>#1</>。火屬性角色使用此武器射擊時，基於該武器觸發概率，額外發射1枚子彈，不消耗備彈，命中時造成此武器攻擊<H>#2</>的範圍傷害，技能傷害觸發額外效果時自身和隊友獲得1層多重射擊提高<H>#3</>，持續<H>#4</>秒，最多疊加<H>#5</>層。",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "遠端武器",
+          "手槍"
+        ]
+      }
+    },
+    "fields": {
+      "BigIcon": "/Game/UI/Texture/Dynamic/Image/Bust/Weapon/T_Bust_Pistol_Tiancai",
+      "CollectRewardExp": 400,
+      "DecomposeReward": 20111,
+      "GUIPathVariableName": "Tiancai",
+      "GUIPathVariableType": "Pistol",
+      "GachaIcon": "/Game/UI/Texture/Dynamic/Image/Gacha/Weapon/T_Gacha_Pistol_Tiancai",
+      "Icon": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Pistol_Tiancai",
+      "ModSlot": "T.RT_1",
+      "ModSlotUnlock": "T.RT_2",
+      "OpenVersion": 18,
+      "ReleaseVersion": 180,
+      "SkinApplicationType": "T.RT_9",
+      "SortPriority": 20105,
+      "Sound": "SOUND_ITEM_WEAPON",
+      "WeaponDescribe": "UI_WEAPON_DESC_20105",
+      "WeaponId": 20105,
+      "WeaponMaxLevel": 80,
+      "WeaponName": "UI_WEAPON_NAME_20105",
+      "WeaponRarity": 5,
+      "WeaponSubType": "Normal",
+      "WeaponToCoinType": 101,
+      "WeaponValue": 10000,
+      "Type": "Ranged",
+      "ResourceSType": "Pistol",
+      "WeaponClassKey": "UI_Armory_Longrange",
+      "WeaponTypeKey": "WeaponType_Pistol",
+      "SkinApplicationTypeCodes": [
+        201
+      ],
+      "WeaponClass": "Ranged",
+      "WeaponSubtype": "Pistol",
+      "BaseATK": 21,
+      "ATKMax": 264,
+      "ATKType": "Slash",
+      "CRI": 0.22,
+      "CRD": 2.3,
+      "PassiveEffectsDescKey": "SKILL_20105_DESC"
     }
   },
   {
@@ -12540,7 +13084,7 @@
         "description": "Que les pénitents cessent donc de lever les yeux vers la nuit : le firmament n’écoute pas, et les étoiles n’accordent l’absolution à personne.",
         "demonWedgeName": null,
         "functionLabel": "Armes à distance",
-        "passiveEffectsDescription": "Rayon de l’explosion +<H>#1</>. À l’explosion, le projectile se divise en 6 projectiles supplémentaires qui explosent à leur tour. Vaincre un ennemi avec cette arme octroie 1 cumul augmentant les DGT CRIT de <H>#2</> pendant <H>#3</> s, jusqu’à <H>#4 cumuls</>. Changer d’arme retire cet effet.",
+        "passiveEffectsDescription": "Portée d’explosion +<H>#1</>. À l’explosion, le projectile se divise en 6 projectiles supplémentaires qui explosent à leur tour. Vaincre un ennemi avec cette arme octroie 1 cumul augmentant les DGT CRIT de <H>#2</> pendant <H>#3</> s, jusqu’à <H>#4</> cumuls. Changer d’arme retire cet effet.",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [
@@ -12909,7 +13453,6 @@
       "ATKType": "Slash",
       "CRI": 0.2,
       "CRD": 2.4,
-      "Element": "Fire",
       "PassiveEffectsDescKey": "SKILL_20302_DESC"
     }
   },
@@ -14006,6 +14549,296 @@
       "CRD": 2.5,
       "Element": "Thunder",
       "PassiveEffectsDescKey": "SKILL_20306_DESC"
+    }
+  },
+  {
+    "id": "weapons-20307",
+    "categoryId": "weapons",
+    "modId": 20307,
+    "archiveId": null,
+    "stats": {
+      "rarity": 5,
+      "polarity": null,
+      "maxLevel": 80,
+      "cost": null,
+      "openVersion": 18,
+      "releaseVersion": 180
+    },
+    "textKeys": {
+      "modNameKey": "UI_WEAPON_NAME_20307",
+      "descriptionKey": "UI_WEAPON_DESC_20307",
+      "demonWedgeKey": null,
+      "functionKey": "UI_Armory_Longrange",
+      "passiveEffectsDescKey": "SKILL_20307_DESC",
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": 203,
+      "textKeys": [
+        "UI_Armory_Longrange",
+        "WeaponType_Cannon"
+      ],
+      "tags": [
+        {
+          "key": "UI_Armory_Longrange",
+          "icon": {
+            "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeLongRange.T_Armory_WeaponTypeLongRange",
+            "publicPath": "/assets/items/weapon-types/T_Armory_WeaponTypeLongRange.png",
+            "placeholderPath": null,
+            "candidates": [
+              "T_Armory_WeaponTypeLongRange",
+              "Armory_WeaponTypeLongRange"
+            ],
+            "allMatches": [
+              "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeLongRange.png"
+            ]
+          }
+        },
+        {
+          "key": "WeaponType_Cannon",
+          "icon": {
+            "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Cannon.T_Armory_WeaponType_Cannon",
+            "publicPath": "/assets/items/weapon-types/T_Armory_WeaponType_Cannon.png",
+            "placeholderPath": null,
+            "candidates": [
+              "T_Armory_WeaponType_Cannon",
+              "Armory_WeaponType_Cannon"
+            ],
+            "allMatches": [
+              "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Cannon.png"
+            ]
+          }
+        }
+      ]
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Cannon_Ronghuo",
+      "publicPath": "/assets/items/weapons/T_Head_Cannon_Ronghuo.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_Head_Cannon_Ronghuo",
+        "Head_Cannon_Ronghuo"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Cannon_Ronghuo.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 5,
+      "availableLevels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "valuesByLevel": {
+        "0": {
+          "1": 50,
+          "2": 0.5,
+          "3": 10,
+          "4": 6,
+          "5": 5
+        },
+        "1": {
+          "1": 60,
+          "2": 0.5,
+          "3": 12,
+          "4": 6,
+          "5": 5
+        },
+        "2": {
+          "1": 70,
+          "2": 0.5,
+          "3": 14.000000000000002,
+          "4": 6,
+          "5": 5
+        },
+        "3": {
+          "1": 80,
+          "2": 0.5,
+          "3": 16,
+          "4": 6,
+          "5": 5
+        },
+        "4": {
+          "1": 90,
+          "2": 0.5,
+          "3": 18,
+          "4": 6,
+          "5": 5
+        },
+        "5": {
+          "1": 100,
+          "2": 0.5,
+          "3": 20,
+          "4": 6,
+          "5": 5
+        }
+      },
+      "attributesByLevel": {
+        "0": [],
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "Flame Within Iron",
+        "description": "Molten iron flows through the barrel, singing a fiery song of war.",
+        "demonWedgeName": null,
+        "functionLabel": "Fernkampfwaffen",
+        "passiveEffectsDescription": "CRIT Chance +<H>#1</>. Critical hits with this weapon have a <H>#2</> chance to grant 1 stack of a Ranged Weapon DMG buff (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. This effect is removed when you switch to another weapon.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Fernkampfwaffen",
+          "Granatwerfer"
+        ]
+      },
+      "EN": {
+        "modName": "Flame Within Iron",
+        "description": "Molten iron flows through the barrel, singing a fiery song of war.",
+        "demonWedgeName": null,
+        "functionLabel": "Ranged Weapons",
+        "passiveEffectsDescription": "CRIT Chance +<H>#1</>. Critical hits with this weapon have a <H>#2</> chance to grant 1 stack of a Ranged Weapon DMG buff (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. This effect is removed when you switch to another weapon.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Ranged Weapons",
+          "Grenade Launcher"
+        ]
+      },
+      "ES": {
+        "modName": "Flame Within Iron",
+        "description": "Molten iron flows through the barrel, singing a fiery song of war.",
+        "demonWedgeName": null,
+        "functionLabel": "Armas a distancia",
+        "passiveEffectsDescription": "CRIT Chance +<H>#1</>. Critical hits with this weapon have a <H>#2</> chance to grant 1 stack of a Ranged Weapon DMG buff (+<H>#3</>) for <H>#4</>s, up to <H>#5</> stacks. This effect is removed when you switch to another weapon.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Armas a distancia",
+          "Lanzagranadas"
+        ]
+      },
+      "FR": {
+        "modName": "Brasier d’acier",
+        "description": "Le métal en fusion coule dans le canon, faisant retentir un chant de guerre embrasé.",
+        "demonWedgeName": null,
+        "functionLabel": "Armes à distance",
+        "passiveEffectsDescription": "Taux CRIT +<H>#1</>. Lorsqu’un coup critique est infligé avec cette arme, vous avez <H>#2</> de chances d’obtenir 1 cumul conférant +<H>#3</> DGT d’arme à distance pendant <H>#4</> s, jusqu’à <H>#5</> cumuls. L’effet est annulé lors du changement d’arme.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "Armes à distance",
+          "Lance-grenades"
+        ]
+      },
+      "JP": {
+        "modName": "鉄火砲",
+        "description": "溶けた鉄が薬室を流れ、燃え盛る戦歌を奏でる。",
+        "demonWedgeName": null,
+        "functionLabel": "遠隔武器",
+        "passiveEffectsDescription": "クリティカル率+<H>#1</>。この武器で与えたダメージがクリティカルした際、<H>#2</>の確率で<H>#4</>秒間遠隔武器ダメージが<H>#3</>アップする（最大<H>#5</>スタックまで重ねがけ可）。他の武器に切り替えると、この効果は消える。",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "遠隔武器",
+          "ランチャー"
+        ]
+      },
+      "KR": {
+        "modName": "용융된 강철",
+        "description": "쇳물이 총신 위로 흘러내리며, 사납게 불타는 전장의 선율을 자아낸다.",
+        "demonWedgeName": null,
+        "functionLabel": "원거리 무기",
+        "passiveEffectsDescription": "크리티컬 확률+<H>#1</>. 해당 무기로 입힌 대미지가 크리티컬 발동 시, <H>#2</> 확률로 원거리 무기 대미지 <H>#3</> 상승 효과를 1단계 획득한다. 지속 시간 <H>#4</>초, 최대 <H>#5</>단계 중첩. 다른 무기로 전환 시 효과가 사라진다.",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "원거리 무기",
+          "핸드 캐논"
+        ]
+      },
+      "TC": {
+        "modName": "融火於鐵",
+        "description": "鐵水流淌於槍膛，奏響熊熊燃燒的戰歌。",
+        "demonWedgeName": null,
+        "functionLabel": "遠端武器",
+        "passiveEffectsDescription": "暴擊率+<H>#1</>。使用此武器造成的傷害暴擊時，有<H>#2</>概率獲得1層遠端武器傷害提高<H>#3</>，持續<H>#4</>秒，最多疊加<H>#5</>層。切換至其他武器時，失去效果。",
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": [
+          "遠端武器",
+          "榴炮"
+        ]
+      }
+    },
+    "fields": {
+      "BigIcon": "/Game/UI/Texture/Dynamic/Image/Bust/Weapon/T_Bust_Cannon_Ronghuo",
+      "CollectRewardExp": 400,
+      "DecomposeReward": 20311,
+      "GUIPathVariableName": "Ronghuo",
+      "GUIPathVariableType": "Cannon",
+      "GachaIcon": "/Game/UI/Texture/Dynamic/Image/Gacha/Weapon/T_Gacha_Cannon_Ronghuo",
+      "Icon": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Cannon_Ronghuo",
+      "ModSlot": "T.RT_1",
+      "ModSlotUnlock": "T.RT_2",
+      "OpenVersion": 18,
+      "ReleaseVersion": 180,
+      "SkinApplicationType": "T.RT_11",
+      "SortPriority": 20307,
+      "Sound": "SOUND_ITEM_WEAPON",
+      "WeaponDescribe": "UI_WEAPON_DESC_20307",
+      "WeaponId": 20307,
+      "WeaponMaxLevel": 80,
+      "WeaponName": "UI_WEAPON_NAME_20307",
+      "WeaponRarity": 5,
+      "WeaponSubType": "Normal",
+      "WeaponToCoinType": 101,
+      "WeaponValue": 10000,
+      "Type": "Ranged",
+      "ResourceSType": "Cannon",
+      "WeaponClassKey": "UI_Armory_Longrange",
+      "WeaponTypeKey": "WeaponType_Cannon",
+      "SkinApplicationTypeCodes": [
+        203
+      ],
+      "WeaponClass": "Ranged",
+      "WeaponSubtype": "Cannon",
+      "BaseATK": 15,
+      "ATKMax": 188,
+      "ATKType": "Slash",
+      "CRI": 0.22,
+      "CRD": 2,
+      "PassiveEffectsDescKey": "SKILL_20307_DESC"
     }
   },
   {
@@ -16946,7 +17779,7 @@
         "description": "三辺の構造は女神に讃えられ、美の芸術を致命の鋭刃へと変えることを願う。",
         "demonWedgeName": null,
         "functionLabel": "遠隔武器",
-        "passiveEffectsDescription": "弾倉容量+<H>#1</>。この武器で射撃して弾薬を10発消費すると、弾倉内の残弾をすべて消費して特殊弾を1発発射し、範囲ダメージを与える。消費した弾薬1発ごとに今回のダメージが<H>#2</>上昇し、最大<H>#3</>まで上昇。さらに、この武器で敵を撃破すると、<H>#4</>の確率で弾薬を1発獲得する。",
+        "passiveEffectsDescription": "弾倉容量＋<H>#1</>。この武器で10発の弾薬を消費して射撃すると、弾倉内の残弾をすべて消費し、特殊弾を1発発射して範囲ダメージを与える。消費した弾薬1発につき、このダメージが<H>#2</>アップし、最大<H>#3</>までアップする。特殊弾が命中すると、自身の遠隔武器ダメージが<H>#4</>アップする。最大<H>#5</>回まで累積し、<H>#6</>秒間持続する。",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [
@@ -17515,7 +18348,7 @@
         "description": "그 젊은 선원은 파도가 치기 전에 늘 돛을 거두느라 바빠서, 물보라에 얼마나 많은 이야기가 숨겨져 있는지 헤아려 본 적도 없었고, 인어들의 모든 노랫가락이 그를 향하는 것도 알아차리지 못했다.",
         "demonWedgeName": null,
         "functionLabel": "원거리 무기",
-        "passiveEffectsDescription": "크리티컬 대미지+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄약 1개를 추가한다. 무기의 최대 탄약이 1개 증가할 때마다, 입힌 대미지가 <H>#2</>만큼 상승한다. 최대 <H>#3</> 상승.",
+        "passiveEffectsDescription": "크리티컬 대미지+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄환 1개를 추가한다. 무기의 최대 탄약이 1개 증가할 때마다, 입힌 대미지가 <H>#2</>만큼 상승한다. 최대 <H>#3</> 상승.",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [
@@ -18090,7 +18923,7 @@
         "description": "꿈 속 차가운 강에 비춰진 달을 휘저으니, 빛나는 검 끝에 세월이 흘러가네.",
         "demonWedgeName": null,
         "functionLabel": "원거리 무기",
-        "passiveEffectsDescription": "스킬 지속+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄약 1개를 추가한다. 빛 속성 캐릭터가 대미지를 입힐 때 추가 효과를 발동하면, 1단계의 공격 <H>#2</> 상승 효과를 획득한다. 지속 시간 <H>#3초</>. 최대 <H>#4</>단계 중첩. 종결 스킬을 사용할 때 모든 단계의 지속 시간을 <H>#3</>초로 리셋한다.",
+        "passiveEffectsDescription": "스킬 지속+<H>#1</>. 탄환이 환경에 명중하거나 일정 거리 비행 후, 자신의 위치로 돌아오며, 돌아온 후 탄환 1개를 추가한다. 빛 속성 캐릭터가 대미지를 입힐 때 추가 효과를 발동하면, 1단계의 공격 <H>#2</> 상승 효과를 획득한다. 지속 시간 <H>#3초</>. 최대 <H>#4</>단계 중첩. 종결 스킬을 사용할 때 모든 단계의 지속 시간을 <H>#3</>초로 리셋한다.",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [
@@ -18356,7 +19189,7 @@
         "description": "血で、黄昏の誓約を刻む。",
         "demonWedgeName": null,
         "functionLabel": "遠隔武器",
-        "passiveEffectsDescription": "弾丸装填速度+<H>#1</>。弾を装填すると、<H>#3</>秒間攻撃速度が<H>#2</>アップする。他の武器に切り替えると効果は失われる。",
+        "passiveEffectsDescription": "発動確率＋<H>#1</>。対象に命中すると、その対象がこの武器から受けるダメージが<H>#2</>アップする。最大<H>#3</>回まで累積する。",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [
@@ -20273,7 +21106,7 @@
         "description": "Venez, parcourons ensemble les arbres creux rongés par le temps et traversons les forêts couvertes de sucre glace. Puis, entourés de notes et de cartes à jouer, prenons place à ce banquet tout droit sorti d’un conte de fées.",
         "demonWedgeName": null,
         "functionLabel": "Armes à distance",
-        "passiveEffectsDescription": "Vitesse d’attaque +<H>#1</>. Tirer une flèche pendant la 3e phase de charge augmente le Rayon de l’explosion de <H>#3</> pendant <H>#4</> s.",
+        "passiveEffectsDescription": "Vitesse d’attaque +<H>#1</>. Tirer une flèche pendant la 3e phase de charge augmente la Portée d’explosion de <H>#3</> pendant <H>#4</> s.",
         "affinityName": null,
         "archiveName": null,
         "typeCompatibilityNames": [

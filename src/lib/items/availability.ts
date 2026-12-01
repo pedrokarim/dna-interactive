@@ -26,11 +26,15 @@ const theatreRotations = (theatreRotationsJson as { rotations: TheatreRotation[]
 
 /** Notes de version officielles 1.7 « Towards the Dawn ». */
 const SRC_V17 = "https://steamcommunity.com/games/3950020/announcements/detail/692023294602250674";
+/** Avis officiel de mise à jour 1.8 « Where the Whistle Calls ». */
+const SRC_V18 = "https://duetnightabyss.dna-panstudio.com/en/#/news/content?id=9481";
 
 /** Ouvertures annoncées hors théâtre. */
 const ANNOUNCED_AVAILABILITY: Record<string, { availableAt: string; sourceUrl: string }> = {
   // « The Hatter's Banquet – Availability: November 10, 2026, 10:00 (UTC+8) ».
   "weapons-20605": { availableAt: "2026-11-10T02:00:00.000Z", sourceUrl: SRC_V17 },
+  // « Flame Within Iron – Availability: Permanently available from 10:00 on December 22, 2026 (server time) ».
+  "weapons-20307": { availableAt: "2026-12-22T02:00:00.000Z", sourceUrl: SRC_V18 },
 };
 
 const firstTheatreStartById = new Map<string, string>();

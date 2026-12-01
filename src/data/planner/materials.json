@@ -1469,6 +1469,20 @@
     "rarity": 5,
     "href": "/items/drafts/draft-151738"
   },
+  "draft:151739": {
+    "name": {
+      "DE": "Blaze – Refinement",
+      "EN": "Blaze – Refinement",
+      "ES": "Blaze – Refinement",
+      "FR": "Ardeur · Raffinement",
+      "JP": "灼熱・精錬",
+      "KR": "작열·정련",
+      "TC": "熾灼·精煉"
+    },
+    "icon": "/assets/items/drafts/T_Draft_Mod_Mephisto01_Red.png",
+    "rarity": 5,
+    "href": "/items/drafts/draft-151739"
+  },
   "draft:151741": {
     "name": {
       "DE": "Feuerglut · Nirwana",
@@ -1804,6 +1818,20 @@
     "icon": "/assets/items/drafts/T_Draft_Mod_Mephisto01_Orange.png",
     "rarity": 5,
     "href": "/items/drafts/draft-151768"
+  },
+  "draft:151769": {
+    "name": {
+      "DE": "Blaze – Impetus",
+      "EN": "Blaze – Impetus",
+      "ES": "Blaze – Impetus",
+      "FR": "Ardeur · Fulgurance",
+      "JP": "灼熱・攻勢",
+      "KR": "작열·공세",
+      "TC": "熾灼·攻勢"
+    },
+    "icon": "/assets/items/drafts/T_Draft_Mod_Mephisto01_Orange.png",
+    "rarity": 5,
+    "href": "/items/drafts/draft-151769"
   },
   "draft:151801": {
     "name": {
@@ -3925,7 +3953,7 @@
       "EN": "Endless Enigma",
       "ES": "Espada Metálica",
       "FR": "Énigme insoluble",
-      "JP": "メタルブレード",
+      "JP": "解なき謎",
       "KR": "답 없는 수수께끼",
       "TC": "無解謎題"
     },
@@ -4325,6 +4353,20 @@
     "rarity": 5,
     "href": "/items/drafts/draft-910604"
   },
+  "draft:910699": {
+    "name": {
+      "DE": "Metall-Katana",
+      "EN": "Unfathomed Zenith",
+      "ES": "Katana Metálica",
+      "FR": "Ignorance des limites",
+      "JP": "限界無明",
+      "KR": "미답의 경지",
+      "TC": "限界無明"
+    },
+    "icon": "/assets/items/drafts/T_Draft_Katana_Yemei.png",
+    "rarity": 5,
+    "href": "/items/drafts/draft-910699"
+  },
   "draft:920101": {
     "name": {
       "DE": "Entropische Singularität",
@@ -4380,6 +4422,20 @@
     "icon": "/assets/items/drafts/T_Draft_Pistol_Shengxue.png",
     "rarity": 5,
     "href": "/items/drafts/draft-920104"
+  },
+  "draft:920105": {
+    "name": {
+      "DE": "The Genius's Rhapsody",
+      "EN": "The Genius's Rhapsody",
+      "ES": "The Genius's Rhapsody",
+      "FR": "Rhapsodie d’un génie",
+      "JP": "天才の狂想",
+      "KR": "천재의 광상곡",
+      "TC": "天才的狂想"
+    },
+    "icon": "/assets/items/drafts/T_Draft_Pistol_Tiancai.png",
+    "rarity": 5,
+    "href": "/items/drafts/draft-920105"
   },
   "draft:920201": {
     "name": {
@@ -4534,6 +4590,20 @@
     "icon": "/assets/items/drafts/T_Draft_Cannon_Huozhe.png",
     "rarity": 5,
     "href": "/items/drafts/draft-920306"
+  },
+  "draft:920307": {
+    "name": {
+      "DE": "Flame Within Iron",
+      "EN": "Flame Within Iron",
+      "ES": "Flame Within Iron",
+      "FR": "Brasier d’acier",
+      "JP": "鉄火砲",
+      "KR": "용융된 강철",
+      "TC": "融火於鐵"
+    },
+    "icon": "/assets/items/drafts/T_Draft_Cannon_Ronghuo.png",
+    "rarity": 5,
+    "href": "/items/drafts/draft-920307"
   },
   "draft:920401": {
     "name": {
@@ -6397,6 +6467,20 @@
     "rarity": 4,
     "href": "/items/mods/mods-41738"
   },
+  "mod:41739": {
+    "name": {
+      "FR": "Ardeur · Raffinement",
+      "EN": "Blaze – Refinement",
+      "DE": "Blaze – Refinement",
+      "ES": "Blaze – Refinement",
+      "JP": "灼熱・精錬",
+      "KR": "작열·정련",
+      "TC": "熾灼·精煉"
+    },
+    "icon": "/assets/items/mods/T_Mod_Mephisto01_Red.png",
+    "rarity": 4,
+    "href": "/items/mods/mods-41739"
+  },
   "mod:41741": {
     "name": {
       "FR": "Ardeur · Nirvana",
@@ -6732,6 +6816,20 @@
     "icon": "/assets/items/mods/T_Mod_Mephisto01_Orange.png",
     "rarity": 4,
     "href": "/items/mods/mods-41768"
+  },
+  "mod:41769": {
+    "name": {
+      "FR": "Ardeur · Fulgurance",
+      "EN": "Blaze – Impetus",
+      "DE": "Blaze – Impetus",
+      "ES": "Blaze – Impetus",
+      "JP": "灼熱・攻勢",
+      "KR": "작열·공세",
+      "TC": "熾灼·攻勢"
+    },
+    "icon": "/assets/items/mods/T_Mod_Mephisto01_Orange.png",
+    "rarity": 4,
+    "href": "/items/mods/mods-41769"
   },
   "mod:41801": {
     "name": {
@@ -8777,6 +8875,20 @@
     "rarity": 5,
     "href": "/items/mods/mods-51738"
   },
+  "mod:51739": {
+    "name": {
+      "FR": "Ardeur · Raffinement",
+      "EN": "Blaze – Refinement",
+      "DE": "Blaze – Refinement",
+      "ES": "Blaze – Refinement",
+      "JP": "灼熱・精錬",
+      "KR": "작열·정련",
+      "TC": "熾灼·精煉"
+    },
+    "icon": "/assets/items/mods/T_Mod_Mephisto01_Red.png",
+    "rarity": 5,
+    "href": "/items/mods/mods-51739"
+  },
   "mod:51741": {
     "name": {
       "FR": "Ardeur · Nirvana",
@@ -9112,6 +9224,20 @@
     "icon": "/assets/items/mods/T_Mod_Mephisto01_Orange.png",
     "rarity": 5,
     "href": "/items/mods/mods-51768"
+  },
+  "mod:51769": {
+    "name": {
+      "FR": "Ardeur · Fulgurance",
+      "EN": "Blaze – Impetus",
+      "DE": "Blaze – Impetus",
+      "ES": "Blaze – Impetus",
+      "JP": "灼熱・攻勢",
+      "KR": "작열·공세",
+      "TC": "熾灼·攻勢"
+    },
+    "icon": "/assets/items/mods/T_Mod_Mephisto01_Orange.png",
+    "rarity": 5,
+    "href": "/items/mods/mods-51769"
   },
   "mod:51801": {
     "name": {
@@ -11236,6 +11362,20 @@
       "JP": "想いの欠片・カミラ",
       "KR": "아이디어 조각·카밀라",
       "TC": "思緒片段·卡蜜拉"
+    },
+    "icon": null,
+    "rarity": 5,
+    "href": null
+  },
+  "res:1003203": {
+    "name": {
+      "FR": "Fragment de pensée : Katya",
+      "EN": "Thought: Katya",
+      "JP": "想いの欠片・カーチャ",
+      "KR": "아이디어 조각·카지아",
+      "TC": "思緒片段·卡嘉",
+      "DE": "Thought: Katya",
+      "ES": "Thought: Katya"
     },
     "icon": null,
     "rarity": 5,
@@ -13379,7 +13519,7 @@
       "KR": "열혼 활시위",
       "TC": "裂魂的弓弦"
     },
-    "icon": "/assets/items/resources/T_Range_Weapon_Part02.png",
+    "icon": "/assets/items/resources/T_Melee_Weapon_Part03.png",
     "rarity": 5,
     "href": "/items/resources/resources-12103"
   },
@@ -13393,7 +13533,7 @@
       "KR": "열혼 상단 활대",
       "TC": "裂魂的上弓臂"
     },
-    "icon": "/assets/items/resources/T_Range_Weapon_Part03.png",
+    "icon": "/assets/items/resources/T_Melee_Weapon_Part01.png",
     "rarity": 5,
     "href": "/items/resources/resources-12104"
   },
@@ -13407,7 +13547,7 @@
       "KR": "열혼 하단 활대",
       "TC": "裂魂的下弓臂"
     },
-    "icon": "/assets/items/resources/T_Range_Weapon_Part01.png",
+    "icon": "/assets/items/resources/T_Melee_Weapon_Part01.png",
     "rarity": 5,
     "href": "/items/resources/resources-12105"
   },
@@ -14447,6 +14587,90 @@
     "rarity": 5,
     "href": "/items/resources/resources-12180"
   },
+  "res:12181": {
+    "name": {
+      "FR": "Rhapsodie d’un génie : Verrou",
+      "EN": "The Genius's Rhapsody: Bolt",
+      "JP": "天才の狂想の銃把",
+      "KR": "천재의 광상곡 방아쇠",
+      "TC": "天才的狂想的槍機",
+      "DE": "The Genius's Rhapsody: Bolt",
+      "ES": "The Genius's Rhapsody: Bolt"
+    },
+    "icon": "/assets/items/resources/T_Range_Weapon_Part02.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-12181"
+  },
+  "res:12182": {
+    "name": {
+      "FR": "Rhapsodie d’un génie : Armature",
+      "EN": "The Genius's Rhapsody: Frame",
+      "JP": "天才の狂想の銃底",
+      "KR": "천재의 광상곡 총신",
+      "TC": "天才的狂想的槍身",
+      "DE": "The Genius's Rhapsody: Frame",
+      "ES": "The Genius's Rhapsody: Frame"
+    },
+    "icon": "/assets/items/resources/T_Range_Weapon_Part03.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-12182"
+  },
+  "res:12183": {
+    "name": {
+      "FR": "Rhapsodie d’un génie : Canon",
+      "EN": "The Genius's Rhapsody: Barrel",
+      "JP": "天才の狂想の銃身",
+      "KR": "천재의 광상곡 총열",
+      "TC": "天才的狂想的槍管",
+      "DE": "The Genius's Rhapsody: Barrel",
+      "ES": "The Genius's Rhapsody: Barrel"
+    },
+    "icon": "/assets/items/resources/T_Range_Weapon_Part01.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-12183"
+  },
+  "res:12184": {
+    "name": {
+      "FR": "Brasier d’acier : Verrou",
+      "EN": "Flame Within Iron: Bolt",
+      "JP": "鉄火砲の銃把",
+      "KR": "용융된 강철 방아쇠",
+      "TC": "融火於鐵的槍機",
+      "DE": "Flame Within Iron: Bolt",
+      "ES": "Flame Within Iron: Bolt"
+    },
+    "icon": "/assets/items/resources/T_Range_Weapon_Part02.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-12184"
+  },
+  "res:12185": {
+    "name": {
+      "FR": "Brasier d’acier : Armature",
+      "EN": "Flame Within Iron: Frame",
+      "JP": "鉄火砲の銃底",
+      "KR": "용융된 강철 총신",
+      "TC": "融火於鐵的槍身",
+      "DE": "Flame Within Iron: Frame",
+      "ES": "Flame Within Iron: Frame"
+    },
+    "icon": "/assets/items/resources/T_Range_Weapon_Part03.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-12185"
+  },
+  "res:12186": {
+    "name": {
+      "FR": "Brasier d’acier : Canon",
+      "EN": "Flame Within Iron: Barrel",
+      "JP": "鉄火砲の銃身",
+      "KR": "용융된 강철 총열",
+      "TC": "融火於鐵的槍管",
+      "DE": "Flame Within Iron: Barrel",
+      "ES": "Flame Within Iron: Barrel"
+    },
+    "icon": "/assets/items/resources/T_Range_Weapon_Part01.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-12186"
+  },
   "res:15002": {
     "name": {
       "FR": "Prototype : Conflit perpétuel",
@@ -14494,7 +14718,7 @@
       "FR": "Prototype : Énigme insoluble",
       "EN": "Prototype: Endless Enigma",
       "ES": "Prototipo: Nocturno — Espada",
-      "JP": "夜想・片手剣の原型",
+      "JP": "解なき謎の原型",
       "KR": "답 없는 수수께끼의 원형",
       "TC": "無解謎題的原型",
       "DE": "Prototype: Endless Enigma"
@@ -14516,6 +14740,20 @@
     "icon": "/assets/items/resources/T_Weapon_Claymore_Zaie.png",
     "rarity": 5,
     "href": "/items/resources/resources-15006"
+  },
+  "res:15008": {
+    "name": {
+      "FR": "Prototype : Ignorance des limites",
+      "EN": "Prototype: Unfathomed Zenith",
+      "ES": "Prototipo: Nocturno — Katana",
+      "JP": "限界無明の原型",
+      "KR": "미답의 경지의 원형",
+      "TC": "限界無明的原型",
+      "DE": "Prototype: Unfathomed Zenith"
+    },
+    "icon": "/assets/items/resources/T_Weapon_Katana_Zaie.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-15008"
   },
   "res:15014": {
     "name": {
@@ -14586,6 +14824,20 @@
     "icon": "/assets/items/resources/T_Weapon_Piece_Claymore_Zaie.png",
     "rarity": 5,
     "href": "/items/resources/resources-15018"
+  },
+  "res:15020": {
+    "name": {
+      "FR": "Éveil de forge : Katana",
+      "EN": "Forging Insight: Katana",
+      "ES": "Perspicacia Forjada: Katana",
+      "JP": "溶鋳・太刀の悟り",
+      "KR": "대도 용해의 깨달음",
+      "TC": "熔鑄太刀的領悟",
+      "DE": "Forging Insight: Katana"
+    },
+    "icon": "/assets/items/resources/T_Weapon_Piece_Katana_Zaie.png",
+    "rarity": 5,
+    "href": "/items/resources/resources-15020"
   },
   "res:15026": {
     "name": {
@@ -15643,7 +15895,7 @@
       "EN": "Endless Enigma",
       "DE": "Metallschwert",
       "ES": "Espada Metálica",
-      "JP": "メタルブレード",
+      "JP": "解なき謎",
       "KR": "답 없는 수수께끼",
       "TC": "無解謎題"
     },
@@ -16043,6 +16295,20 @@
     "rarity": 5,
     "href": "/items/weapons/weapons-10604"
   },
+  "weapon:10699": {
+    "name": {
+      "FR": "Ignorance des limites",
+      "EN": "Unfathomed Zenith",
+      "DE": "Metall-Katana",
+      "ES": "Katana Metálica",
+      "JP": "限界無明",
+      "KR": "미답의 경지",
+      "TC": "限界無明"
+    },
+    "icon": "/assets/items/weapons/T_Head_Katana_Yemei.png",
+    "rarity": 5,
+    "href": "/items/weapons/weapons-10699"
+  },
   "weapon:20101": {
     "name": {
       "FR": "Singularité entropique",
@@ -16098,6 +16364,20 @@
     "icon": "/assets/items/weapons/T_Head_Pistol_Shengxue.png",
     "rarity": 5,
     "href": "/items/weapons/weapons-20104"
+  },
+  "weapon:20105": {
+    "name": {
+      "FR": "Rhapsodie d’un génie",
+      "EN": "The Genius's Rhapsody",
+      "DE": "The Genius's Rhapsody",
+      "ES": "The Genius's Rhapsody",
+      "JP": "天才の狂想",
+      "KR": "천재의 광상곡",
+      "TC": "天才的狂想"
+    },
+    "icon": "/assets/items/weapons/T_Head_Pistol_Tiancai.png",
+    "rarity": 5,
+    "href": "/items/weapons/weapons-20105"
   },
   "weapon:20201": {
     "name": {
@@ -16252,6 +16532,20 @@
     "icon": "/assets/items/weapons/T_Head_Cannon_Huozhe.png",
     "rarity": 5,
     "href": "/items/weapons/weapons-20306"
+  },
+  "weapon:20307": {
+    "name": {
+      "FR": "Brasier d’acier",
+      "EN": "Flame Within Iron",
+      "DE": "Flame Within Iron",
+      "ES": "Flame Within Iron",
+      "JP": "鉄火砲",
+      "KR": "용융된 강철",
+      "TC": "融火於鐵"
+    },
+    "icon": "/assets/items/weapons/T_Head_Cannon_Ronghuo.png",
+    "rarity": 5,
+    "href": "/items/weapons/weapons-20307"
   },
   "weapon:20401": {
     "name": {

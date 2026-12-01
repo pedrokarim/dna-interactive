@@ -450,7 +450,7 @@
           "EN": "Additional Skill DMG of the character's element +50%.\nAt maximum [Inquiry] stacks, when Skill DMG triggers a Bonus Effect, also deals 3500% Calamity DMG to enemies within 3m of the target. This counts as Skill DMG, with its DMG bonus calculated as [Skill Speed - 100%]. This effect can trigger at most once every 1 seconds.",
           "FR": "Dégâts de compétence supplémentaires de votre attribut +50%. Lorsque [Recherche] atteint le nombre maximal de cumuls, les Dégâts de compétence qui déclenchent un Effet supplémentaire infligent également 3500% dégâts de calamité aux ennemis dans un rayon de 3 m autour de la cible. Ces dégâts sont considérés comme des Dégâts de compétence et leur bonus de dégâts est calculé selon [Vitesse de compétence - 100 %]. Cet effet peut se déclencher au maximum une fois toutes les 1 s.",
           "JP": "自身と同じ属性のスキル追加ダメージ+50%。\n[探求]の重複数が最大の時、追加効果を獲得する：スキルダメージで追加効果が発動すると、対象から半径3m以内の敵に3500%の災厄ダメージを与える。このダメージはスキルダメージとみなされ、キャラクターのスキル速度に応じて上昇する。上昇倍率は[スキル速度のステータス値-100%]となる。最大で1秒に1回発動する。",
-          "KR": "자체 속성 스킬 추가 대미지+50%.\n[탐구] 최대 중첩 단계 도달 시 추가 효과를 획득한다. 스킬 대미지로 추가 효과 발동 시 대상 반경 3m 내의 적에게 재앙 대미지를 3500% 입힌다. 해당 대미지는 스킬 대미지로 간주되며, 캐릭터의 스킬 속도에 따라 상승한다. 상승 배율은 [스킬 위력 속성치-100%]이며, 1초마다 최대 1회 발동한다.",
+          "KR": "자체 속성 스킬 추가 대미지+50%.\n[탐구] 최대 중첩 단계 도달 시 추가 효과를 획득한다. 스킬 대미지로 추가 효과 발동 시 대상 반경 3m 내의 적에게 재앙 대미지를 3500% 입힌다. 해당 대미지는 스킬 대미지로 간주되며, 캐릭터의 스킬 속도에 따라 상승한다. 상승 배율은 [스킬 속도 속성치-100%]이며, 1초마다 최대 1회 발동한다.",
           "TC": "自屬性技能追加傷害+50%。\n[求索]滿層時額外獲得效果：技能傷害觸發額外效果時，對目標半徑3米內的敵人造成3500%災厄傷害，視為技能傷害，該傷害基於角色技能速度提高，提高倍率為[技能速度屬性值-100%]，每1秒最多觸發1次。"
         },
         "attrs": null
@@ -527,7 +527,7 @@
         "desc": {
           "EN": "Gain 80 Calamity each time a Summon is brought onto the field.",
           "FR": "Chaque invocation d’un familier confère 80 points de calamité.",
-          "JP": "召喚ユニットを召喚時、80の災厄値を獲得する",
+          "JP": "召喚ユニットを召喚時、80の災厄値を獲得する。",
           "KR": "소환물을 소환할 시, 자신이 재앙도를 80 획득한다.",
           "TC": "召喚召喚物時，自身獲得80點災厄值。"
         },
@@ -576,8 +576,8 @@
         },
         "desc": {
           "EN": "Gain 1 Calamity when a Summon deals damage.",
-          "FR": "Lorsque les familiers infligent des dégâts, confère 1 points de calamité.",
-          "JP": "召喚ユニットがダメージを与えた時、1の災厄値を獲得する",
+          "FR": "Lorsque les familiers infligent des dégâts, vous obtenez 1 points de calamité.",
+          "JP": "召喚ユニットがダメージを与えた時、1の災厄値を獲得する。",
           "KR": "소환물이 대미지를 입힐 시, 자신이 재앙도를 1 획득한다.",
           "TC": "召喚物造成傷害時，自身獲得1點災厄值。"
         },
@@ -1378,6 +1378,469 @@
           "JP": "[炎に身を捧げる]効果中、自身の近接同調武器のクリティカル率、クリティカルダメージ、発動確率が陰りし業火の該当属性の25%相当アップする。",
           "KR": "[파멸의 불꽃] 효과 상태 시, 자신의 근접 동조 무기의 크리티컬 확률, 크리티컬 대미지, 발동 확률이 상승한다. 상승 수치: 쇠락한 권세 대응 속성의 25%.",
           "TC": "處於[烈火焚身]效果時，自身近戰同律武器的暴擊率、暴擊傷害、觸發概率獲得提升。數值為權火將熄對應屬性的25%。"
+        },
+        "attrs": null
+      }
+    ]
+  },
+  "weapons-10699": {
+    "weaponId": 10699,
+    "nodes": [
+      {
+        "id": 10699001,
+        "level": 0,
+        "branch": 1,
+        "unlock": [],
+        "cost": null,
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Katana_Zaie.png",
+        "name": {
+          "EN": "Zenith – Blindness",
+          "FR": "Limite – Aveuglement",
+          "JP": "限界・盲目",
+          "KR": "한계·맹목",
+          "TC": "限界·盲目"
+        },
+        "desc": {
+          "EN": "Dealing damage with this weapon grants you 1 Calamity. Calamity is capped at 100.\nWhen Calamity reaches 100, 100 Calamity is consumed to grant 1 stacks of [Tempered]: Ranged Weapon damage +10% for 10s. [Tempered] has a maximum of 5 stacks. Gaining a stack refreshes the duration.",
+          "FR": "Lorsque cette arme inflige des dégâts, vous obtenez 1 points de calamité. Le maximum de calamité est de 100 points.\nLorsque vous atteignez 100 points de calamité, 100 points sont consommés et vous obtenez 1 cumuls d’[Affûtage]. [Affûtage] est cumulable jusqu’à 5 fois et augmente les DGT d’arme à distance de 10% pendant 10 s. Obtenir de nouveaux cumuls réinitialise la durée.",
+          "JP": "この武器でダメージを与えると、災厄値を1獲得する。災厄値の上限は100。\n 災厄値が100に達すると、100消費し、自身は[研鑽]を1スタック獲得する。最大5スタックまで。遠隔武器の与ダメージが10%アップし、10秒間持続する。獲得時に持続時間がリセットされる。",
+          "KR": "이 무기로 대미지를 입힐 시 재앙도를 1 획득한다(최대치 100).\n재앙도가 100에 도달하면 재앙도 100을 소모해 자신이 [연마] 1단계를 획득한다. 최대 5단계 중첩. 원거리 무기로 입히는 대미지가 10% 상승한다. 지속 시간 10초, 획득 시 지속 시간이 리셋된다.",
+          "TC": "使用此武器造成傷害時，獲得1點災厄值。災厄值上限為100點。\n災厄值達到100時，消耗100點災厄值，自身獲得1層[磨礪]：最多5層，遠端武器造成的傷害提高10%，持續10秒，獲得時刷新持續時間。"
+        },
+        "attrs": null
+      },
+      {
+        "id": 10699002,
+        "level": 1,
+        "branch": 1,
+        "unlock": [
+          10699001
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 202,
+            "num": 2
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Katana_Zaie.png",
+        "name": {
+          "EN": "Zenith – Fluctuation",
+          "FR": "Limite – Vibration",
+          "JP": "限界・波動",
+          "KR": "한계·파동",
+          "TC": "限界·波動"
+        },
+        "desc": {
+          "EN": "Dealing CRIT Damage using a ranged weapon grants you 1 Calamity.",
+          "FR": "Lorsqu’une arme à distance inflige un coup critique, vous obtenez 1 points de calamité.",
+          "JP": "遠隔武器のダメージがクリティカルになった時、災厄値を1獲得する。",
+          "KR": "원거리 무기로 크리티컬 대미지를 입힐 시 재앙도를 1 획득한다.",
+          "TC": "遠端武器造成的傷害暴擊時，獲得1點災厄值。"
+        },
+        "attrs": null
+      },
+      {
+        "id": 10699003,
+        "level": 1,
+        "branch": 2,
+        "unlock": [
+          10699001
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 202,
+            "num": 2
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Katana_Zaie.png",
+        "name": {
+          "EN": "Unfathomed – Meditation",
+          "FR": "Ignorance – Méditation",
+          "JP": "無明・瞑想",
+          "KR": "미지·명상",
+          "TC": "無明·冥想"
+        },
+        "desc": {
+          "EN": "When Ranged Weapon damage triggers a bonus effect, gains 1 Calamity.",
+          "FR": "Lorsqu’un Effet supplémentaire est déclenché par les dégâts d’une arme à distance, vous obtenez 1 points de calamité.",
+          "JP": "遠隔武器のダメージで追加効果が発動した時、災厄値を1獲得する。",
+          "KR": "원거리 무기로 대미지를 입혀 추가 효과 발동 시 재앙도를 1 획득한다.",
+          "TC": "遠端武器造成的傷害觸發額外效果時，獲得1點災厄值。"
+        },
+        "attrs": null
+      },
+      {
+        "id": 10699004,
+        "level": 2,
+        "branch": 1,
+        "unlock": [
+          10699002
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 20027,
+            "num": 4
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Chongying.png",
+        "name": {
+          "EN": "Zenith – Perception",
+          "FR": "Limite – Perception",
+          "JP": "限界・感知",
+          "KR": "한계·감지",
+          "TC": "限界·感知"
+        },
+        "desc": null,
+        "attrs": [
+          {
+            "attrName": "HyperTriggerRate",
+            "rate": 1.8,
+            "value": null,
+            "rateZone": null
+          }
+        ]
+      },
+      {
+        "id": 10699005,
+        "level": 2,
+        "branch": 2,
+        "unlock": [
+          10699003
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 20027,
+            "num": 4
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_ATK.png",
+        "name": {
+          "EN": "Unfathomed – Deadly Combat",
+          "FR": "Ignorance – Combat",
+          "JP": "無明・搏殺",
+          "KR": "미지·사투",
+          "TC": "無明·搏殺"
+        },
+        "desc": {
+          "EN": "Character ATK +90%",
+          "FR": "ATQ du personnage +90%",
+          "JP": "キャラ攻撃力+90%",
+          "KR": "캐릭터 공격력+90%",
+          "TC": "角色攻擊+90%"
+        },
+        "attrs": [
+          {
+            "attrName": "ATK",
+            "rate": 0.9,
+            "value": null,
+            "rateZone": null
+          }
+        ]
+      },
+      {
+        "id": 10699006,
+        "level": 3,
+        "branch": 1,
+        "unlock": [
+          10699004
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 202,
+            "num": 2
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Katana_Zaie.png",
+        "name": {
+          "EN": "Zenith – Edge",
+          "FR": "Limite – Seuil",
+          "JP": "限界・境界",
+          "KR": "한계·경계",
+          "TC": "限界·邊界"
+        },
+        "desc": {
+          "EN": "[Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Explosion Range also increases by 2.25.",
+          "FR": "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Portée d’explosion des armes à distance +2.25.",
+          "JP": "[研鑽]に追加効果：スタック数の上限+5。さらに、遠隔武器の爆発範囲が2.25拡大する。",
+          "KR": "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 원거리 무기의 폭발 범위가 2.25 증가한다.",
+          "TC": "[磨礪]額外獲得效果：層數上限+5。且遠端武器爆炸範圍增加2.25。"
+        },
+        "attrs": null
+      },
+      {
+        "id": 10699007,
+        "level": 3,
+        "branch": 2,
+        "unlock": [
+          10699005
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 202,
+            "num": 2
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Katana_Zaie.png",
+        "name": {
+          "EN": "Unfathomed – Limit Break",
+          "FR": "Ignorance – Dépassement",
+          "JP": "無明・限界突破",
+          "KR": "미지·돌파",
+          "TC": "無明·破限"
+        },
+        "desc": {
+          "EN": "[Tempered] gains additional effects: Its stack cap increases by 5. Standard Ranged Weapon Beam Length also increases by 90%.",
+          "FR": "[Affûtage] confère également les effets suivants : limite de cumuls +5 et Longueur du rayon des armes à distance standards +90%.",
+          "JP": "[研鑽]に追加効果：スタック数の上限+5。さらに、通常遠隔武器の射線の長さが90%延長される。",
+          "KR": "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 일반 원거리 무기의 광선 길이가 90% 증가한다.",
+          "TC": "[磨礪]額外獲得效果：層數上限+5。且普通遠端武器射線長度增加90%。"
+        },
+        "attrs": null
+      },
+      {
+        "id": 10699008,
+        "level": 4,
+        "branch": 1,
+        "unlock": [
+          10699006
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 20027,
+            "num": 4
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_BonusDamage.png",
+        "name": {
+          "EN": "Zenith – Pursuit Slash",
+          "FR": "Limite – Traque",
+          "JP": "限界・追斬",
+          "KR": "한계·추살",
+          "TC": "限界·追斬"
+        },
+        "desc": {
+          "EN": "The character's own element deals +35% additional damage.",
+          "FR": "Dégâts supplémentaires de l’attribut +35%.",
+          "JP": "自属性追加ダメージ+35%",
+          "KR": "자체 속성 추가 대미지+35%",
+          "TC": "自屬性追加傷害+35%"
+        },
+        "attrs": null
+      },
+      {
+        "id": 10699009,
+        "level": 4,
+        "branch": 2,
+        "unlock": [
+          10699007
+        ],
+        "cost": [
+          {
+            "id": 15008,
+            "num": 30
+          },
+          {
+            "id": 15032,
+            "num": 90
+          },
+          {
+            "id": 15037,
+            "num": 15
+          },
+          {
+            "id": 20027,
+            "num": 4
+          },
+          {
+            "id": 15026,
+            "num": 50
+          },
+          {
+            "id": 15027,
+            "num": 50
+          }
+        ],
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Morale.png",
+        "name": {
+          "EN": "Unfathomed – Valour",
+          "FR": "Ignorance – Vaillance",
+          "JP": "無明・奮勇",
+          "KR": "미지·분전",
+          "TC": "無明·奮勇"
+        },
+        "desc": null,
+        "attrs": [
+          {
+            "attrName": "StrongValue",
+            "rate": null,
+            "value": 0.6,
+            "rateZone": null
+          }
+        ]
+      },
+      {
+        "id": 10699010,
+        "level": 5,
+        "branch": 1,
+        "unlock": [
+          10699008,
+          10699009
+        ],
+        "cost": null,
+        "icon": "/assets/items/potentials/T_Rouge_Talent_Katana_Zaie.png",
+        "name": {
+          "EN": "Zenith – Mind's Eye",
+          "FR": "Limite – Œil intérieur",
+          "JP": "限界・心眼",
+          "KR": "한계·심안",
+          "TC": "限界·心眼"
+        },
+        "desc": {
+          "EN": "Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.\nWhen [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by 50% of Unfathomed Zenith's ATK.\nWhen [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by 25% of Unfathomed Zenith's CRIT Damage.\nWhen [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by 25% of Unfathomed Zenith's CRIT Chance.",
+          "FR": "Chaque obtention d’[Affûtage] remplit le chargeur et fait apparaître une [Caisse de munitions].\nÀ 5 cumuls d’[Affûtage], l’ATQ des armes à distance standards augmente (hors Armes de Consonance), d’une valeur correspondant à 50% de la stat correspondante d’Ignorance des limites.\nÀ 10 cumuls d’[Affûtage], les DGT CRIT des armes à distance standards augmentent d’une valeur correspondant à 25% de la stat correspondante d’Ignorance des limites.\nÀ 15 cumuls d’[Affûtage], le Taux CRIT des armes à distance standards augmente d’une valeur correspondant à 25% de la stat correspondante d’Ignorance des limites.",
+          "JP": "[研鑽]を獲得するたびに、弾倉を補充し、弾薬箱を1つ生成する。\n[研鑽]のスタック数が5に達すると、通常遠距離武器の攻撃力が上昇する（同調武器を除く）。上昇量は限界無明の該当ステータスの50%となる。\n[研鑽]のスタック数が10に達すると、通常遠距離武器のクリティカルダメージが上昇する。上昇量は限界無明の該当ステータスの25%となる。\n[研鑽]のスタック数が15に達すると、通常遠距離武器のクリティカル率が上昇する。上昇量は限界無明の該当ステータスの25%となる。",
+          "KR": "[연마]를 획득할 때마다 탄창을 채우고 탄약 상자 1개를 생성한다.\n[연마]가 5단계에 도달하면 일반 원거리 무기의 공격력이 상승한다(동조 무기 제외). 상승 수치: 미답의 경지의 대응 속성 50%.\n[연마]가 10단계에 도달하면 일반 원거리 무기의 크리티컬 대미지가 상승한다. 상승 수치: 미답의 경지의 대응 속성 25%.\n[연마]가 15단계에 도달하면 일반 원거리 무기의 크리티컬 확률이 상승한다. 상승 수치: 미답의 경지의 대응 속성 25%.",
+          "TC": "每次獲得[磨礪]時，填充彈匣，並生成一個彈藥箱；\n[磨礪]層數達到5層時，普通遠端武器攻擊力提高（不包含同律武器），提高值為限界無明的對應屬性的50%；\n[磨礪]層數達到10層時，普通遠端武器的暴擊傷害提高，提高值為限界無明的對應屬性的25%；\n[磨礪]層數達到15層時，普通遠端武器的暴擊率提高，提高值為限界無明的對應屬性的25%。"
         },
         "attrs": null
       }

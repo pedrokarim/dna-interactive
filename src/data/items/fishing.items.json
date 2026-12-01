@@ -27869,5 +27869,168 @@
       "Type": "Ordinary",
       "ResourceSType": "FishingLure"
     }
+  },
+  {
+    "id": "fishing-5210500",
+    "categoryId": "fishing",
+    "modId": 5210500,
+    "archiveId": null,
+    "stats": {
+      "rarity": 4,
+      "polarity": null,
+      "maxLevel": null,
+      "cost": null,
+      "openVersion": null,
+      "releaseVersion": null
+    },
+    "textKeys": {
+      "modNameKey": "RESOURCE_NAME_5210500",
+      "descriptionKey": "RESOURCE_DESC_5210500",
+      "demonWedgeKey": null,
+      "functionKey": "RESOURCE_FUNCTION_FISHINGLURE_2",
+      "passiveEffectsDescKey": null,
+      "affinityNameKey": null,
+      "archiveNameKey": null
+    },
+    "affinity": {
+      "id": null,
+      "nameKey": null,
+      "char": null,
+      "icon": {
+        "gamePath": null,
+        "publicPath": null,
+        "placeholderPath": null,
+        "candidates": [],
+        "allMatches": []
+      }
+    },
+    "typeCompatibility": {
+      "applicationType": null,
+      "textKeys": [],
+      "tags": []
+    },
+    "tolerance": {
+      "baseCost": null,
+      "costChange": null,
+      "maxLevel": 0,
+      "valuesByLevel": {
+        "0": null
+      }
+    },
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/AngLingFish/T_FishingLure_Special_4",
+      "publicPath": "/assets/items/fishing/T_FishingLure_Special_4.png",
+      "placeholderPath": null,
+      "candidates": [
+        "T_FishingLure_Special_4",
+        "FishingLure_Special_4"
+      ],
+      "allMatches": [
+        "research_data/Output/Exports/EM/Content/UI/Texture/Dynamic/Atlas/AngLingFish/T_FishingLure_Special_4.png"
+      ]
+    },
+    "scaling": {
+      "defaultLevel": 0,
+      "maxLevel": 0,
+      "availableLevels": [
+        0
+      ],
+      "valuesByLevel": {
+        "0": {}
+      },
+      "attributesByLevel": {
+        "0": []
+      }
+    },
+    "translations": {
+      "DE": {
+        "modName": "All Fish Shall Bow",
+        "description": "This legendary bait is every angler's dream, guaranteeing a catch during Auto-Fishing regardless of your fishing level.",
+        "demonWedgeName": null,
+        "functionLabel": "Seltener Köder zum Angeln.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "EN": {
+        "modName": "All Fish Shall Bow",
+        "description": "This legendary bait is every angler's dream, guaranteeing a catch during Auto-Fishing regardless of your fishing level.",
+        "demonWedgeName": null,
+        "functionLabel": "Rare bait used for Fishing.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "ES": {
+        "modName": "All Fish Shall Bow",
+        "description": "This legendary bait is every angler's dream, guaranteeing a catch during Auto-Fishing regardless of your fishing level.",
+        "demonWedgeName": null,
+        "functionLabel": "Cebo raro para pescar",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "FR": {
+        "modName": "Pour les pêcher tous",
+        "description": "Appât légendaire qui, lors de la pêche automatique, garantit une pêche réussie quel que soit le niveau. Un outil dont rêve tout pêcheur.",
+        "demonWedgeName": null,
+        "functionLabel": "Appât rare utilisé pour la pêche.",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "JP": {
+        "modName": "万魚臣服",
+        "description": "伝説の釣り餌。オート釣りの際、レベルに関係なく必ず釣りに成功する。すべての釣り人が夢にまで見る逸品。",
+        "demonWedgeName": null,
+        "functionLabel": "「釣り」に使用する希少なエサ。",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "KR": {
+        "modName": "만어의 굴복",
+        "description": "낚시꾼이라면 누구나 꿈꾸는 전설 속 미끼. 자동 낚시를 할 때 레벨에 상관없이 반드시 성공하게 해 주는 비장의 도구다.",
+        "demonWedgeName": null,
+        "functionLabel": "낚시에 사용되는 희귀 미끼",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      },
+      "TC": {
+        "modName": "萬魚臣服",
+        "description": "傳說中的魚餌，自動釣魚時，可以無視等級必定釣魚成功，是每一個釣魚客夢寐以求的利器。",
+        "demonWedgeName": null,
+        "functionLabel": "用於釣魚的稀有魚餌",
+        "passiveEffectsDescription": null,
+        "affinityName": null,
+        "archiveName": null,
+        "typeCompatibilityNames": []
+      }
+    },
+    "fields": {
+      "AccessKey": "T.RT_40",
+      "DetailDes": "RESOURCE_DESC_5210500",
+      "ExcludeCollect": true,
+      "ExcludeCollectServer": true,
+      "FunctionDes": "RESOURCE_FUNCTION_FISHINGLURE_2",
+      "Icon": "/Game/UI/Texture/Dynamic/Atlas/AngLingFish/T_FishingLure_Special_4",
+      "IpDes": "RESOURCE_TEXT_5210500",
+      "ItemArchiveType": 1,
+      "MaterialClassify": 6,
+      "Rarity": 4,
+      "ResourceId": 5210500,
+      "ResourceName": "RESOURCE_NAME_5210500",
+      "ResourceValue": -1,
+      "Sound": "SOUND_ITEM_NORMAL",
+      "Type": "Ordinary",
+      "ResourceSType": "FishingLure"
+    }
   }
 ]

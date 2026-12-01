@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-10-20T09:38:32.101Z",
-  "characterCount": 33,
+  "generatedAt": "2026-12-01T18:49:34.899Z",
+  "characterCount": 34,
   "availableLanguages": [
     "DE",
     "EN",
@@ -72,6 +72,10 @@
     {
       "key": "Jiaohui",
       "nameKey": "Camp_Name_Jiaohui"
+    },
+    {
+      "key": "Tongmeng",
+      "nameKey": "Camp_Name_Tongmeng"
     },
     {
       "key": "Yehang",

@@ -1,0 +1,53 @@
+{
+  "weaponId": "weapons-20105",
+  "demonWedges": {
+    "slots": [
+      {
+        "position": 1,
+        "itemId": "mods-53801",
+        "track": 2
+      },
+      {
+        "position": 2,
+        "itemId": "mods-53111",
+        "track": 1
+      },
+      {
+        "position": 3,
+        "itemId": "mods-53008",
+        "track": null
+      },
+      {
+        "position": 4,
+        "itemId": "mods-53005",
+        "track": 4
+      },
+      {
+        "position": 5,
+        "itemId": "mods-53011",
+        "track": 4
+      },
+      {
+        "position": 6,
+        "itemId": "mods-53012",
+        "track": 4
+      },
+      {
+        "position": 7,
+        "itemId": "mods-53004",
+        "track": 4
+      },
+      {
+        "position": 8,
+        "itemId": "mods-43006",
+        "track": null
+      }
+    ],
+    "affinity": null,
+    "note": {
+      "FR": "Chance de déclenchement et Tir multiple : la première fait tirer à l'arme ses projectiles supplémentaires et alimente le passif Ça chauffe ! de Katya, le second sert son intron II. Entrave en 4 étoiles sur la case 8, pour tenir dans la Tolérance. Six Track-Shift Modules, aucun sur les cases 3 et 8.",
+      "EN": "Trigger Probability and Multishot: the first makes the weapon fire its extra bullets and feeds Katya's It's on Fire! passive, the second serves her Intron II. A 4-star Trammel on slot 8, to fit within Tolerance. Six Track-Shift Modules, none on slots 3 and 8."
+    }
+  },
+  "note": {}
+}

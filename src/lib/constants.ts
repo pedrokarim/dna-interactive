@@ -126,7 +126,7 @@ export const NAVIGATION = {
  * Version du jeu couverte par le site (pastille de la topbar). À monter à
  * chaque patch : elle n'est écrite que là.
  */
-export const GAME_VERSION = "1.7";
+export const GAME_VERSION = "1.8";
 
 /** Année d'ouverture du site, pour le copyright (l'année de fin est calculée). */
 export const SITE_LAUNCH_YEAR = 2025;

@@ -16,6 +16,70 @@
         30
       ]
     },
+    "UI_DNASEASONDUNGEON_TYPE_DEFENCE": {
+      "name": {
+        "FR": "Défense (+ de Pièces de la Faille)",
+        "EN": "Defence (+Labyrinth Coins)",
+        "JP": "ガード／迷境古銭をより多く獲得",
+        "KR": "방어/더 많은 아공간 주화",
+        "TC": "扼守/更多迷境古幣",
+        "DE": "Defence (+Labyrinth Coins)",
+        "ES": "Defence (+Labyrinth Coins)"
+      },
+      "focus": null,
+      "levels": [
+        0,
+        0
+      ]
+    },
+    "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE": {
+      "name": {
+        "FR": "Expulsion (+ d’équipement transcendant)",
+        "EN": "Expulsion (+Transcendence Gear)",
+        "JP": "退治／昇華装備をより多く獲得",
+        "KR": "격퇴/더 많은 승화 장비",
+        "TC": "驅離/更多升華裝備",
+        "DE": "Expulsion (+Transcendence Gear)",
+        "ES": "Expulsion (+Transcendence Gear)"
+      },
+      "focus": null,
+      "levels": [
+        0,
+        0
+      ]
+    },
+    "UI_DNASEASONDUNGEON_TYPE_SURVIVAL": {
+      "name": {
+        "FR": "Exploration (+ d’EXP de transcendance)",
+        "EN": "Expedition (+Transcendence EXP)",
+        "JP": "探検／昇華経験値をより多く獲得",
+        "KR": "탐험/더 많은 승화 경험치",
+        "TC": "探險/更多升華經驗",
+        "DE": "Expedition (+Transcendence EXP)",
+        "ES": "Expedition (+Transcendence EXP)"
+      },
+      "focus": null,
+      "levels": [
+        0,
+        0
+      ]
+    },
+    "UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO": {
+      "name": {
+        "FR": "Précaution (+ de matériaux de perfectionnement)",
+        "EN": "Hedge (+Masterworking Materials)",
+        "JP": "サバイバル／精錬素材をより多く獲得",
+        "KR": "생존/더 많은 재련 재료",
+        "TC": "避險/更多精鍛材料",
+        "DE": "Hedge (+Masterworking Materials)",
+        "ES": "Hedge (+Masterworking Materials)"
+      },
+      "focus": null,
+      "levels": [
+        0,
+        0
+      ]
+    },
     "UI_DUNGEON_TYPE_CAPTURE": {
       "name": {
         "FR": "Capture",
@@ -604,6 +668,15 @@
       "JP": "漁業協会",
       "KR": "어업협회",
       "TC": "漁業協會"
+    },
+    "Shop_Guild": {
+      "FR": "Boutique",
+      "EN": "Guild Shop",
+      "ES": "Tienda",
+      "JP": "協会ショップ",
+      "KR": "길드 상점",
+      "TC": "協會商店",
+      "DE": "Guild Shop"
     },
     "Shop_Main": {
       "FR": "Boutique",
@@ -1743,6 +1816,16 @@
         "Walnut"
       ]
     },
+    "draft:151739": {
+      "activities": [],
+      "access": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Shop_Rouge",
+        "Walnut"
+      ]
+    },
     "draft:151741": {
       "activities": [],
       "access": [
@@ -1974,6 +2057,16 @@
       ]
     },
     "draft:151768": {
+      "activities": [],
+      "access": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Shop_Rouge",
+        "Walnut"
+      ]
+    },
+    "draft:151769": {
       "activities": [],
       "access": [
         "Shop_Main",
@@ -3430,6 +3523,12 @@
         "Walnut"
       ]
     },
+    "draft:910699": {
+      "activities": [],
+      "access": [
+        "Walnut"
+      ]
+    },
     "draft:920101": {
       "activities": [],
       "access": [
@@ -3452,6 +3551,13 @@
       "activities": [],
       "access": [
         "Walnut"
+      ]
+    },
+    "draft:920105": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Shop_Abyss"
       ]
     },
     "draft:920201": {
@@ -3516,6 +3622,12 @@
       ]
     },
     "draft:920306": {
+      "activities": [],
+      "access": [
+        "Walnut"
+      ]
+    },
+    "draft:920307": {
       "activities": [],
       "access": [
         "Walnut"
@@ -4285,6 +4397,7 @@
     },
     "mod:41321": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4299,6 +4412,7 @@
     },
     "mod:41322": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4313,6 +4427,7 @@
     },
     "mod:41323": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4327,6 +4442,7 @@
     },
     "mod:41324": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4341,6 +4457,7 @@
     },
     "mod:41325": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4355,6 +4472,7 @@
     },
     "mod:41326": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4369,6 +4487,7 @@
     },
     "mod:41331": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4383,6 +4502,7 @@
     },
     "mod:41332": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4397,6 +4517,7 @@
     },
     "mod:41333": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4411,6 +4532,7 @@
     },
     "mod:41334": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4425,6 +4547,7 @@
     },
     "mod:41335": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -4439,6 +4562,7 @@
     },
     "mod:41336": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5297,6 +5421,21 @@
         "Walnut"
       ]
     },
+    "mod:41739": {
+      "activities": [
+        "UI_DUNGEON_TYPE_DEFENCE",
+        "UI_DUNGEON_TYPE_DEFENCEPRO"
+      ],
+      "access": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Dungeon_ModTab_65",
+        "Dungeon",
+        "Convert",
+        "Walnut"
+      ]
+    },
     "mod:41741": {
       "activities": [
         "UI_DUNGEON_TYPE_DEFENCE",
@@ -5633,6 +5772,21 @@
         "Walnut"
       ]
     },
+    "mod:41769": {
+      "activities": [
+        "UI_DUNGEON_TYPE_DEFENCE",
+        "UI_DUNGEON_TYPE_DEFENCEPRO"
+      ],
+      "access": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Dungeon_ModTab_65",
+        "Dungeon",
+        "Convert",
+        "Walnut"
+      ]
+    },
     "mod:41801": {
       "activities": [
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
@@ -5791,6 +5945,7 @@
     },
     "mod:41911": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5804,6 +5959,7 @@
     },
     "mod:41921": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5817,6 +5973,7 @@
     },
     "mod:41922": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5830,6 +5987,7 @@
     },
     "mod:41931": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5854,6 +6012,7 @@
     },
     "mod:41941": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5878,6 +6037,7 @@
     },
     "mod:41951": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5891,6 +6051,7 @@
     },
     "mod:41952": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5904,6 +6065,7 @@
     },
     "mod:41961": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -5917,6 +6079,7 @@
     },
     "mod:41962": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -6093,6 +6256,7 @@
     },
     "mod:42421": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEF_EXTERMINATE",
         "UI_DUNGEON_TYPE_DEF_EXTERMINATE"
       ],
       "access": [
@@ -7274,6 +7438,16 @@
         "Walnut"
       ]
     },
+    "mod:51739": {
+      "activities": [],
+      "access": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Dungeon",
+        "Walnut"
+      ]
+    },
     "mod:51741": {
       "activities": [],
       "access": [
@@ -7505,6 +7679,16 @@
       ]
     },
     "mod:51768": {
+      "activities": [],
+      "access": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Dungeon",
+        "Walnut"
+      ]
+    },
+    "mod:51769": {
       "activities": [],
       "access": [
         "Shop_Main",
@@ -8896,6 +9080,7 @@
     },
     "res:10009": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_SURVIVAL",
         "UI_DUNGEON_TYPE_SURVIVAL"
       ],
       "access": [
@@ -8905,6 +9090,7 @@
     },
     "res:10010": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_SURVIVAL",
         "UI_DUNGEON_TYPE_SURVIVAL"
       ],
       "access": [
@@ -8916,6 +9102,7 @@
     },
     "res:10011": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_SURVIVAL",
         "UI_DUNGEON_TYPE_SURVIVAL"
       ],
       "access": [
@@ -9189,6 +9376,13 @@
       ]
     },
     "res:1003202": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Shop_Main"
+      ]
+    },
+    "res:1003203": {
       "activities": [],
       "access": [
         "Walnut",
@@ -10899,6 +11093,48 @@
         "Convert_For_WP"
       ]
     },
+    "res:12181": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Convert_For_WP"
+      ]
+    },
+    "res:12182": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Convert_For_WP"
+      ]
+    },
+    "res:12183": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Convert_For_WP"
+      ]
+    },
+    "res:12184": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Convert_For_WP"
+      ]
+    },
+    "res:12185": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Convert_For_WP"
+      ]
+    },
+    "res:12186": {
+      "activities": [],
+      "access": [
+        "Walnut",
+        "Convert_For_WP"
+      ]
+    },
     "res:15002": {
       "activities": [],
       "access": [
@@ -10954,6 +11190,17 @@
         "Text_IronSurvival"
       ]
     },
+    "res:15008": {
+      "activities": [],
+      "access": [
+        "Dungeon",
+        "Shop_Abyss",
+        "Shop_Main",
+        "Forging",
+        "ImpressionShop",
+        "Text_IronSurvival"
+      ]
+    },
     "res:15014": {
       "activities": [],
       "access": [
@@ -10999,6 +11246,17 @@
       ]
     },
     "res:15018": {
+      "activities": [],
+      "access": [
+        "Dungeon",
+        "Shop_Abyss",
+        "Shop_Main",
+        "Forging",
+        "ImpressionShop",
+        "Text_SellWeapon"
+      ]
+    },
+    "res:15020": {
       "activities": [],
       "access": [
         "Dungeon",
@@ -11083,7 +11341,8 @@
         "Shop_Abyss",
         "Shop_Main",
         "Forging",
-        "ImpressionShop"
+        "ImpressionShop",
+        "Shop_Guild"
       ]
     },
     "res:15032": {
@@ -11096,7 +11355,8 @@
         "Shop_Abyss",
         "Shop_Main",
         "Forging",
-        "ImpressionShop"
+        "ImpressionShop",
+        "Shop_Guild"
       ]
     },
     "res:15034": {
@@ -11109,7 +11369,8 @@
         "Shop_Abyss",
         "Shop_Main",
         "Forging",
-        "ImpressionShop"
+        "ImpressionShop",
+        "Shop_Guild"
       ]
     },
     "res:15035": {
@@ -11122,7 +11383,8 @@
         "Shop_Abyss",
         "Shop_Main",
         "Forging",
-        "ImpressionShop"
+        "ImpressionShop",
+        "Shop_Guild"
       ]
     },
     "res:15036": {
@@ -11135,7 +11397,8 @@
         "Shop_Abyss",
         "Shop_Main",
         "Forging",
-        "ImpressionShop"
+        "ImpressionShop",
+        "Shop_Guild"
       ]
     },
     "res:15037": {
@@ -11148,7 +11411,8 @@
         "Shop_Abyss",
         "Shop_Main",
         "Forging",
-        "ImpressionShop"
+        "ImpressionShop",
+        "Shop_Guild"
       ]
     },
     "res:20002": {
@@ -11217,6 +11481,7 @@
     },
     "res:20013": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEFENCE",
         "UI_DUNGEON_TYPE_DEFENCE",
         "UI_DUNGEON_TYPE_SYNTHESIS",
         "UI_DUNGEON_TYPE_SYNTHESISII",
@@ -11283,6 +11548,7 @@
     },
     "res:20021": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEFENCE",
         "UI_DUNGEON_TYPE_DEFENCE"
       ],
       "access": [
@@ -11297,6 +11563,7 @@
     },
     "res:20024": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_DEFENCE",
         "UI_DUNGEON_TYPE_DEFENCE"
       ],
       "access": [
@@ -11393,6 +11660,7 @@
     },
     "res:2012": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO",
         "UI_DUNGEON_TYPE_SURVIVALPRO"
       ],
       "access": [
@@ -11402,6 +11670,7 @@
     },
     "res:2013": {
       "activities": [
+        "UI_DNASEASONDUNGEON_TYPE_SURVIVALPRO",
         "UI_DUNGEON_TYPE_SURVIVALPRO"
       ],
       "access": [

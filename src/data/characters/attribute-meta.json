@@ -320,6 +320,60 @@
       "KR": "슬라이드 공격 속도",
       "TC": "滑行攻擊速度"
     },
+    "BonusDamage_Dark": {
+      "FR": "Dégâts Umbro supplémentaires",
+      "EN": "Umbro Additional DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "闇属性追撃ダメージ",
+      "KR": "어둠 속성 추가 대미지",
+      "TC": "暗屬性追傷"
+    },
+    "BonusDamage_Fire": {
+      "FR": "Dégâts Pyro supplémentaires",
+      "EN": "Pyro Additional DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "火属性追撃ダメージ",
+      "KR": "불 속성 추가 대미지",
+      "TC": "火屬性追傷"
+    },
+    "BonusDamage_Light": {
+      "FR": "Dégâts Lumino supplémentaires",
+      "EN": "Lumino Additional DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "光属性追撃ダメージ",
+      "KR": "빛 속성 추가 대미지",
+      "TC": "光屬性追傷"
+    },
+    "BonusDamage_Thunder": {
+      "FR": "Dégâts Électro supplémentaires",
+      "EN": "Electro Additional DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "雷属性追撃ダメージ",
+      "KR": "번개 속성 추가 대미지",
+      "TC": "雷屬性追傷"
+    },
+    "BonusDamage_Water": {
+      "FR": "Dégâts Hydro supplémentaires",
+      "EN": "Hydro Additional DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "水属性追撃ダメージ",
+      "KR": "물 속성 추가 대미지",
+      "TC": "水屬性追傷"
+    },
+    "BonusDamage_Wind": {
+      "FR": "Dégâts Anémo supplémentaires",
+      "EN": "Anemo Additional DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "風属性追撃ダメージ",
+      "KR": "바람 속성 추가 대미지",
+      "TC": "風屬性追傷"
+    },
     "BulletConver": {
       "FR": "Conversion de munitions",
       "EN": "Ammo Conversion Rate",
@@ -419,6 +473,33 @@
       "KR": "모든 속성 관통",
       "TC": "全屬性穿透"
     },
+    "DamageRate_Melee_Normal": {
+      "FR": "DGT d’arme de mêlée",
+      "EN": "Melee Weapon DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "近接武器ダメージ",
+      "KR": "근접 무기 대미지",
+      "TC": "近戰武器傷害"
+    },
+    "DamageRate_NoTag_S0DamageRate": {
+      "FR": "Dégâts infligés (Au pays des rêves)",
+      "EN": "Damage Dealt (Into Slumber)",
+      "DE": null,
+      "ES": null,
+      "JP": "与ダメージ（夢見る世界）",
+      "KR": "입히는 대미지(꿈의 세계로)",
+      "TC": "造成傷害（步入夢鄉）"
+    },
+    "DamageRate_Ranged_Normal": {
+      "FR": "DGT d’arme à distance",
+      "EN": "Ranged Weapon DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "遠隔武器ダメージ",
+      "KR": "원거리 무기 대미지",
+      "TC": "遠端武器傷害"
+    },
     "DamageRate_Skill_Almighty": {
       "FR": "Pénétration de compétence",
       "EN": "Skill DMG PEN",
@@ -437,6 +518,24 @@
       "KR": "입히는 스킬 대미지",
       "TC": "造成技能傷害"
     },
+    "DamageRate_Summon_Normal": {
+      "FR": "Dégâts d’invocation",
+      "EN": "Summon DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "召喚ユニットダメージ",
+      "KR": "소환물 대미지",
+      "TC": "召喚物傷害"
+    },
+    "DamageRate_Weapon_Normal": {
+      "FR": "DGT d’arme infligés",
+      "EN": "Weapon DMG Dealt",
+      "DE": null,
+      "ES": null,
+      "JP": "武器ダメージを与える",
+      "KR": "입히는 무기 대미지",
+      "TC": "造成武器傷害"
+    },
     "DamagedRate": {
       "FR": "Dégâts subis",
       "EN": "Damage Received",
@@ -445,6 +544,24 @@
       "JP": "被ダメージ",
       "KR": "받는 대미지",
       "TC": "受到的傷害"
+    },
+    "DamagedRate_NoTag_Individual": {
+      "FR": "Dégâts subis",
+      "EN": "Damage Taken",
+      "DE": null,
+      "ES": null,
+      "JP": "被ダメージ",
+      "KR": "받는 대미지",
+      "TC": "受到傷害"
+    },
+    "DarkDamageRate": {
+      "FR": "Bonus de Dégâts Umbro",
+      "EN": "Umbro Damage Boost",
+      "DE": null,
+      "ES": null,
+      "JP": "闇属性ダメージアップ",
+      "KR": "어둠 속성 대미지 상승",
+      "TC": "暗屬性傷害提升"
     },
     "DropDistance": {
       "FR": "Portée ramassage auto",
@@ -482,6 +599,15 @@
       "KR": "낙하 공격 대미지",
       "TC": "下落攻擊傷害"
     },
+    "FireDamageRate": {
+      "FR": "Bonus de Dégâts Pyro",
+      "EN": "Pyro Damage Boost",
+      "DE": null,
+      "ES": null,
+      "JP": "火属性ダメージアップ",
+      "KR": "불 속성 대미지 상승",
+      "TC": "火屬性傷害提升"
+    },
     "HeavyAttackRate": {
       "FR": "Dégâts d’attaque chargée",
       "EN": "Charged Attack DMG",
@@ -499,6 +625,24 @@
       "JP": "のけ反り時間短縮",
       "KR": "피격 시간 가속",
       "TC": "受擊時間加速"
+    },
+    "HpRecoverValue": {
+      "FR": "Régénération de PV",
+      "EN": "HP Restoration",
+      "DE": null,
+      "ES": null,
+      "JP": "HP回復",
+      "KR": "HP 회복",
+      "TC": "生命回復"
+    },
+    "HpRecoverValueModifierRate": {
+      "FR": "Bonus de récupération de PV",
+      "EN": "HP Recovery Boost",
+      "DE": null,
+      "ES": null,
+      "JP": "HP回復量増幅",
+      "KR": "HP 회복 증폭",
+      "TC": "生命恢復增幅"
     },
     "HyperTriggerConvertRate": {
       "FR": "Conversion de Surabondance",
@@ -535,6 +679,15 @@
       "JP": "レベル上限",
       "KR": "최고 레벨",
       "TC": "等級上限"
+    },
+    "LightDamageRate": {
+      "FR": "Bonus de Dégâts Lumino",
+      "EN": "Lumino Damage Boost",
+      "DE": null,
+      "ES": null,
+      "JP": "光属性ダメージアップ",
+      "KR": "빛 속성 대미지 상승",
+      "TC": "光屬性傷害提升"
     },
     "MagazineCapacity": {
       "FR": "Capacité du chargeur",
@@ -743,6 +896,15 @@
       "KR": "격양",
       "TC": "昂揚"
     },
+    "ThunderDamageRate": {
+      "FR": "Bonus de Dégâts Électro",
+      "EN": "Electro Damage Boost",
+      "DE": null,
+      "ES": null,
+      "JP": "雷属性ダメージアップ",
+      "KR": "번개 속성 대미지 상승",
+      "TC": "雷屬性傷害提升"
+    },
     "TriggerEsRate": {
       "FR": "Dégâts infligés aux boucliers lors d’un Effet supplémentaire : Tranchant",
       "EN": "Shield Reduce on Bonus Effect: Slash",
@@ -760,6 +922,42 @@
       "JP": "貫通追加効果発動時のHPへの与ダメージ",
       "KR": "관통 추가 효과 발동 시 HP에 대한 대미지",
       "TC": "觸發貫穿額外效果時對生命傷害"
+    },
+    "TriggerProbModifierRate_CMelee": {
+      "FR": "Chance de déclenchement des armes de mêlée standards",
+      "EN": "Standard Melee Weapon Trigger Probability",
+      "DE": null,
+      "ES": null,
+      "JP": "通常近接武器の発動確率",
+      "KR": "일반 근접 무기 발동 확률",
+      "TC": "普通近戰武器觸發概率"
+    },
+    "TriggerProbModifierRate_CRanged": {
+      "FR": "Chance de déclenchement des armes à distance standards",
+      "EN": "Standard Ranged Weapon Trigger Probability",
+      "DE": null,
+      "ES": null,
+      "JP": "通常遠隔武器の発動確率",
+      "KR": "일반 원거리 무기 발동 확률",
+      "TC": "普通遠端武器觸發概率"
+    },
+    "TriggerProbModifierRate_UMelee": {
+      "FR": "Chance de déclenchement des armes de mêlée de Consonance",
+      "EN": "Melee Consonance Weapon Trigger Probability",
+      "DE": null,
+      "ES": null,
+      "JP": "同調近接武器の発動確率",
+      "KR": "근접 동조 무기 발동 확률",
+      "TC": "同律近戰武器觸發概率"
+    },
+    "TriggerProbModifierRate_URanged": {
+      "FR": "Chance de déclenchement des armes à distance de Consonance",
+      "EN": "Ranged Consonance Weapon Trigger Probability",
+      "DE": null,
+      "ES": null,
+      "JP": "同調遠隔武器の発動確率",
+      "KR": "원거리 동조 무기 발동 확률",
+      "TC": "同律遠端武器觸發概率"
     },
     "TriggerProbModifierValue": {
       "FR": "Chance de déclenchement d’arme",
@@ -779,6 +977,96 @@
       "KR": "발동 확률",
       "TC": "觸發機率"
     },
+    "WalkSpeedModifier": {
+      "FR": "Vitesse de déplacement",
+      "EN": "Movement Speed",
+      "DE": null,
+      "ES": null,
+      "JP": "移動速度",
+      "KR": "이동 속도",
+      "TC": "移動速度"
+    },
+    "WaterDamageRate": {
+      "FR": "Bonus de Dégâts Hydro",
+      "EN": "Hydro Damage Boost",
+      "DE": null,
+      "ES": null,
+      "JP": "水属性ダメージアップ",
+      "KR": "물 속성 대미지 상승",
+      "TC": "水屬性傷害提升"
+    },
+    "WeaponATKModifierRate_CMelee": {
+      "FR": "ATQ des armes de mêlée standards",
+      "EN": "Standard Melee Weapon ATK",
+      "DE": null,
+      "ES": null,
+      "JP": "通常近接武器攻撃力",
+      "KR": "일반 근접 무기 공격력",
+      "TC": "普通近戰武器攻擊力"
+    },
+    "WeaponATKModifierRate_CRanged": {
+      "FR": "ATQ des armes à distance standards",
+      "EN": "Standard Ranged Weapon ATK",
+      "DE": null,
+      "ES": null,
+      "JP": "通常遠隔武器攻撃力",
+      "KR": "일반 원거리 무기 공격력",
+      "TC": "普通遠端武器攻擊力"
+    },
+    "WeaponATKModifierRate_UMelee": {
+      "FR": "ATQ des armes de mêlée de Consonance",
+      "EN": "Melee Consonance Weapon ATK",
+      "DE": null,
+      "ES": null,
+      "JP": "同調近接武器攻撃力",
+      "KR": "근접 동조 무기 공격력",
+      "TC": "同律近戰武器攻擊力"
+    },
+    "WeaponATKModifierRate_URanged": {
+      "FR": "ATQ des armes à distance de Consonance",
+      "EN": "Ranged Consonance Weapon ATK",
+      "DE": null,
+      "ES": null,
+      "JP": "同調遠隔武器攻撃力",
+      "KR": "원거리 동조 무기 공격력",
+      "TC": "同律遠端武器攻擊力"
+    },
+    "WeaponCRDModifierRate_CMelee": {
+      "FR": "DGT CRIT des armes de mêlée standards",
+      "EN": "Standard Melee Weapon CRIT DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "通常近接武器クリティカルダメージ",
+      "KR": "일반 근접 무기 크리티컬 대미지",
+      "TC": "普通近戰武器暴擊傷害"
+    },
+    "WeaponCRDModifierRate_CRanged": {
+      "FR": "DGT CRIT des armes à distance standards",
+      "EN": "Standard Ranged Weapon CRIT DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "通常遠隔武器クリティカルダメージ",
+      "KR": "일반 원거리 무기 크리티컬 대미지",
+      "TC": "普通遠端武器暴擊傷害"
+    },
+    "WeaponCRDModifierRate_UMelee": {
+      "FR": "DGT CRIT des armes de mêlée de Consonance",
+      "EN": "Melee Consonance Weapon CRIT DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "同調近接武器クリティカルダメージ",
+      "KR": "근접 동조 무기 크리티컬 대미지",
+      "TC": "同律近戰武器暴擊傷害"
+    },
+    "WeaponCRDModifierRate_URanged": {
+      "FR": "DGT CRIT des armes à distance de Consonance",
+      "EN": "Ranged Consonance Weapon CRIT DMG",
+      "DE": null,
+      "ES": null,
+      "JP": "同調遠隔武器クリティカルダメージ",
+      "KR": "원거리 동조 무기 크리티컬 대미지",
+      "TC": "同律遠端武器暴擊傷害"
+    },
     "WeaponCRIModifierRate": {
       "FR": "Taux CRIT (Arme)",
       "EN": "Weapon CRIT Chance",
@@ -788,6 +1076,42 @@
       "KR": "무기 크리티컬 확률",
       "TC": "武器暴擊率"
     },
+    "WeaponCRIModifierRate_CMelee": {
+      "FR": "Taux CRIT des armes de mêlée standards",
+      "EN": "Standard Melee Weapon CRIT Chance",
+      "DE": null,
+      "ES": null,
+      "JP": "通常近接武器クリティカル率",
+      "KR": "일반 근접 무기 크리티컬 확률",
+      "TC": "普通近戰武器暴擊率"
+    },
+    "WeaponCRIModifierRate_CRanged": {
+      "FR": "Taux CRIT des armes à distance standards",
+      "EN": "Standard Ranged Weapon CRIT Chance",
+      "DE": null,
+      "ES": null,
+      "JP": "通常遠隔武器クリティカル率",
+      "KR": "일반 원거리 무기 크리티컬 확률",
+      "TC": "普通遠端武器暴擊率"
+    },
+    "WeaponCRIModifierRate_UMelee": {
+      "FR": "Taux CRIT des armes de mêlée de Consonance",
+      "EN": "Melee Consonance Weapon CRIT Chance",
+      "DE": null,
+      "ES": null,
+      "JP": "同調近接武器クリティカル率",
+      "KR": "근접 동조 무기 크리티컬 확률",
+      "TC": "同律近戰武器暴擊率"
+    },
+    "WeaponCRIModifierRate_URanged": {
+      "FR": "Taux CRIT des armes à distance de Consonance",
+      "EN": "Ranged Consonance Weapon CRIT Chance",
+      "DE": null,
+      "ES": null,
+      "JP": "同調遠隔武器クリティカル率",
+      "KR": "원거리 동조 무기 크리티컬 확률",
+      "TC": "同律遠端武器暴擊率"
+    },
     "WeaponType": {
       "FR": "Type d’arme",
       "EN": "Weapon Type",
@@ -796,6 +1120,15 @@
       "JP": "武器タイプ",
       "KR": "무기 유형",
       "TC": "武器類型"
+    },
+    "WindDamageRate": {
+      "FR": "Bonus de Dégâts Anémo",
+      "EN": "Anemo Damage Boost",
+      "DE": null,
+      "ES": null,
+      "JP": "風属性ダメージアップ",
+      "KR": "바람 속성 대미지 상승",
+      "TC": "風屬性傷害提升"
     }
   }
 }

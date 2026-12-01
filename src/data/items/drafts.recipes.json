@@ -4101,24 +4101,24 @@
       "rarity": 5,
       "names": {
         "DE": "Abgrundkompass: Expedition",
-        "EN": "Abyssal Compass: Expedition",
+        "EN": "RESOURCE_NAME_IRONTICKET_Survival",
         "ES": "Brújula Abisal · Exploración",
-        "FR": "Compas abyssal : Expédition",
-        "JP": "深境コンパス・探検",
-        "KR": "심층 나침반·탐험",
-        "TC": "深境羅盤·探險"
+        "FR": "RESOURCE_NAME_IRONTICKET_Survival",
+        "JP": "RESOURCE_NAME_IRONTICKET_Survival",
+        "KR": "RESOURCE_NAME_IRONTICKET_Survival",
+        "TC": "RESOURCE_NAME_IRONTICKET_Survival"
       },
       "descriptions": {
         "DE": "Folge den Spuren des Unheils, suche die Macht, die Welt umzustürzen, und lass dich vom Kompass leiten.\nErmöglicht den Zugang zu den Abgrundaufträgen.",
-        "EN": "Follow in Calamity's wake, seek the power to overturn the world, and let the compass lead you onward.\nCan be used to enter Abyssal Commissions.",
+        "EN": "RESOURCE_DESC_IRONTICKET",
         "ES": "Sigue el rastro de la calamidad, busca el poder capaz de trastocar el mundo y deja que la brújula te guíe.\nPermite acceder a los Encargos abisales.",
-        "FR": "Suivez les traces de la calamité, cherchez le pouvoir capable de renverser le monde, et laissez le compas vous guider vers l’avant.\nPermet d’accéder aux Missions abyssales.",
-        "JP": "災厄の足跡を追い、世界を覆す力を求め、羅針盤の導きに従って進む。\n 深境依頼に入るために使用できる。",
-        "KR": "재앙의 발자취를 따라가, 세상을 뒤엎을 힘을 탐색하고, 나침반이 가리키는 방향으로 나아간다.\n심층 의뢰에 진입할 때 사용할 수 있다.",
-        "TC": "追隨災厄的腳步，尋覓傾覆世界的力量，以羅盤指引前進的方向。\n可用於進入深境委託。"
+        "FR": "RESOURCE_DESC_IRONTICKET",
+        "JP": "RESOURCE_DESC_IRONTICKET",
+        "KR": "RESOURCE_DESC_IRONTICKET",
+        "TC": "RESOURCE_DESC_IRONTICKET"
       },
       "icon": {
-        "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Coin_Zaie",
+        "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Coin_Zaie.T_Resource_Coin_Zaie",
         "publicPath": "/assets/items/drafts/T_Resource_Coin_Zaie.png",
         "placeholderPath": null
       },
@@ -4211,21 +4211,21 @@
       "rarity": 5,
       "names": {
         "DE": "Abgrundkompass: Verteidigung",
-        "EN": "Abyssal Compass: Defence",
+        "EN": "RESOURCE_NAME_IRONTICKET_Defence",
         "ES": "Brújula Abisal · Defensa",
-        "FR": "Compas abyssal : Défense",
-        "JP": "深境コンパス・ガード",
-        "KR": "심층 나침반·방어",
-        "TC": "深境羅盤·扼守"
+        "FR": "RESOURCE_NAME_IRONTICKET_Defence",
+        "JP": "RESOURCE_NAME_IRONTICKET_Defence",
+        "KR": "RESOURCE_NAME_IRONTICKET_Defence",
+        "TC": "RESOURCE_NAME_IRONTICKET_Defence"
       },
       "descriptions": {
         "DE": "Folge den Spuren des Unheils, suche die Macht, die Welt umzustürzen, und lass dich vom Kompass leiten.\nErmöglicht den Zugang zu den Abgrundaufträgen.",
-        "EN": "Follow in Calamity's wake, seek the power to overturn the world, and let the compass lead you onward.\nCan be used to enter Abyssal Commissions.",
+        "EN": "RESOURCE_DESC_IRONTICKET",
         "ES": "Sigue el rastro de la calamidad, busca el poder capaz de trastocar el mundo y deja que la brújula te guíe.\nPermite acceder a los Encargos abisales.",
-        "FR": "Suivez les traces de la calamité, cherchez le pouvoir capable de renverser le monde, et laissez le compas vous guider vers l’avant.\nPermet d’accéder aux Missions abyssales.",
-        "JP": "災厄の足跡を追い、世界を覆す力を求め、羅針盤の導きに従って進む。\n 深境依頼に入るために使用できる。",
-        "KR": "재앙의 발자취를 따라가, 세상을 뒤엎을 힘을 탐색하고, 나침반이 가리키는 방향으로 나아간다.\n심층 의뢰에 진입할 때 사용할 수 있다.",
-        "TC": "追隨災厄的腳步，尋覓傾覆世界的力量，以羅盤指引前進的方向。\n可用於進入深境委託。"
+        "FR": "RESOURCE_DESC_IRONTICKET",
+        "JP": "RESOURCE_DESC_IRONTICKET",
+        "KR": "RESOURCE_DESC_IRONTICKET",
+        "TC": "RESOURCE_DESC_IRONTICKET"
       },
       "icon": {
         "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Coin_Zaie01",
@@ -4321,21 +4321,21 @@
       "rarity": 5,
       "names": {
         "DE": "Abgrundkompass: Verteidigung",
-        "EN": "Abyssal Compass: Defence",
+        "EN": "RESOURCE_NAME_IRONTICKET_Defence",
         "ES": "Brújula Abisal · Defensa",
-        "FR": "Compas abyssal : Défense",
-        "JP": "深境コンパス・ガード",
-        "KR": "심층 나침반·방어",
-        "TC": "深境羅盤·扼守"
+        "FR": "RESOURCE_NAME_IRONTICKET_Defence",
+        "JP": "RESOURCE_NAME_IRONTICKET_Defence",
+        "KR": "RESOURCE_NAME_IRONTICKET_Defence",
+        "TC": "RESOURCE_NAME_IRONTICKET_Defence"
       },
       "descriptions": {
         "DE": "Folge den Spuren des Unheils, suche die Macht, die Welt umzustürzen, und lass dich vom Kompass leiten.\nErmöglicht den Zugang zu den Abgrundaufträgen.",
-        "EN": "Follow in Calamity's wake, seek the power to overturn the world, and let the compass lead you onward.\nCan be used to enter Abyssal Commissions.",
+        "EN": "RESOURCE_DESC_IRONTICKET",
         "ES": "Sigue el rastro de la calamidad, busca el poder capaz de trastocar el mundo y deja que la brújula te guíe.\nPermite acceder a los Encargos abisales.",
-        "FR": "Suivez les traces de la calamité, cherchez le pouvoir capable de renverser le monde, et laissez le compas vous guider vers l’avant.\nPermet d’accéder aux Missions abyssales.",
-        "JP": "災厄の足跡を追い、世界を覆す力を求め、羅針盤の導きに従って進む。\n 深境依頼に入るために使用できる。",
-        "KR": "재앙의 발자취를 따라가, 세상을 뒤엎을 힘을 탐색하고, 나침반이 가리키는 방향으로 나아간다.\n심층 의뢰에 진입할 때 사용할 수 있다.",
-        "TC": "追隨災厄的腳步，尋覓傾覆世界的力量，以羅盤指引前進的方向。\n可用於進入深境委託。"
+        "FR": "RESOURCE_DESC_IRONTICKET",
+        "JP": "RESOURCE_DESC_IRONTICKET",
+        "KR": "RESOURCE_DESC_IRONTICKET",
+        "TC": "RESOURCE_DESC_IRONTICKET"
       },
       "icon": {
         "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Coin_Zaie01",
@@ -16974,6 +16974,120 @@
     }
   },
   {
+    "id": "draft-151739",
+    "draftId": 151739,
+    "productType": "Mod",
+    "productId": 51739,
+    "productQuantity": 1,
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Mod_Mephisto01_Red.T_Draft_Mod_Mephisto01_Red",
+      "publicPath": "/assets/items/drafts/T_Draft_Mod_Mephisto01_Red.png",
+      "placeholderPath": null
+    },
+    "product": {
+      "type": "Mod",
+      "id": 51739,
+      "quantity": 1,
+      "sourceCategory": "mods",
+      "href": "/items/mods/mods-51739",
+      "rarity": 5,
+      "names": {
+        "DE": "Blaze – Refinement",
+        "EN": "Blaze – Refinement",
+        "ES": "Blaze – Refinement",
+        "FR": "Ardeur · Raffinement",
+        "JP": "灼熱・精錬",
+        "KR": "작열·정련",
+        "TC": "熾灼·精煉"
+      },
+      "descriptions": {
+        "DE": "Eine mysteriöse Komponente, die von der Alchademie hergestellt wurde. Sie kann die Kampffähigkeiten von Daimonen erheblich verbessern.",
+        "EN": "A mysterious component crafted by the Alchademy. It can significantly enhance the combat capabilities of Daimons.",
+        "ES": "Un componente misterioso creado por la Academia de Alquimia. Puede mejorar significativamente las capacidades de combate de los Daimons.",
+        "FR": "Composant mystérieux conçu par l’Académie d’Alchimie, capable d’augmenter considérablement les capacités de combat des Daimons.",
+        "JP": "帝国錬金院が作った謎のパーツ。骸の戦闘力を大幅に強化することができる。",
+        "KR": "제국 연금원에서 제작한 신비한 부품. 다이몬의 전투 능력을 크게 향상시킬 수 있다.",
+        "TC": "帝國煉金院製作的神秘元件，可以大幅提升骸的作戰能力。"
+      },
+      "icon": {
+        "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Mod/T_Mod_Mephisto01_Red.T_Mod_Mephisto01_Red",
+        "publicPath": "/assets/items/mods/T_Mod_Mephisto01_Red.png",
+        "placeholderPath": "/marker-default.svg"
+      },
+      "metadata": {}
+    },
+    "ingredients": [
+      {
+        "type": "Mod",
+        "id": 41739,
+        "quantity": 5,
+        "sourceCategory": "mods",
+        "href": "/items/mods/mods-41739",
+        "rarity": 4,
+        "names": {
+          "DE": "Blaze – Refinement",
+          "EN": "Blaze – Refinement",
+          "ES": "Blaze – Refinement",
+          "FR": "Ardeur · Raffinement",
+          "JP": "灼熱・精錬",
+          "KR": "작열·정련",
+          "TC": "熾灼·精煉"
+        },
+        "descriptions": {
+          "DE": "Eine mysteriöse Komponente, die von der Alchademie hergestellt wurde. Sie kann die Kampffähigkeiten von Daimonen erheblich verbessern.",
+          "EN": "A mysterious component crafted by the Alchademy. It can significantly enhance the combat capabilities of Daimons.",
+          "ES": "Un componente misterioso creado por la Academia de Alquimia. Puede mejorar significativamente las capacidades de combate de los Daimons.",
+          "FR": "Composant mystérieux conçu par l’Académie d’Alchimie, capable d’augmenter considérablement les capacités de combat des Daimons.",
+          "JP": "帝国錬金院が作った謎のパーツ。骸の戦闘力を大幅に強化することができる。",
+          "KR": "제국 연금원에서 제작한 신비한 부품. 다이몬의 전투 능력을 크게 향상시킬 수 있다.",
+          "TC": "帝國煉金院製作的神秘元件，可以大幅提升骸的作戰能力。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Mod/T_Mod_Mephisto01_Red.T_Mod_Mephisto01_Red",
+          "publicPath": "/assets/items/mods/T_Mod_Mephisto01_Red.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {}
+      }
+    ],
+    "crafting": {
+      "durationSec": 30,
+      "batch": true,
+      "rarity": 5,
+      "foundryCostByCoinType": {
+        "101": 50000
+      },
+      "resourceToCoinType": 102,
+      "resourceValue": 50,
+      "accessKeys": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Shop_Rouge",
+        "Walnut"
+      ],
+      "releaseVersion": 100,
+      "openVersion": null,
+      "showInBag": 1,
+      "showInDraftArchive": true
+    },
+    "fields": {
+      "Batch": true,
+      "DraftId": 151739,
+      "ProductId": 51739,
+      "ProductNum": 1,
+      "ProductType": "Mod",
+      "Rarity": 5,
+      "ReleaseVersion": 100,
+      "ResourceToCoinType": 102,
+      "ResourceValue": 50,
+      "ShowInBag": 1,
+      "ShowInDraftArchive": true,
+      "Sound": "SOUND_ITEM_PAPER",
+      "Time": 30
+    }
+  },
+  {
     "id": "draft-151741",
     "draftId": 151741,
     "productType": "Mod",
@@ -19901,6 +20015,120 @@
       "Batch": true,
       "DraftId": 151768,
       "ProductId": 51768,
+      "ProductNum": 1,
+      "ProductType": "Mod",
+      "Rarity": 5,
+      "ReleaseVersion": 100,
+      "ResourceToCoinType": 102,
+      "ResourceValue": 50,
+      "ShowInBag": 1,
+      "ShowInDraftArchive": true,
+      "Sound": "SOUND_ITEM_PAPER",
+      "Time": 30
+    }
+  },
+  {
+    "id": "draft-151769",
+    "draftId": 151769,
+    "productType": "Mod",
+    "productId": 51769,
+    "productQuantity": 1,
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Mod_Mephisto01_Orange.T_Draft_Mod_Mephisto01_Orange",
+      "publicPath": "/assets/items/drafts/T_Draft_Mod_Mephisto01_Orange.png",
+      "placeholderPath": null
+    },
+    "product": {
+      "type": "Mod",
+      "id": 51769,
+      "quantity": 1,
+      "sourceCategory": "mods",
+      "href": "/items/mods/mods-51769",
+      "rarity": 5,
+      "names": {
+        "DE": "Blaze – Impetus",
+        "EN": "Blaze – Impetus",
+        "ES": "Blaze – Impetus",
+        "FR": "Ardeur · Fulgurance",
+        "JP": "灼熱・攻勢",
+        "KR": "작열·공세",
+        "TC": "熾灼·攻勢"
+      },
+      "descriptions": {
+        "DE": "Eine mysteriöse Komponente, die von der Alchademie hergestellt wurde. Sie kann die Kampffähigkeiten von Daimonen erheblich verbessern.",
+        "EN": "A mysterious component crafted by the Alchademy. It can significantly enhance the combat capabilities of Daimons.",
+        "ES": "Un componente misterioso creado por la Academia de Alquimia. Puede mejorar significativamente las capacidades de combate de los Daimons.",
+        "FR": "Composant mystérieux conçu par l’Académie d’Alchimie, capable d’augmenter considérablement les capacités de combat des Daimons.",
+        "JP": "帝国錬金院が作った謎のパーツ。骸の戦闘力を大幅に強化することができる。",
+        "KR": "제국 연금원에서 제작한 신비한 부품. 다이몬의 전투 능력을 크게 향상시킬 수 있다.",
+        "TC": "帝國煉金院製作的神秘元件，可以大幅提升骸的作戰能力。"
+      },
+      "icon": {
+        "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Mod/T_Mod_Mephisto01_Orange.T_Mod_Mephisto01_Orange",
+        "publicPath": "/assets/items/mods/T_Mod_Mephisto01_Orange.png",
+        "placeholderPath": "/marker-default.svg"
+      },
+      "metadata": {}
+    },
+    "ingredients": [
+      {
+        "type": "Mod",
+        "id": 41769,
+        "quantity": 5,
+        "sourceCategory": "mods",
+        "href": "/items/mods/mods-41769",
+        "rarity": 4,
+        "names": {
+          "DE": "Blaze – Impetus",
+          "EN": "Blaze – Impetus",
+          "ES": "Blaze – Impetus",
+          "FR": "Ardeur · Fulgurance",
+          "JP": "灼熱・攻勢",
+          "KR": "작열·공세",
+          "TC": "熾灼·攻勢"
+        },
+        "descriptions": {
+          "DE": "Eine mysteriöse Komponente, die von der Alchademie hergestellt wurde. Sie kann die Kampffähigkeiten von Daimonen erheblich verbessern.",
+          "EN": "A mysterious component crafted by the Alchademy. It can significantly enhance the combat capabilities of Daimons.",
+          "ES": "Un componente misterioso creado por la Academia de Alquimia. Puede mejorar significativamente las capacidades de combate de los Daimons.",
+          "FR": "Composant mystérieux conçu par l’Académie d’Alchimie, capable d’augmenter considérablement les capacités de combat des Daimons.",
+          "JP": "帝国錬金院が作った謎のパーツ。骸の戦闘力を大幅に強化することができる。",
+          "KR": "제국 연금원에서 제작한 신비한 부품. 다이몬의 전투 능력을 크게 향상시킬 수 있다.",
+          "TC": "帝國煉金院製作的神秘元件，可以大幅提升骸的作戰能力。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Mod/T_Mod_Mephisto01_Orange.T_Mod_Mephisto01_Orange",
+          "publicPath": "/assets/items/mods/T_Mod_Mephisto01_Orange.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {}
+      }
+    ],
+    "crafting": {
+      "durationSec": 30,
+      "batch": true,
+      "rarity": 5,
+      "foundryCostByCoinType": {
+        "101": 50000
+      },
+      "resourceToCoinType": 102,
+      "resourceValue": 50,
+      "accessKeys": [
+        "Shop_Main",
+        "Forging",
+        "MonsterStrong",
+        "Shop_Rouge",
+        "Walnut"
+      ],
+      "releaseVersion": 100,
+      "openVersion": null,
+      "showInBag": 1,
+      "showInDraftArchive": true
+    },
+    "fields": {
+      "Batch": true,
+      "DraftId": 151769,
+      "ProductId": 51769,
       "ProductNum": 1,
       "ProductType": "Mod",
       "Rarity": 5,
@@ -49570,7 +49798,7 @@
         "EN": "Endless Enigma",
         "ES": "Espada Metálica",
         "FR": "Énigme insoluble",
-        "JP": "メタルブレード",
+        "JP": "解なき謎",
         "KR": "답 없는 수수께끼",
         "TC": "無解謎題"
       },
@@ -49579,7 +49807,7 @@
         "EN": "One of those who received the weapon was a sage, rewarded by the Father for her wisdom. Consumed by a thirst for truth, she spent countless midnights pondering the nature of the world. Again and again she sought an answer without flaw or error, yet the more she learned, the more the unknown grew before her.\nShe steeped her days in darkness and blank pages, but there could be no end to the pursuit of truth. The agony of the unknowable tore her apart. On one long night, she turned her blade upon herself — only to leave behind an unsolved enigma that would drive countless others to madness.",
         "ES": "Una espada de una mano común, hecha del metal más barato, incluso si se rompe no representa una gran pérdida.",
         "FR": "L’une des porteuses de cette arme était une sage. Père Ask récompensa son esprit. Obsédée par sa quête de vérité, elle passait nuit après nuit, seule au cœur des ténèbres, à méditer sur la véritable nature du monde, encore et encore. Elle aspirait à une conclusion parfaite, exempte de toute faille et de toute erreur. Pourtant, plus elle en apprenait, plus l’inconnu s’étendait devant elle.\n \nElle noya ses heures dans la nuit et les pages blanches, mais comment la quête de vérité pourrait-elle jamais connaître une fin ? La souffrance de l’inconnaissable finit par la déchirer. Au terme d’une longue nuit, elle mit fin à ses jours avec une lame. Quant à l’énigme insoluble qu’elle laissa derrière elle, elle en plongea bien d’autres dans la folie.",
-        "JP": "ありふれた片手剣。安価な金属で作られているので、壊れても惜しくない。",
+        "JP": "武器を手にした者の一人は、名高き賢者であった。父なる神はその思索を称え、彼女を祝福した。真理への渇望に深く囚われた彼女は、人なき真夜中に世界の真実を思索し続けた。幾度となく、繰り返し。\n彼女は一片の漏れも過ちもない、完璧な答えを求めた。しかし、知れば知るほど、未知なるものは増えていった。\n彼女は夜と白紙に時を浸し、思索の道に果てなどあるのだろうかと問い続けた。知り得ぬものへの苦悩に引き裂かれた彼女は、ある長い夜、刃を己に向け、その生涯を絶った。\nそして彼女が残した「解なき謎」は、後にさらなる人々を狂気へと引きずり込むこととなった。",
         "KR": "무기를 손에 넣은 이들 중 한 명은 현자였다. 아버지 신은 그녀의 사색을 치하했다. 진리를 향한 갈망에 사로잡힌 그녀는 사람들의 발길이 끊긴 깊은 밤마다 홀로 세계의 진실을 되짚고 또 되짚었다. 한 치의 허점도 오류도 없는 결론을 바라며 파고들었지만, 알아 갈수록 미지 또한 늘어날 뿐이었다.\n그녀는 백지 앞에서 수많은 밤을 지새웠지만, 탐구의 길에 끝이 있을 리 없었다. 끝내 알 수 없다는 고통에 무너진 그녀는 어느 긴 밤 칼날로 목숨을 끊었고, 그녀가 남긴 답 없는 수수께끼는 더 많은 이들을 광기로 몰아넣었다.",
         "TC": "獲得武器的其中一人是名智者，父神嘉獎她的思考。她深陷對真理的渴求，在夜半無人的深夜思索著世界的真相，一遍又一遍。她力求絕無疏漏與錯差的終果，可她知道的越多，未知的便越多。\n她將時間浸泡於黑夜與白紙，可求索的道路怎會有盡頭？不可知的痛苦將她撕裂，她以利刃自絕於一個漫長的夜，而她留下的無解謎題則令更多人陷入瘋狂。"
       },
@@ -49665,7 +49893,7 @@
           "EN": "Prototype: Endless Enigma",
           "ES": "Prototipo: Nocturno — Espada",
           "FR": "Prototype : Énigme insoluble",
-          "JP": "夜想・片手剣の原型",
+          "JP": "解なき謎の原型",
           "KR": "답 없는 수수께끼의 원형",
           "TC": "無解謎題的原型"
         },
@@ -55729,6 +55957,178 @@
     }
   },
   {
+    "id": "draft-910699",
+    "draftId": 910699,
+    "productType": "Weapon",
+    "productId": 10699,
+    "productQuantity": 1,
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Katana_Yemei.T_Draft_Katana_Yemei",
+      "publicPath": "/assets/items/drafts/T_Draft_Katana_Yemei.png",
+      "placeholderPath": null
+    },
+    "product": {
+      "type": "Weapon",
+      "id": 10699,
+      "quantity": 1,
+      "sourceCategory": "weapons",
+      "href": "/items/weapons/weapons-10699",
+      "rarity": 5,
+      "names": {
+        "DE": "Metall-Katana",
+        "EN": "Unfathomed Zenith",
+        "ES": "Katana Metálica",
+        "FR": "Ignorance des limites",
+        "JP": "限界無明",
+        "KR": "미답의 경지",
+        "TC": "限界無明"
+      },
+      "descriptions": {
+        "DE": "Ein gewöhnliches Katana. Aus dem billigsten Metall hergestellt, also ist es nicht schlimm, wenn es zerbricht.",
+        "EN": "One of those who received the weapon was a blind man, rewarded by the Father for his obsession. He was consumed by the quest to reach the limits of strength. Training, deadly combat, meditation — he exhausted every means he could think of to surpass himself, honing both himself and the sabre in his hand to perfection.\nBut a blade that is too sharp is also too easily broken. Faced with war, he came to understand the limits of one man's strength. He set out alone for the battlefield, where guns and cannon thundered. When the smoke cleared, no one could find the mighty blind man. All they found was a sabre broken in two.",
+        "ES": "Una katana común, forjada en metal barato, incluso si se rompe no representa una gran pérdida.",
+        "FR": "L’un des porteurs de cette arme était un homme aveugle. Père Ask récompensa son obsession. Il se consacrait corps et âme à la quête des limites de la puissance. Entraînement, combats à mort, méditation : il usa de tous les moyens imaginables pour dépasser ses propres limites, affûtant son corps et sa lame jusqu’à la perfection.\nMais une lame trop affûtée est aussi une lame trop fragile. Face à la guerre, il comprit les limites de la puissance individuelle. Seul, il se jeta sur un champ de bataille où tonnaient fusils et canons. Lorsque la fumée se dissipa, nul ne retrouva sa trace ; seule demeurait une lame brisée en deux.",
+        "JP": "武器を授かった者の一人に、盲目の男がいた。父なる神は、その執念を称えた。彼は力の極限を追い求めることに没頭し、鍛錬、死闘、瞑想と、思いつく限りのあらゆる手段で己を超えようとした。自分自身も手にした刀も、極限まで研ぎ澄ましたのである。\nしかし、鋭すぎる刀は折れやすくもある。戦争を前にして、彼は個人の力の限界を悟った。彼は一人、砲火の轟く戦場へと身を投じた。硝煙が晴れた時、あの強き盲人の姿はどこにもなく、ただ二つに折れた刀だけが残されていた。",
+        "KR": "무기를 손에 넣은 이들 중 한 명은 맹인이었고, 아버지 신은 그의 집념을 치하했다. 사내는 힘의 극한을 좇는 데 사로잡혀 있었다. 단련, 사투, 명상. 떠올릴 수 있는 모든 수단을 동원해 자신의 한계를 뛰어넘었고, 그렇게 자신과 손에 쥔 칼을 더없이 날카롭게 벼려 냈다.\n그러나 그렇게 날카롭게 벼린 칼은 정작 부러지기도 쉬웠다. 전쟁을 마주하고서야 한 사람의 힘에는 한계가 있음을 깨달은 사내는, 그럼에도 총포가 울려 퍼지는 전장으로 홀로 향했다. 자욱한 화약 연기가 걷힌 뒤, 사람들이 발견한 것은 그토록 막강한 힘을 지녔던 맹인이 아니라 두 동강 난 칼 한 자루뿐이었다.",
+        "TC": "獲得武器的其中一人是名盲人，父神嘉獎他的痴迷。他沉醉於追求力量的極限。鍛鍊、搏殺、冥想，他窮盡所有能想到的手段突破自身，將自己與手中的刀都打磨到極致。\n但過於鋒利的刀也是過於易折的刀，在戰爭面前，他意識到個人力量的極限。他隻身奔赴槍炮轟鳴的戰場，待硝煙散去，人們已找不到這位強大的盲人，只看到一把折成兩段的刀。"
+      },
+      "icon": {
+        "gamePath": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Katana_Yemei",
+        "publicPath": "/assets/items/weapons/T_Head_Katana_Yemei.png",
+        "placeholderPath": null
+      },
+      "metadata": {
+        "classType": "Melee",
+        "classTextKey": "UI_Armory_Meleeweapon",
+        "classIconGamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeClose_Combat.T_Armory_WeaponTypeClose_Combat",
+        "classIconPublicPath": "/assets/items/weapon-types/T_Armory_WeaponTypeClose_Combat.png",
+        "classLabelEn": "Melee Weapons",
+        "subtype": "Katana",
+        "subtypeNormalized": "Katana",
+        "subtypeTextKey": "WeaponType_Katana",
+        "subtypeIconGamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Katana.T_Armory_WeaponType_Katana",
+        "subtypeIconPublicPath": "/assets/items/weapon-types/T_Armory_WeaponType_Katana.png",
+        "subtypeLabelEn": "Katana",
+        "guiPathVariableName": "Yemei",
+        "weaponMaxLevel": 80,
+        "weaponToCoinType": 101,
+        "weaponValue": 10000,
+        "collectRewardExp": 400,
+        "decomposeReward": -1,
+        "sortPriority": 10699,
+        "skinApplicationTypes": [
+          106
+        ],
+        "bigIconGamePath": "/Game/UI/Texture/Dynamic/Image/Bust/Weapon/T_Bust_Katana_Yemei",
+        "bigIconPublicPath": "/assets/items/weapons/T_Bust_Katana_Yemei.png",
+        "gachaIconGamePath": "/Game/UI/Texture/Dynamic/Image/Gacha/Weapon/T_Gacha_Katana_Yemei",
+        "gachaIconPublicPath": "/assets/items/weapons/T_Gacha_Katana_Yemei.png",
+        "releaseVersion": 180,
+        "openVersion": 18
+      }
+    },
+    "ingredients": [
+      {
+        "type": "Resource",
+        "id": 15020,
+        "quantity": 5,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-15020",
+        "rarity": 5,
+        "names": {
+          "DE": "Forging Insight: Katana",
+          "EN": "Forging Insight: Katana",
+          "ES": "Perspicacia Forjada: Katana",
+          "FR": "Éveil de forge : Katana",
+          "JP": "溶鋳・太刀の悟り",
+          "KR": "대도 용해의 깨달음",
+          "TC": "熔鑄太刀的領悟"
+        },
+        "descriptions": {
+          "DE": "RESOURCE_DESC_WEAPONPIECE",
+          "EN": "RESOURCE_DESC_WEAPONPIECE",
+          "ES": "El poder siempre tiene el mismo origen, ya sea en una herramienta o en un arma. Así como la hoz nació para el trabajo, las armas de fuego para los fuegos artificiales.\nSe obtiene por medios especiales y puede usarse como material de fusión para Armas de calamidad.",
+          "FR": "Toute puissance procède d’une même source, qu’elle prenne la forme d’un outil ou d’une arme. La faux était destinée au labeur ; les armes à feu, aux feux d’artifice.\nObtenu par des moyens spéciaux. Peut servir à la fusion des Armes de calamité.",
+          "JP": "力はもとより同じ源に帰する。道具もそうであり、武器もまたそうだ。鎌は本来、労働のためのもの。銃も本来は、ひとときの花火であるはずだった。\n 特殊な手段で入手でき、カラミティアームズの製錬に使用できる。",
+          "KR": "힘이란 본래 같은 근원에서 나온다. 도구도, 병기도 마찬가지다. 낫은 본래 노동을 위한 것이고, 총은 본래 불꽃놀이여야 한다.\n특수한 경로를 통해 획득하며, 재앙 무기 용해에 사용할 수 있다.",
+          "TC": "力量本歸同源，工具是，兵器亦是。正如鐮刀本該用於勞作，槍枝本應是場煙花。\n透過特殊途徑獲取，可用於災厄武器熔煉。"
+        },
+        "icon": {
+          "gamePath": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Weapon_Piece_Katana_Zaie.T_Weapon_Piece_Katana_Zaie'",
+          "publicPath": "/assets/items/resources/T_Weapon_Piece_Katana_Zaie.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      },
+      {
+        "type": "Resource",
+        "id": 15008,
+        "quantity": 50,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-15008",
+        "rarity": 5,
+        "names": {
+          "DE": "Prototype: Unfathomed Zenith",
+          "EN": "Prototype: Unfathomed Zenith",
+          "ES": "Prototipo: Nocturno — Katana",
+          "FR": "Prototype : Ignorance des limites",
+          "JP": "限界無明の原型",
+          "KR": "미답의 경지의 원형",
+          "TC": "限界無明的原型"
+        },
+        "descriptions": {
+          "DE": "RESOURCE_DESC_HYPERWEAPONPROTOTYPE",
+          "EN": "RESOURCE_DESC_HYPERWEAPONPROTOTYPE",
+          "ES": "Uno de los prototipos legendarios de Arma de calamidad.\nSu destino fue amargo como el ajenjo, afilado como una espada de dos filos.\nSe obtiene por medios especiales y puede usarse como material de fusión para Armas de calamidad.",
+          "FR": "L’un des prototypes légendaires à l’origine des Armes de calamité.\nSon destin fut amer comme l’absinthe, acéré comme une épée à double tranchant.\nObtenu par des moyens spéciaux. Peut servir à la fusion des Armes de calamité.",
+          "JP": "伝説に語られるカラミティアームズの原型。その一つ。\n その結末は苦く、両刃の剣のように鋭い。\n 特殊な方法で入手でき、カラミティアームズの製錬に使用できる。",
+          "KR": "전설 속 재앙 무기의 원형 중 하나이다.\n그의 마지막은 쑥처럼 쓰고, 양날의 검처럼 날카로웠다.\n특수한 경로를 통해 획득하며, 재앙 무기 용해에 사용할 수 있다.",
+          "TC": "傳說中災厄武器的原型，此為其中之一。\n他的結局苦如茵陳，利如兩刃的劍。\n透過特殊途徑獲取，可用於災厄武器熔煉。"
+        },
+        "icon": {
+          "gamePath": "Texture2D'/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Weapon_Katana_Zaie.T_Weapon_Katana_Zaie'",
+          "publicPath": "/assets/items/resources/T_Weapon_Katana_Zaie.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      }
+    ],
+    "crafting": {
+      "durationSec": 180,
+      "batch": false,
+      "rarity": 5,
+      "foundryCostByCoinType": {
+        "101": 500000
+      },
+      "resourceToCoinType": null,
+      "resourceValue": -1,
+      "accessKeys": [
+        "Walnut"
+      ],
+      "releaseVersion": 150,
+      "openVersion": null,
+      "showInBag": 1,
+      "showInDraftArchive": true
+    },
+    "fields": {
+      "DraftId": 910699,
+      "ProductId": 10699,
+      "ProductNum": 1,
+      "ProductType": "Weapon",
+      "Rarity": 5,
+      "ReleaseVersion": 150,
+      "ResourceValue": -1,
+      "ShowInBag": 1,
+      "ShowInDraftArchive": true,
+      "Sound": "SOUND_ITEM_PAPER",
+      "Time": 180
+    }
+  },
+  {
     "id": "draft-920101",
     "draftId": 920101,
     "productType": "Weapon",
@@ -56677,6 +57077,247 @@
     "fields": {
       "DraftId": 920104,
       "ProductId": 20104,
+      "ProductNum": 1,
+      "ProductType": "Weapon",
+      "Rarity": 5,
+      "ReleaseVersion": 150,
+      "ResourceValue": -1,
+      "ShowInBag": 1,
+      "ShowInDraftArchive": true,
+      "Sound": "SOUND_ITEM_PAPER",
+      "Time": 180
+    }
+  },
+  {
+    "id": "draft-920105",
+    "draftId": 920105,
+    "productType": "Weapon",
+    "productId": 20105,
+    "productQuantity": 1,
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Pistol_Tiancai.T_Draft_Pistol_Tiancai",
+      "publicPath": "/assets/items/drafts/T_Draft_Pistol_Tiancai.png",
+      "placeholderPath": null
+    },
+    "product": {
+      "type": "Weapon",
+      "id": 20105,
+      "quantity": 1,
+      "sourceCategory": "weapons",
+      "href": "/items/weapons/weapons-20105",
+      "rarity": 5,
+      "names": {
+        "DE": "The Genius's Rhapsody",
+        "EN": "The Genius's Rhapsody",
+        "ES": "The Genius's Rhapsody",
+        "FR": "Rhapsodie d’un génie",
+        "JP": "天才の狂想",
+        "KR": "천재의 광상곡",
+        "TC": "天才的狂想"
+      },
+      "descriptions": {
+        "DE": "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+        "EN": "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+        "ES": "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+        "FR": "Les avancées qui changent le monde naissent parfois d’un éclair de génie, parfois des idées extravagantes d’un fou.",
+        "JP": "世界を変える進歩は、時に天才のひらめきから、時に狂人の奇想から生まれる。",
+        "KR": "세상에 변혁을 가져오는 진보는 때로는 천재의 번뜩이는 영감에서, 때로는 광인의 기상천외한 발상에서 비롯된다.",
+        "TC": "為世界帶來變革的進步有時出自天才的靈光一現，有時出自瘋子的奇思妙想。"
+      },
+      "icon": {
+        "gamePath": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Pistol_Tiancai",
+        "publicPath": "/assets/items/weapons/T_Head_Pistol_Tiancai.png",
+        "placeholderPath": null
+      },
+      "metadata": {
+        "classType": "Ranged",
+        "classTextKey": "UI_Armory_Longrange",
+        "classIconGamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeLongRange.T_Armory_WeaponTypeLongRange",
+        "classIconPublicPath": "/assets/items/weapon-types/T_Armory_WeaponTypeLongRange.png",
+        "classLabelEn": "Ranged Weapons",
+        "subtype": "Pistol",
+        "subtypeNormalized": "Pistol",
+        "subtypeTextKey": "WeaponType_Pistol",
+        "subtypeIconGamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Pistol.T_Armory_WeaponType_Pistol",
+        "subtypeIconPublicPath": "/assets/items/weapon-types/T_Armory_WeaponType_Pistol.png",
+        "subtypeLabelEn": "Pistol",
+        "guiPathVariableName": "Tiancai",
+        "weaponMaxLevel": 80,
+        "weaponToCoinType": 101,
+        "weaponValue": 10000,
+        "collectRewardExp": 400,
+        "decomposeReward": 20111,
+        "sortPriority": 20105,
+        "skinApplicationTypes": [
+          201
+        ],
+        "bigIconGamePath": "/Game/UI/Texture/Dynamic/Image/Bust/Weapon/T_Bust_Pistol_Tiancai",
+        "bigIconPublicPath": "/assets/items/weapons/T_Bust_Pistol_Tiancai.png",
+        "gachaIconGamePath": "/Game/UI/Texture/Dynamic/Image/Gacha/Weapon/T_Gacha_Pistol_Tiancai",
+        "gachaIconPublicPath": "/assets/items/weapons/T_Gacha_Pistol_Tiancai.png",
+        "releaseVersion": 180,
+        "openVersion": 18
+      }
+    },
+    "ingredients": [
+      {
+        "type": "Resource",
+        "id": 20028,
+        "quantity": 2,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-20028",
+        "rarity": 5,
+        "names": {
+          "DE": "Bombe",
+          "EN": "Projectile",
+          "ES": "Bomba",
+          "FR": "Projectile explosif",
+          "JP": "拡散弾",
+          "KR": "폭탄",
+          "TC": "爆彈"
+        },
+        "descriptions": {
+          "DE": "Aus dem Hyperboreischen Imperium: eine modifizierte Explosivkugel. Je nach Einsatzzweck stehen verschiedene austauschbare Geschossspitzen zur Verfügung. Geübte Schützen nutzen deren Eigenheiten, um die Detonation genau dort auszulösen, wo sie es haben wollen.",
+          "EN": "Produced from the Hyperborean Empire, a type of modified bullet that can explode. Equipped with a variety of interchangeable heads for different functional needs, experts can use different bullet characteristics to explode exactly where they want.",
+          "ES": "Munición modificada, procedente del Imperio Hiperbóreo, con capacidades explosivas. Según las necesidades, se le puede incorporar múltiples cabezas intercambiables. Los usuarios expertos pueden aprovechar las características de cada tipo de cabezal para hacer que el proyectil explote en el lugar deseado.",
+          "FR": "Munition modifiée capable d’exploser, équipée de têtes interchangeables selon les besoins. Les tireurs expérimentés savent exploiter leurs différentes propriétés pour faire détoner l’explosion exactement à l’endroit souhaité.",
+          "JP": "ヒュペリア帝国が製造した、破裂する改造弾。用途に応じて様々な弾頭に交換可能。熟練者は、弾頭の特性を駆使して、弾丸を希望の場所で爆発させる技術を持つ。",
+          "KR": "휘페르보레아 제국에서 발사 시 터지도록 만든 개조 탄환. 필요에 따라 다양한 종류의 탄두로 교체할 수 있으며, 숙련자는 다양한 탄두 특성을 활용하여 탄환을 원하는 곳에서 폭발 시킬 수 있다.",
+          "TC": "出自海伯利亞帝國，一種可以爆裂開的改造子彈，根據不同的功能需求，配置了多種可更換的彈頭，老手可以運用不同的彈頭特性使子彈爆炸在任何他們想要的地方。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Forge_Product02.T_Resource_Forge_Product02",
+          "publicPath": "/assets/items/resources/T_Resource_Forge_Product02.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "DraftConsume"
+        }
+      },
+      {
+        "type": "Resource",
+        "id": 12181,
+        "quantity": 1,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-12181",
+        "rarity": 5,
+        "names": {
+          "DE": "The Genius's Rhapsody: Bolt",
+          "EN": "The Genius's Rhapsody: Bolt",
+          "ES": "The Genius's Rhapsody: Bolt",
+          "FR": "Rhapsodie d’un génie : Verrou",
+          "JP": "天才の狂想の銃把",
+          "KR": "천재의 광상곡 방아쇠",
+          "TC": "天才的狂想的槍機"
+        },
+        "descriptions": {
+          "DE": "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+          "EN": "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+          "ES": "Crafted with precision from the blueprint of The Genius's Rhapsody. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+          "FR": "Assemblé selon les plans de la Rhapsodie d’un génie, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme l’éclair d’une idée de génie devenue irrévocable.",
+          "JP": "設計図に基づき製造された「天才の狂想」のパーツ。引き金を引けばもう後戻りはできない。――決意を下す瞬間のように。",
+          "KR": "도면대로 정확히 제작한 천재의 광상곡 부품. 일단 방아쇠를 당기면, 마치 결심을 내린 그 순간처럼 탄환은 절대 뒤를 돌아보지 않는다.",
+          "TC": "嚴格按照圖紙打造的天才的狂想部件。一旦扣下扳機，子彈就不會回頭——就如同人下定決心的那一瞬。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
+          "publicPath": "/assets/items/resources/T_Range_Weapon_Part02.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      },
+      {
+        "type": "Resource",
+        "id": 12182,
+        "quantity": 1,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-12182",
+        "rarity": 5,
+        "names": {
+          "DE": "The Genius's Rhapsody: Frame",
+          "EN": "The Genius's Rhapsody: Frame",
+          "ES": "The Genius's Rhapsody: Frame",
+          "FR": "Rhapsodie d’un génie : Armature",
+          "JP": "天才の狂想の銃底",
+          "KR": "천재의 광상곡 총신",
+          "TC": "天才的狂想的槍身"
+        },
+        "descriptions": {
+          "DE": "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+          "EN": "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+          "ES": "Crafted with precision from the blueprint of The Genius's Rhapsody. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+          "FR": "Forgée selon les plans de la Rhapsodie d’un génie, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — le génie consiste aussi à savoir improviser.",
+          "JP": "設計図に基づき製造された「天才の狂想」のパーツ。鋼鉄製で非常に硬い。弾丸が空になっても鈍器や投げ道具として使用できる。",
+          "KR": "도면대로 정확히 제작한 천재의 광상곡 부품. 강철로 만들어 매우 단단하기 때문에 탄환이 부족할 때 둔기 또는 투척물로 사용할 수 있다.",
+          "TC": "嚴格按照圖紙打造的天才的狂想部件。由鋼鐵打造，足夠堅硬。當子彈打空，也是一件趁手的鈍器或投擲物。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
+          "publicPath": "/assets/items/resources/T_Range_Weapon_Part03.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      },
+      {
+        "type": "Resource",
+        "id": 12183,
+        "quantity": 1,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-12183",
+        "rarity": 5,
+        "names": {
+          "DE": "The Genius's Rhapsody: Barrel",
+          "EN": "The Genius's Rhapsody: Barrel",
+          "ES": "The Genius's Rhapsody: Barrel",
+          "FR": "Rhapsodie d’un génie : Canon",
+          "JP": "天才の狂想の銃身",
+          "KR": "천재의 광상곡 총열",
+          "TC": "天才的狂想的槍管"
+        },
+        "descriptions": {
+          "DE": "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+          "EN": "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+          "ES": "Crafted with precision from the blueprint of The Genius's Rhapsody. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+          "FR": "Conçu selon les plans de la Rhapsodie d’un génie, ce canon déverse les balles en rafale ; à chaque tir, le métal et le cœur du combattant s’échauffent à l’unisson, emportés par la même fièvre.",
+          "JP": "設計図に基づき製造された「天才の狂想」のパーツ。弾丸が飛び出すとき、射撃手の心は銃身と同じくらい熱くなる。",
+          "KR": "도면대로 정확히 제작한 천재의 광상곡 부품. 탄환이 쏘아져 나갈 때면, 전사의 심장은 그 총열처럼 뜨거워진다.",
+          "TC": "嚴格按照圖紙打造的天才的狂想部件。子彈從這裡傾泄而出，每到此時，槍管與戰士的心同樣滾燙。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
+          "publicPath": "/assets/items/resources/T_Range_Weapon_Part01.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      }
+    ],
+    "crafting": {
+      "durationSec": 180,
+      "batch": false,
+      "rarity": 5,
+      "foundryCostByCoinType": {
+        "101": 500000
+      },
+      "resourceToCoinType": null,
+      "resourceValue": -1,
+      "accessKeys": [
+        "Walnut",
+        "Shop_Abyss"
+      ],
+      "releaseVersion": 150,
+      "openVersion": null,
+      "showInBag": 1,
+      "showInDraftArchive": true
+    },
+    "fields": {
+      "DraftId": 920105,
+      "ProductId": 20105,
       "ProductNum": 1,
       "ProductType": "Weapon",
       "Rarity": 5,
@@ -59080,6 +59721,246 @@
     "fields": {
       "DraftId": 920306,
       "ProductId": 20306,
+      "ProductNum": 1,
+      "ProductType": "Weapon",
+      "Rarity": 5,
+      "ReleaseVersion": 150,
+      "ResourceValue": -1,
+      "ShowInBag": 1,
+      "ShowInDraftArchive": true,
+      "Sound": "SOUND_ITEM_PAPER",
+      "Time": 180
+    }
+  },
+  {
+    "id": "draft-920307",
+    "draftId": 920307,
+    "productType": "Weapon",
+    "productId": 20307,
+    "productQuantity": 1,
+    "icon": {
+      "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Draft/T_Draft_Cannon_Ronghuo.T_Draft_Cannon_Ronghuo",
+      "publicPath": "/assets/items/drafts/T_Draft_Cannon_Ronghuo.png",
+      "placeholderPath": null
+    },
+    "product": {
+      "type": "Weapon",
+      "id": 20307,
+      "quantity": 1,
+      "sourceCategory": "weapons",
+      "href": "/items/weapons/weapons-20307",
+      "rarity": 5,
+      "names": {
+        "DE": "Flame Within Iron",
+        "EN": "Flame Within Iron",
+        "ES": "Flame Within Iron",
+        "FR": "Brasier d’acier",
+        "JP": "鉄火砲",
+        "KR": "용융된 강철",
+        "TC": "融火於鐵"
+      },
+      "descriptions": {
+        "DE": "Molten iron flows through the barrel, singing a fiery song of war.",
+        "EN": "Molten iron flows through the barrel, singing a fiery song of war.",
+        "ES": "Molten iron flows through the barrel, singing a fiery song of war.",
+        "FR": "Le métal en fusion coule dans le canon, faisant retentir un chant de guerre embrasé.",
+        "JP": "溶けた鉄が薬室を流れ、燃え盛る戦歌を奏でる。",
+        "KR": "쇳물이 총신 위로 흘러내리며, 사납게 불타는 전장의 선율을 자아낸다.",
+        "TC": "鐵水流淌於槍膛，奏響熊熊燃燒的戰歌。"
+      },
+      "icon": {
+        "gamePath": "/Game/UI/Texture/Dynamic/Image/Head/Weapon/T_Head_Cannon_Ronghuo",
+        "publicPath": "/assets/items/weapons/T_Head_Cannon_Ronghuo.png",
+        "placeholderPath": null
+      },
+      "metadata": {
+        "classType": "Ranged",
+        "classTextKey": "UI_Armory_Longrange",
+        "classIconGamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponTypeLongRange.T_Armory_WeaponTypeLongRange",
+        "classIconPublicPath": "/assets/items/weapon-types/T_Armory_WeaponTypeLongRange.png",
+        "classLabelEn": "Ranged Weapons",
+        "subtype": "Cannon",
+        "subtypeNormalized": "Cannon",
+        "subtypeTextKey": "WeaponType_Cannon",
+        "subtypeIconGamePath": "/Game/UI/Texture/Dynamic/Atlas/Armory/T_Armory_WeaponType_Cannon.T_Armory_WeaponType_Cannon",
+        "subtypeIconPublicPath": "/assets/items/weapon-types/T_Armory_WeaponType_Cannon.png",
+        "subtypeLabelEn": "Grenade Launcher",
+        "guiPathVariableName": "Ronghuo",
+        "weaponMaxLevel": 80,
+        "weaponToCoinType": 101,
+        "weaponValue": 10000,
+        "collectRewardExp": 400,
+        "decomposeReward": 20311,
+        "sortPriority": 20307,
+        "skinApplicationTypes": [
+          203
+        ],
+        "bigIconGamePath": "/Game/UI/Texture/Dynamic/Image/Bust/Weapon/T_Bust_Cannon_Ronghuo",
+        "bigIconPublicPath": "/assets/items/weapons/T_Bust_Cannon_Ronghuo.png",
+        "gachaIconGamePath": "/Game/UI/Texture/Dynamic/Image/Gacha/Weapon/T_Gacha_Cannon_Ronghuo",
+        "gachaIconPublicPath": "/assets/items/weapons/T_Gacha_Cannon_Ronghuo.png",
+        "releaseVersion": 180,
+        "openVersion": 18
+      }
+    },
+    "ingredients": [
+      {
+        "type": "Resource",
+        "id": 20028,
+        "quantity": 2,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-20028",
+        "rarity": 5,
+        "names": {
+          "DE": "Bombe",
+          "EN": "Projectile",
+          "ES": "Bomba",
+          "FR": "Projectile explosif",
+          "JP": "拡散弾",
+          "KR": "폭탄",
+          "TC": "爆彈"
+        },
+        "descriptions": {
+          "DE": "Aus dem Hyperboreischen Imperium: eine modifizierte Explosivkugel. Je nach Einsatzzweck stehen verschiedene austauschbare Geschossspitzen zur Verfügung. Geübte Schützen nutzen deren Eigenheiten, um die Detonation genau dort auszulösen, wo sie es haben wollen.",
+          "EN": "Produced from the Hyperborean Empire, a type of modified bullet that can explode. Equipped with a variety of interchangeable heads for different functional needs, experts can use different bullet characteristics to explode exactly where they want.",
+          "ES": "Munición modificada, procedente del Imperio Hiperbóreo, con capacidades explosivas. Según las necesidades, se le puede incorporar múltiples cabezas intercambiables. Los usuarios expertos pueden aprovechar las características de cada tipo de cabezal para hacer que el proyectil explote en el lugar deseado.",
+          "FR": "Munition modifiée capable d’exploser, équipée de têtes interchangeables selon les besoins. Les tireurs expérimentés savent exploiter leurs différentes propriétés pour faire détoner l’explosion exactement à l’endroit souhaité.",
+          "JP": "ヒュペリア帝国が製造した、破裂する改造弾。用途に応じて様々な弾頭に交換可能。熟練者は、弾頭の特性を駆使して、弾丸を希望の場所で爆発させる技術を持つ。",
+          "KR": "휘페르보레아 제국에서 발사 시 터지도록 만든 개조 탄환. 필요에 따라 다양한 종류의 탄두로 교체할 수 있으며, 숙련자는 다양한 탄두 특성을 활용하여 탄환을 원하는 곳에서 폭발 시킬 수 있다.",
+          "TC": "出自海伯利亞帝國，一種可以爆裂開的改造子彈，根據不同的功能需求，配置了多種可更換的彈頭，老手可以運用不同的彈頭特性使子彈爆炸在任何他們想要的地方。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Resource_Forge_Product02.T_Resource_Forge_Product02",
+          "publicPath": "/assets/items/resources/T_Resource_Forge_Product02.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "DraftConsume"
+        }
+      },
+      {
+        "type": "Resource",
+        "id": 12184,
+        "quantity": 1,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-12184",
+        "rarity": 5,
+        "names": {
+          "DE": "Flame Within Iron: Bolt",
+          "EN": "Flame Within Iron: Bolt",
+          "ES": "Flame Within Iron: Bolt",
+          "FR": "Brasier d’acier : Verrou",
+          "JP": "鉄火砲の銃把",
+          "KR": "용융된 강철 방아쇠",
+          "TC": "融火於鐵的槍機"
+        },
+        "descriptions": {
+          "DE": "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+          "EN": "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+          "ES": "Crafted with precision from the blueprint of Flame Within Iron. There is no turning back once the trigger is pulled, much like the commitment that seals a decisive moment.",
+          "FR": "Assemblé selon les plans du Brasier d’acier, ce verrou ne laisse aucun retour possible une fois la détente pressée — comme une résolution forgée au feu.",
+          "JP": "設計図に基づき製造された「鉄火砲」のパーツ。引き金を引けばもう後戻りはできない。――決意を下す瞬間のように。",
+          "KR": "도면대로 정확히 제작한 용융된 강철 부품. 일단 방아쇠를 당기면, 마치 결심을 내린 그 순간처럼 탄환은 절대 뒤를 돌아보지 않는다.",
+          "TC": "嚴格按照圖紙打造的融火於鐵部件。一旦扣下扳機，子彈就不會回頭——就如同人下定決心的那一瞬。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
+          "publicPath": "/assets/items/resources/T_Range_Weapon_Part02.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      },
+      {
+        "type": "Resource",
+        "id": 12185,
+        "quantity": 1,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-12185",
+        "rarity": 5,
+        "names": {
+          "DE": "Flame Within Iron: Frame",
+          "EN": "Flame Within Iron: Frame",
+          "ES": "Flame Within Iron: Frame",
+          "FR": "Brasier d’acier : Armature",
+          "JP": "鉄火砲の銃底",
+          "KR": "용융된 강철 총신",
+          "TC": "融火於鐵的槍身"
+        },
+        "descriptions": {
+          "DE": "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+          "EN": "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+          "ES": "Crafted with precision from the blueprint of Flame Within Iron. Sturdy and robust, it doubles effectively as a blunt instrument or a throwable weapon when out of bullets.",
+          "FR": "Forgée selon les plans du Brasier d’acier, cette armature d’acier possède une solidité à toute épreuve. Même à court de munitions, elle reste une arme improvisée fiable — même sans balles, l’acier conserve tout son poids.",
+          "JP": "設計図に基づき製造された「鉄火砲」のパーツ。鋼鉄製で非常に硬い。弾丸が空になっても鈍器や投げ道具として使用できる。",
+          "KR": "도면대로 정확히 제작한 용융된 강철 부품. 강철로 만들어 매우 단단하기 때문에 탄환이 부족할 때 둔기 또는 투척물로 사용할 수 있다.",
+          "TC": "嚴格按照圖紙打造的融火於鐵部件。由鋼鐵打造，足夠堅硬。當子彈打空，也是一件趁手的鈍器或投擲物。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
+          "publicPath": "/assets/items/resources/T_Range_Weapon_Part03.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      },
+      {
+        "type": "Resource",
+        "id": 12186,
+        "quantity": 1,
+        "sourceCategory": "resources",
+        "href": "/items/resources/resources-12186",
+        "rarity": 5,
+        "names": {
+          "DE": "Flame Within Iron: Barrel",
+          "EN": "Flame Within Iron: Barrel",
+          "ES": "Flame Within Iron: Barrel",
+          "FR": "Brasier d’acier : Canon",
+          "JP": "鉄火砲の銃身",
+          "KR": "용융된 강철 총열",
+          "TC": "融火於鐵的槍管"
+        },
+        "descriptions": {
+          "DE": "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+          "EN": "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+          "ES": "Crafted with precision from the blueprint of Flame Within Iron. Bullets burst forth from here, as both the barrel and the warrior's heart blaze with unrelenting fervour.",
+          "FR": "Conçu selon les plans du Brasier d’acier, ce canon déverse les balles dans une rafale brûlante — à chaque tir, le métal et le cœur du combattant s’embrasent d’un même feu.",
+          "JP": "設計図に基づき製造された「鉄火砲」のパーツ。弾丸が飛び出すとき、射撃手の心は銃身と同じくらい熱くなる。",
+          "KR": "도면대로 정확히 제작한 용융된 강철 부품. 탄환이 쏘아져 나갈 때면, 전사의 심장은 그 총열처럼 뜨거워진다.",
+          "TC": "嚴格按照圖紙打造的融火於鐵部件。子彈從這裡傾泄而出，每到此時，槍管與戰士的心同樣滾燙。"
+        },
+        "icon": {
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
+          "publicPath": "/assets/items/resources/T_Range_Weapon_Part01.png",
+          "placeholderPath": "/marker-default.svg"
+        },
+        "metadata": {
+          "resourceSType": "Material"
+        }
+      }
+    ],
+    "crafting": {
+      "durationSec": 180,
+      "batch": false,
+      "rarity": 5,
+      "foundryCostByCoinType": {
+        "101": 500000
+      },
+      "resourceToCoinType": null,
+      "resourceValue": -1,
+      "accessKeys": [
+        "Walnut"
+      ],
+      "releaseVersion": 150,
+      "openVersion": null,
+      "showInBag": 1,
+      "showInDraftArchive": true
+    },
+    "fields": {
+      "DraftId": 920307,
+      "ProductId": 20307,
       "ProductNum": 1,
       "ProductType": "Weapon",
       "Rarity": 5,
@@ -64196,8 +65077,8 @@
           "TC": "嚴格按照圖紙打造的裂魂部件。強大的回彈力讓它仿佛一個蓄勢待發的彈簧，稍一觸碰，便會將積壓的一切發射出去。"
         },
         "icon": {
-          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part02.T_Range_Weapon_Part02",
-          "publicPath": "/assets/items/resources/T_Range_Weapon_Part02.png",
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part03.T_Melee_Weapon_Part03",
+          "publicPath": "/assets/items/resources/T_Melee_Weapon_Part03.png",
           "placeholderPath": "/marker-default.svg"
         },
         "metadata": {
@@ -64230,8 +65111,8 @@
           "TC": "嚴格按照圖紙打造的裂魂部件。和諧的弧度彰顯著其出色的抗壓抗彎能力，使力的傳遞變得更加集中而高效。"
         },
         "icon": {
-          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part03.T_Range_Weapon_Part03",
-          "publicPath": "/assets/items/resources/T_Range_Weapon_Part03.png",
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.T_Melee_Weapon_Part01",
+          "publicPath": "/assets/items/resources/T_Melee_Weapon_Part01.png",
           "placeholderPath": "/marker-default.svg"
         },
         "metadata": {
@@ -64264,8 +65145,8 @@
           "TC": "嚴格按照圖紙打造的裂魂部件。和諧的弧度彰顯著其出色的抗壓抗彎能力，使力的傳遞變得更加集中而高效。"
         },
         "icon": {
-          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Range_Weapon_Part01.T_Range_Weapon_Part01",
-          "publicPath": "/assets/items/resources/T_Range_Weapon_Part01.png",
+          "gamePath": "/Game/UI/Texture/Dynamic/Atlas/Prop/Item/T_Melee_Weapon_Part01.T_Melee_Weapon_Part01",
+          "publicPath": "/assets/items/resources/T_Melee_Weapon_Part01.png",
           "placeholderPath": "/marker-default.svg"
         },
         "metadata": {

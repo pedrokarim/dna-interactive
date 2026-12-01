@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Sparkles, ArrowRight, Swords } from "lucide-react";
 import { useTranslations } from "next-intl";
 
-type CharKey = "flamewrought" | "falsi" | "nvzhu02" | "nanzhu02";
+type CharKey = "katya" | "flamewrought" | "nvzhu02" | "nanzhu02";
 
 const SHOWCASE_CHARACTERS: Array<{
   id: string;
@@ -22,11 +22,26 @@ const SHOWCASE_CHARACTERS: Array<{
   accentColor: string;
   ringColor: string;
 }> = [
-  // Rhythm: Flamewrought en premier (l'index 0 est affich\u00E9 au chargement). Electro,
-  // sortie le 20 octobre 2026 avec la 1.7 "Towards the Dawn". Ancienne adjudante de
-  // l'Escorte \u00E0 Icelake, obtenue via les Commissions clandestines (Th\u00E9\u00E2tre immersif
-  // jusqu'au 10 novembre) ou en boutique. Visuels tir\u00E9s du buste T_Bust_SPLise.png
-  // et de la vignette T_Head_SPLise.png, sous official-v1.7/.
+  // Katya en premier (l'index 0 est affich\u00E9 au chargement). Pyro, sortie le
+  // 1er d\u00E9cembre 2026 avec la 1.8 "Where the Whistle Calls", gratuite au th\u00E9\u00E2tre
+  // immersif jusqu'au 22 d\u00E9cembre. Visuels tir\u00E9s du buste T_Bust_Kajia.png et de la
+  // vignette T_Head_Kajia.png, sous official-v1.8/.
+  {
+    id: "char-kajia",
+    slug: "katya",
+    key: "katya",
+    name: "Katya",
+    decoText: "\u5361\u5609",
+    fullImage: "/assets/official-v1.8/image-katya.webp",
+    fullImageMobile: "/assets/official-v1.8/image-katya-mobile.webp",
+    avatar: "/assets/official-v1.8/avatar-katya.webp",
+    element: "Pyro",
+    accentColor: "rose",
+    ringColor: "ring-crimson-bright",
+  },
+  // Rhythm: Flamewrought, vedette de la 1.7, pass\u00E9e derri\u00E8re Katya. Electro, sortie
+  // le 20 octobre 2026 avec "Towards the Dawn". Visuels tir\u00E9s du buste
+  // T_Bust_SPLise.png et de la vignette T_Head_SPLise.png, sous official-v1.7/.
   {
     id: "char-splise",
     slug: "rhythm-flamewrought",
@@ -40,26 +55,9 @@ const SHOWCASE_CHARACTERS: Array<{
     accentColor: "rose",
     ringColor: "ring-crimson-bright",
   },
-  // Falsi, vedette de la 1.6, pass\u00E9e derri\u00E8re Flamewrought. Pyro, sortie le
-  // 8 septembre 2026 avec "Paradise's 22nd White Bunny". Ancienne offici\u00E8re de la
-  // XIIIe L\u00E9gion, adjudante de Fulvis, obtenue via les Commissions clandestines
-  // (Th\u00E9\u00E2tre immersif jusqu'au 29 septembre). Visuels tir\u00E9s du buste
-  // T_Bust_Falu.png, sous official-v1.6/.
-  {
-    id: "char-falu",
-    slug: "falsi",
-    key: "falsi",
-    name: "Falsi",
-    decoText: "\u6CD5\u9732\u831C",
-    fullImage: "/assets/official-v1.6/image-falsi.webp",
-    fullImageMobile: "/assets/official-v1.6/image-falsi-mobile.webp",
-    avatar: "/assets/official-v1.6/avatar-falsi.webp",
-    element: "Pyro",
-    accentColor: "rose",
-    ringColor: "ring-crimson-bright",
-  },
   // Flora a quitt\u00E9 la vitrine \u00E0 l'arriv\u00E9e d'Ada (1.5), Hilda \u00E0 celle de Falsi (1.6),
-  // Ada \u00E0 celle de Flamewrought (1.7). On garde 4 entr\u00E9es, les plus r\u00E9centes devant
+  // Ada \u00E0 celle de Flamewrought (1.7), Falsi \u00E0 celle de Katya (1.8, visuels gard\u00E9s
+  // sous official-v1.6/). On garde 4 entr\u00E9es, les plus r\u00E9centes devant
   // les deux formes du protagoniste. Les anciens visuels restent sous official-v1.4/
   // et official-v1.5/ si on veut les remettre.
   // Attention : official-v1.3/image-fs.webp, c'est Fushu, pas Flora.

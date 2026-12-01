@@ -1,5 +1,11 @@
 {
   "characterShowcase": {
+    "katya": {
+      "subtitle": "Roi des Bêtes de la Plèbe",
+      "description": "Civile réquisitionnée par l'Empire pour entretenir la Forteresse de Lonza, elle a rejoint les Déchus qui l'en avaient tirée. À Givrelac, ses bombes à la Gare des Cent-Fleurs ont attiré la garde sur la Corneille et lui ont laissé un train ordinaire à détourner. Elle porte aujourd'hui le titre de Roi des Bêtes, et personne ne sait encore pourquoi elle veut incendier un Arbre Céleste.",
+      "camp": "Les Déchus",
+      "name": "Katya"
+    },
     "flamewrought": {
       "subtitle": "Vers la lumière de l'aube",
       "description": "Adjudante de l'Escorte à Icelake, elle réglait sa vie sur la discipline militaire, jusqu'à ce que les mensonges de la VIᵉ Légion engloutissent l'un des siens. Elle a quitté l'uniforme pour se confier sa propre mission : frapper de porte en porte, et rapporter un peu de chaleur à ceux qui sont dedans.",
