@@ -54,6 +54,8 @@ import type { CommunityBuildPayload } from "@/lib/community-builds/validation";
 import { BUILD_TAGS, type BuildTag } from "@/lib/community-builds/validation";
 import { captureAnalytics } from "@/lib/analytics";
 import { BuildProficiencyAdvice } from "@/components/characters/BuildProficiencyAdvice";
+import { CalamityPotentialTree } from "@/components/items/CalamityPotentialTree";
+import { hasCalamityPotentialTree, pickPotentialNode } from "@/lib/items/calamity-weapons";
 import { suggestProficienciesFor } from "@/lib/characters/weapon-proficiency";
 import { X_BUTTON_CLASS, XIcon } from "@/components/icons/BrandIcons";
 import { toIntlLocale } from "@/lib/intl-locale";
@@ -166,8 +168,16 @@ function draftKey(characterId: string, element: string | null): string {
   return `dna:builder:draft:${characterId}:${element ?? "default"}`;
 }
 
-function weaponPayloadEntry(entry: SlotEntry, config: WeaponWedgeConfig | undefined) {
-  const base = { itemId: entry.item.id, rank: entry.rank };
+function weaponPayloadEntry(
+  entry: SlotEntry,
+  config: WeaponWedgeConfig | undefined,
+  potentialOrder: number[] | undefined,
+) {
+  const base = {
+    itemId: entry.item.id,
+    rank: entry.rank,
+    ...(potentialOrder && hasCalamityPotentialTree(entry.item.id) ? { potentialOrder } : {}),
+  };
   if (!config) return base;
   return {
     ...base,
@@ -277,6 +287,10 @@ export function CommunityBuildBuilderClient({
   const [weaponWedges, setWeaponWedges] = useState<Record<string, WeaponWedgeConfig>>({});
   /** Arme dont on configure les Demon Wedges dans la modale (null = fermée). */
   const [wedgeModalWeapon, setWedgeModalWeapon] = useState<string | null>(null);
+  /** Chemin de Potentiel par arme de calamité (clé = itemId), saisi à la demande. */
+  const [potentialPaths, setPotentialPaths] = useState<Record<string, number[]>>({});
+  /** Arme de calamité dont on choisit le chemin dans la fenêtre (null = fermée). */
+  const [potentialModalWeapon, setPotentialModalWeapon] = useState<string | null>(null);
   const [rangedWeapons, setRangedWeapons] = useState<SlotEntry[]>([]);
   const [genimons, setGenimons] = useState<SlotEntry[]>([]);
   /** Les 29 Traits, groupés par catégorie du jeu. Ne dépend que de la langue. */
@@ -474,8 +488,8 @@ export function CommunityBuildBuilderClient({
   const payload = useMemo<CommunityBuildPayload>(
     () => ({
       weapons: {
-        melee: meleeWeapons.map((e) => weaponPayloadEntry(e, weaponWedges[e.item.id])),
-        ranged: rangedWeapons.map((e) => weaponPayloadEntry(e, weaponWedges[e.item.id])),
+        melee: meleeWeapons.map((e) => weaponPayloadEntry(e, weaponWedges[e.item.id], potentialPaths[e.item.id])),
+        ranged: rangedWeapons.map((e) => weaponPayloadEntry(e, weaponWedges[e.item.id], potentialPaths[e.item.id])),
       },
       demonWedges: {
         slots: demonSlots
@@ -518,6 +532,7 @@ export function CommunityBuildBuilderClient({
       demonSlots,
       genimons,
       meleeWeapons,
+      potentialPaths,
       rangedWeapons,
       weaponWedges,
       skillPriority,
@@ -555,6 +570,13 @@ export function CommunityBuildBuilderClient({
       nextWeaponWedges[entry.itemId] = { slots, affinity: asElementKey(entry.demonWedges.affinity) };
     }
     setWeaponWedges(nextWeaponWedges);
+    setPotentialPaths(
+      Object.fromEntries(
+        [...next.weapons.melee, ...next.weapons.ranged]
+          .filter((entry) => entry.potentialOrder && entry.potentialOrder.length > 0)
+          .map((entry) => [entry.itemId, entry.potentialOrder!]),
+      ),
+    );
     setGenimons(
       next.genimon
         .map((entry) => {
@@ -613,6 +635,7 @@ export function CommunityBuildBuilderClient({
     setMeleeWeapons([]);
     setRangedWeapons([]);
     setWeaponWedges({});
+    setPotentialPaths({});
     setGenimons([]);
     setGenimonTraits({});
     setDemonSlots(emptyWedgeSlots(8));
@@ -1347,7 +1370,15 @@ export function CommunityBuildBuilderClient({
                             {t(e.rank === "best" ? "rankBest" : "rankAlternative")}
                           </span>
                         </div>
-                        <div className="flex shrink-0 items-center gap-2">
+                        <div className="grid w-full min-w-0 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:justify-end">
+                          {hasCalamityPotentialTree(e.item.id) ? (
+                            <DnaButton
+                              variant={potentialPaths[e.item.id] ? "ghost" : "gold"}
+                              onClick={() => setPotentialModalWeapon(e.item.id)}
+                            >
+                              {potentialPaths[e.item.id] ? t("potentialPathEdit") : t("potentialPathConfigure")}
+                            </DnaButton>
+                          ) : null}
                           {config ? (
                             <button
                               type="button"
@@ -1787,6 +1818,57 @@ export function CommunityBuildBuilderClient({
                   onCenterClick={() => setEditing({ kind: "weaponAffinity", weaponId: id })}
                 />
               </div>
+            </div>
+          </DnaDialog>
+        );
+      })()}
+      {(() => {
+        const id = potentialModalWeapon;
+        if (!id) return null;
+        const entry = [...meleeWeapons, ...rangedWeapons].find((e) => e.item.id === id);
+        if (!entry || !hasCalamityPotentialTree(id)) return null;
+        const order = potentialPaths[id] ?? null;
+        return (
+          <DnaDialog
+            open
+            onClose={() => setPotentialModalWeapon(null)}
+            title={t("potentialPathModalTitle", { weapon: entry.item.name })}
+            size="3xl"
+          >
+            <div className="p-5">
+              <p className="mb-2 max-w-prose text-xs leading-relaxed text-muted">{t("potentialPathModalHelp")}</p>
+              <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+                <p role="status" className="text-xs text-parch/80">
+                  {order ? null : t("potentialPathEmpty")}
+                </p>
+                {order ? (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setPotentialPaths((prev) => {
+                        const next = { ...prev };
+                        delete next[id];
+                        return next;
+                      })
+                    }
+                    className="font-caps text-[0.55rem] uppercase tracking-[0.16em] text-muted underline-offset-2 hover:text-crimson-bright hover:underline"
+                  >
+                    {t("potentialPathClear")}
+                  </button>
+                ) : null}
+              </div>
+              <CalamityPotentialTree
+                weaponItemId={id}
+                lang={gameLang}
+                fusionLevel={5}
+                recommendedOrder={order}
+                onNodeClick={(nodeId) =>
+                  setPotentialPaths((prev) => {
+                    const next = pickPotentialNode(id, prev[id] ?? null, nodeId);
+                    return next ? { ...prev, [id]: next } : prev;
+                  })
+                }
+              />
             </div>
           </DnaDialog>
         );

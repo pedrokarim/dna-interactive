@@ -5,6 +5,7 @@ import type { BuilderOptions } from "./options";
 import type { DnaPickerItem } from "@/components/dna/ItemPicker";
 import type { CommunityBuildPayload } from "./validation";
 import { BUILD_TAGS, STAT_KEYS, TEAM_ROLES } from "./validation";
+import { potentialOrderError } from "@/lib/items/calamity-weapons";
 import { isCenterDemonWedgeItemId } from "./center-wedges";
 import { checkCharacterWedges, checkWeaponWedgeDuplicates } from "./wedge-rules";
 
@@ -38,6 +39,7 @@ const weaponEntryIoSchema = z
       })
       .strict()
       .optional(),
+    potentialOrder: z.array(z.coerce.number().int().positive()).max(6).optional(),
   })
   .strict();
 
@@ -217,6 +219,10 @@ function validateAgainstOptions(data: CommunityBuildExport, options: BuilderOpti
   }
   for (const weapon of [...data.payload.weapons.melee, ...data.payload.weapons.ranged]) {
     errors.push(...checkWeaponWedgeDuplicates(itemName(options.weapons, weapon.itemId), weapon.demonWedges?.slots ?? [], nameOf));
+    if (weapon.potentialOrder) {
+      const problem = potentialOrderError(weapon.itemId, weapon.potentialOrder);
+      if (problem) errors.push(`Chemin de Potentiel invalide pour ${itemName(options.weapons, weapon.itemId)} : ${problem}.`);
+    }
   }
 
   if (data.payload.consonanceWeapon) {

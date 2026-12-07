@@ -6,6 +6,7 @@ import {
   isKnownTraitKey,
 } from "@/lib/genimons/build-traits";
 import { getItemByCategoryAndId } from "@/lib/items/catalog";
+import { potentialOrderError } from "@/lib/items/calamity-weapons";
 import { isWeaponWedge, type WeaponWedgeClass } from "@/lib/items/weapon-builds";
 import { isCenterDemonWedgeItemId } from "./center-wedges";
 import { checkCharacterWedges, checkWeaponWedgeDuplicates, describeWedge } from "./wedge-rules";
@@ -63,6 +64,9 @@ const weaponEntrySchema = z.object({
   rank: rankSchema,
   withWedges: z.boolean().optional(),
   demonWedges: weaponDemonWedgesSchema.optional(),
+  // Arme de calamité : le nœud pris en premier à chaque palier, de 0 à V.
+  // La forme exacte se vérifie contre l'arbre de l'arme, au contrôle référentiel.
+  potentialOrder: z.array(z.number().int().positive()).max(6).optional(),
 });
 
 export const buildPayloadSchema = z.object({
@@ -251,6 +255,11 @@ export function validateBuildReferences(input: CreateBuildInput | DraftInput): s
       wedgePositions.add(slot.position);
     }
     errors.push(...checkWeaponWedgeDuplicates(weapon.itemId, weapon.demonWedges.slots, modName));
+  }
+  for (const weapon of [...input.payload.weapons.melee, ...input.payload.weapons.ranged]) {
+    if (!weapon.potentialOrder) continue;
+    const problem = potentialOrderError(weapon.itemId, weapon.potentialOrder);
+    if (problem) errors.push(`Chemin de Potentiel invalide (${weapon.itemId}) : ${problem}.`);
   }
   for (const genimon of input.payload.genimon) {
     const item = getItemByCategoryAndId("genimons", genimon.itemId);

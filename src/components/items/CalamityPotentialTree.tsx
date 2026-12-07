@@ -162,6 +162,11 @@ type CalamityPotentialTreeProps = {
    * affichent leur rang.
    */
   recommendedOrder?: number[] | null;
+  /**
+   * Builder : un clic sur un nœud le prend comme premier choix de son palier.
+   * Sans ce rappel, l'arbre se lit seulement.
+   */
+  onNodeClick?: (nodeId: number) => void;
   className?: string;
 };
 
@@ -170,6 +175,7 @@ export function CalamityPotentialTree({
   lang,
   fusionLevel,
   recommendedOrder = null,
+  onNodeClick,
   className,
 }: CalamityPotentialTreeProps) {
   const t = useTranslations("items");
@@ -286,7 +292,10 @@ export function CalamityPotentialTree({
                 <button
                   key={node.id}
                   type="button"
-                  onClick={() => setSelectedId(node.id)}
+                  onClick={() => {
+                    setSelectedId(node.id);
+                    onNodeClick?.(node.id);
+                  }}
                   aria-pressed={active}
                   title={pick(node.name, lang)}
                   className={cn(

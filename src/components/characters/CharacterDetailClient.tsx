@@ -371,9 +371,8 @@ function resolveCommunityWeaponEntry(
     rank: weapon.rank,
     note: {},
     withWedges: weapon.withWedges ?? false,
-    // Pas de chemin de Potentiel dans les builds communautaires : on le cure
-    // nous-mêmes, le joueur ne le saisit pas.
-    potentialOrder: null,
+    // Le serveur a déjà vérifié le chemin contre l'arbre de l'arme.
+    potentialOrder: weapon.potentialOrder ?? null,
     demonWedges:
       wedges && wedges.slots.length > 0
         ? {
