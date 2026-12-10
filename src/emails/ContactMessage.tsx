@@ -22,7 +22,7 @@ function Field({ label, value }: { label: string; value: string }) {
 /** Email interne reçu à chaque message du formulaire de contact. */
 export function ContactMessage({ name, email, subjectLabel, message }: Props) {
   return (
-    <EmailLayout preview={`${subjectLabel} — ${name}`} locale="fr">
+    <EmailLayout preview={`${subjectLabel} · ${name}`} locale="fr" reason="contact">
       <EmailHeading>Nouveau message de contact</EmailHeading>
       <Field label="Nom" value={name} />
       <Field label="Email" value={email} />

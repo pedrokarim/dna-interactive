@@ -7,6 +7,7 @@ import { NuqsAdapter } from 'nuqs/adapters/next/app';
 import { MotionConfig } from 'framer-motion';
 import { ConfirmProvider } from '@/components/dna';
 import { SarutobiIdentity } from '@/components/analytics/SarutobiIdentity';
+import { LeaveSiteGuard } from '@/components/site/LeaveSiteGuard';
 
 interface ProvidersProps {
   children: ReactNode;
@@ -22,7 +23,10 @@ export function Providers({ children }: ProvidersProps) {
       <NuqsAdapter>
         <Provider>
           <MotionConfig reducedMotion="user">
-            <ConfirmProvider>{children}</ConfirmProvider>
+            <ConfirmProvider>
+              <LeaveSiteGuard />
+              {children}
+            </ConfirmProvider>
           </MotionConfig>
         </Provider>
       </NuqsAdapter>

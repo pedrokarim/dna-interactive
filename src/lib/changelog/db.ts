@@ -13,6 +13,7 @@ import {
   type ChangelogVersionRef,
 } from "./types";
 import type { ChangelogEntryRow, ChangelogTranslation } from "@/db/schema";
+import { normalizeChangelogLinks } from "./links";
 
 /**
  * Clé de tri de la version, en tableau d'entiers : en texte, « 1.9.0 »
@@ -44,6 +45,7 @@ function resolve(row: ChangelogEntryRow, locale: string): ChangelogPublicEntry |
     title: text.title,
     description: text.description ?? "",
     items: Array.isArray(text.items) ? text.items : [],
+    links: normalizeChangelogLinks(row.links),
     locale: picked,
   };
 }

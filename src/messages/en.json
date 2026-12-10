@@ -533,7 +533,12 @@
     "versionPickerTitle": "Jump to a version",
     "versionPickerClose": "Close the version list",
     "backToTop": "Back to top",
-    "backToLatest": "Back to the latest versions"
+    "backToLatest": "Back to the latest versions",
+    "links": {
+      "sources": "Sources",
+      "commits": "Commits",
+      "files": "Files"
+    }
   },
   "otherProjects": {
     "title": "Our other projects",
@@ -2947,5 +2952,11 @@
     "usageTitle": "Dyes used",
     "usageEmpty": "No dyed zone.",
     "zonesCount": "{count, plural, one {# zone} other {# zones}}"
+  },
+  "leaveSite": {
+    "title": "You're about to leave DNA Interactive",
+    "message": "This link opens {host}, an external site. DNA Interactive has no control over its content.",
+    "confirm": "Continue",
+    "cancel": "Stay here"
   }
 }

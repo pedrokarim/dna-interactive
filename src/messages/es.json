@@ -533,7 +533,12 @@
     "versionPickerTitle": "Ir a una versión",
     "versionPickerClose": "Cerrar la lista de versiones",
     "backToTop": "Volver arriba",
-    "backToLatest": "Volver a las últimas versiones"
+    "backToLatest": "Volver a las últimas versiones",
+    "links": {
+      "sources": "Fuentes",
+      "commits": "Commits",
+      "files": "Archivos"
+    }
   },
   "otherProjects": {
     "title": "Nuestros otros proyectos",
@@ -2947,5 +2952,11 @@
     "usageTitle": "Tintes usados",
     "usageEmpty": "Ninguna zona teñida.",
     "zonesCount": "{count, plural, one {# zona} other {# zonas}}"
+  },
+  "leaveSite": {
+    "title": "Vas a salir de DNA Interactive",
+    "message": "Este enlace abre {host}, un sitio externo. DNA Interactive no controla su contenido.",
+    "confirm": "Continuar",
+    "cancel": "Quedarme aquí"
   }
 }

@@ -533,7 +533,12 @@
     "versionPickerTitle": "バージョンへ移動",
     "versionPickerClose": "バージョン一覧を閉じる",
     "backToTop": "先頭へ戻る",
-    "backToLatest": "最新バージョンに戻る"
+    "backToLatest": "最新バージョンに戻る",
+    "links": {
+      "sources": "出典",
+      "commits": "コミット",
+      "files": "ファイル"
+    }
   },
   "otherProjects": {
     "title": "その他のプロジェクト",
@@ -2947,5 +2952,11 @@
     "usageTitle": "使用する染料",
     "usageEmpty": "染色された部位はありません。",
     "zonesCount": "{count, plural, other {#か所}}"
+  },
+  "leaveSite": {
+    "title": "DNA Interactive から移動します",
+    "message": "このリンクは外部サイト {host} を開きます。リンク先の内容は DNA Interactive の管理外です。",
+    "confirm": "移動する",
+    "cancel": "このページに残る"
   }
 }

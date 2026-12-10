@@ -12,7 +12,9 @@ import {
   index,
   uniqueIndex,
 } from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
 import type { AdapterAccountType } from "next-auth/adapters";
+import type { ChangelogLinks } from "../lib/changelog/links";
 
 // ---------------------------------------------------------------------------
 // Auth.js (Discord)
@@ -531,6 +533,11 @@ export const changelogEntries = pgTable(
       .notNull()
       .default("feature"),
     translations: jsonb("translations").$type<Record<string, ChangelogTranslation>>().notNull(),
+    /**
+     * Sources officielles, commits et fichiers du dépôt (`ChangelogLinks`).
+     * Communs à toutes les langues, donc hors de `translations`.
+     */
+    links: jsonb("links").$type<Partial<ChangelogLinks>>().notNull().default(sql`'{}'::jsonb`),
     /** Retire l'entrée du journal public sans la supprimer. */
     hidden: boolean("hidden").notNull().default(false),
     createdById: text("created_by_id").references(() => users.id, { onDelete: "set null" }),

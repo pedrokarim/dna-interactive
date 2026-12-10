@@ -533,7 +533,12 @@
     "versionPickerTitle": "跳至版本",
     "versionPickerClose": "關閉版本清單",
     "backToTop": "回到頂部",
-    "backToLatest": "回到最新版本"
+    "backToLatest": "回到最新版本",
+    "links": {
+      "sources": "來源",
+      "commits": "提交",
+      "files": "檔案"
+    }
   },
   "otherProjects": {
     "title": "我們的其他專案",
@@ -2947,5 +2952,11 @@
     "usageTitle": "使用的染料",
     "usageEmpty": "沒有染色的部位。",
     "zonesCount": "{count, plural, other {# 個部位}}"
+  },
+  "leaveSite": {
+    "title": "即將離開 DNA Interactive",
+    "message": "此連結將開啟外部網站 {host}，其內容不由 DNA Interactive 管理。",
+    "confirm": "繼續前往",
+    "cancel": "留在本站"
   }
 }

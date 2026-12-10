@@ -7,6 +7,12 @@ import { recordAdminAction } from "@/lib/admin/audit";
 import { listAllChangelogEntries } from "@/lib/changelog/db";
 import { CHANGELOG_TYPES, isValidVersion } from "@/lib/changelog/types";
 import { locales, defaultLocale } from "@/i18n/config";
+import {
+  CHANGELOG_LINK_LIMITS,
+  isValidCommit,
+  isValidFilePath,
+  isValidSourceUrl,
+} from "@/lib/changelog/links";
 
 export const dynamic = "force-dynamic";
 
@@ -14,6 +20,37 @@ const translation = z.object({
   title: z.string().trim().min(1, "Titre requis.").max(200),
   description: z.string().trim().max(2000).default(""),
   items: z.array(z.string().trim().min(1).max(500)).max(40).default([]),
+});
+
+/** Doublons retirés : une même ligne collée deux fois ne fait qu'un lien. */
+const unique = (list: string[]) => [...new Set(list)];
+
+const links = z.object({
+  sources: z
+    .array(
+      z.object({
+        url: z.string().trim().refine(isValidSourceUrl, "Source : une adresse https:// complète est attendue."),
+        label: z.string().trim().max(80).default(""),
+      }),
+    )
+    .max(CHANGELOG_LINK_LIMITS.sources)
+    .default([])
+    .transform((list) => list.filter((source, index) => list.findIndex((s) => s.url === source.url) === index)),
+  commits: z
+    .array(z.string().trim().toLowerCase().refine(isValidCommit, "Commit : un SHA de 7 à 40 caractères est attendu."))
+    .max(CHANGELOG_LINK_LIMITS.commits)
+    .default([])
+    .transform(unique),
+  files: z
+    .array(
+      z
+        .string()
+        .trim()
+        .refine(isValidFilePath, "Fichier : un chemin depuis la racine du dépôt est attendu, ex. src/lib/planner/compute.ts."),
+    )
+    .max(CHANGELOG_LINK_LIMITS.files)
+    .default([])
+    .transform(unique),
 });
 
 const baseFields = {
@@ -37,6 +74,7 @@ const baseFields = {
     // n'être lisible nulle part.
     .refine((value) => Boolean(value[defaultLocale]), `La langue « ${defaultLocale} » est obligatoire.`),
   hidden: z.boolean().optional(),
+  links: links.optional(),
 };
 
 const createSchema = z.object(baseFields);
@@ -47,6 +85,7 @@ const updateSchema = z.object({
   type: baseFields.type.optional(),
   translations: baseFields.translations.optional(),
   hidden: baseFields.hidden,
+  links: baseFields.links,
 });
 const deleteSchema = z.object({ id: z.string().uuid() });
 

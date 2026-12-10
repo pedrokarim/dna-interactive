@@ -1,11 +1,99 @@
 "use client";
 
 import { toIntlLocale } from "@/lib/intl-locale";
-import { useMemo } from "react";
+import { Fragment, useMemo, type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { DnaPanel } from "@/components/dna/Panel";
 import { typeConfig } from "@/lib/changelogConfig";
 import type { ChangelogPublicEntry } from "@/lib/changelog/types";
+import {
+  commitUrl,
+  fileUrl,
+  hasChangelogLinks,
+  shortSha,
+  sourceLabel,
+  type ChangelogLinks,
+} from "@/lib/changelog/links";
+
+const LINK_CLASS = "text-gold underline-offset-2 transition-colors hover:text-gold-bright hover:underline";
+
+/**
+ * Bas d'entrée : les sources de ce qu'elle dit du jeu, puis les commits et les
+ * fichiers du dépôt public. Les fichiers pointent sur le premier commit de la
+ * liste, pour rester lisibles même déplacés depuis.
+ */
+function ChangelogEntryLinks({ links }: { links: ChangelogLinks }) {
+  const t = useTranslations("changelog.links");
+  const rows: { key: string; label: string; content: ReactNode }[] = [];
+
+  if (links.sources.length > 0) {
+    rows.push({
+      key: "sources",
+      label: t("sources"),
+      content: links.sources.map((source) => (
+        <a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>
+          {sourceLabel(source)}
+        </a>
+      )),
+    });
+  }
+  if (links.commits.length > 0) {
+    rows.push({
+      key: "commits",
+      label: t("commits"),
+      content: links.commits.map((sha) => (
+        <a
+          key={sha}
+          href={commitUrl(sha)}
+          target="_blank"
+          rel="noopener noreferrer"
+          title={sha}
+          className={`font-mono text-[0.76rem] ${LINK_CLASS}`}
+        >
+          {shortSha(sha)}
+        </a>
+      )),
+    });
+  }
+  if (links.files.length > 0) {
+    rows.push({
+      key: "files",
+      label: t("files"),
+      content: links.files.map((path) => (
+        <a
+          key={path}
+          href={fileUrl(path, links.commits[0])}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`font-mono text-[0.74rem] [overflow-wrap:anywhere] ${LINK_CLASS}`}
+        >
+          {/* Coupure de préférence après un « / » sur mobile, plutôt qu'au milieu d'un nom. */}
+          {path.split("/").map((part, index, parts) => (
+            <Fragment key={index}>
+              {part}
+              {index < parts.length - 1 ? (
+                <>
+                  /<wbr />
+                </>
+              ) : null}
+            </Fragment>
+          ))}
+        </a>
+      )),
+    });
+  }
+
+  return (
+    <dl className="mt-5 grid gap-x-4 gap-y-2 border-t border-white/10 pt-4 text-[0.84rem] sm:ml-16 sm:grid-cols-[auto_minmax(0,1fr)]">
+      {rows.map((row) => (
+        <div key={row.key} className="contents">
+          <dt className="pt-0.5 font-caps text-[0.6rem] uppercase tracking-[0.16em] text-muted">{row.label}</dt>
+          <dd className="flex min-w-0 flex-wrap gap-x-3 gap-y-1">{row.content}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
 
 /**
  * Rend les passages `**en gras**` d'une entrée.
@@ -87,6 +175,8 @@ export function ChangelogEntryCard({ entry }: { entry: ChangelogPublicEntry }) {
           ))}
         </div>
       ) : null}
+
+      {hasChangelogLinks(entry.links) ? <ChangelogEntryLinks links={entry.links} /> : null}
     </DnaPanel>
     </section>
   );

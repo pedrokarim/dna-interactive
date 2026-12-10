@@ -28,7 +28,7 @@ const copy = {
 export function Announcement({ title, body, ctaUrl, preferencesUrl, locale = "en" }: Props) {
   const t = copy[locale];
   return (
-    <EmailLayout preview={title} locale={locale}>
+    <EmailLayout preview={title} locale={locale} reason="subscription">
       <EmailHeading>{title}</EmailHeading>
       {body
         ? body

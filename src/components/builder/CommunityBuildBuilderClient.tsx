@@ -59,6 +59,7 @@ import { hasCalamityPotentialTree, pickPotentialNode } from "@/lib/items/calamit
 import { suggestProficienciesFor } from "@/lib/characters/weapon-proficiency";
 import { X_BUTTON_CLASS, XIcon } from "@/components/icons/BrandIcons";
 import { toIntlLocale } from "@/lib/intl-locale";
+import { useLeaveSite } from "@/components/site/LeaveSiteGuard";
 
 const STAT_IDS = ["ATK", "CritRate", "CritDmg", "SkillDmg", "ElementDmg", "HP", "DEF"] as const;
 
@@ -230,6 +231,7 @@ export function CommunityBuildBuilderClient({
   const searchParams = useSearchParams();
   const t = useTranslations("builder");
   const tGame = useTranslations("gameCode");
+  const confirmLeave = useLeaveSite();
   const locale = useLocale();
   // Libellés de Traits tirés des données du jeu, dans la langue de la page.
   const gameLang = toGameDataLangCode(toLocale(locale));
@@ -884,7 +886,8 @@ export function CommunityBuildBuilderClient({
     }
   }
 
-  function openShare(href: string, method: "x" | "facebook" | "reddit") {
+  async function openShare(href: string, method: "x" | "facebook" | "reddit") {
+    if (!(await confirmLeave(href))) return;
     // Avec `noopener`, window.open peut renvoyer null même si la fenêtre
     // s'ouvre : on ne peut pas distinguer un partage d'un popup bloqué.
     window.open(href, "_blank", "noopener,noreferrer");
@@ -894,7 +897,7 @@ export function CommunityBuildBuilderClient({
   function shareToX() {
     const url = shareUrlValue();
     if (url) {
-      openShare(
+      void openShare(
         `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareMessage())}&url=${encodeURIComponent(url)}`,
         "x",
       );
@@ -903,13 +906,13 @@ export function CommunityBuildBuilderClient({
 
   function shareToFacebook() {
     const url = shareUrlValue();
-    if (url) openShare(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, "facebook");
+    if (url) void openShare(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, "facebook");
   }
 
   function shareToReddit() {
     const url = shareUrlValue();
     if (url) {
-      openShare(
+      void openShare(
         `https://www.reddit.com/submit?url=${encodeURIComponent(url)}&title=${encodeURIComponent(shareMessage())}`,
         "reddit",
       );

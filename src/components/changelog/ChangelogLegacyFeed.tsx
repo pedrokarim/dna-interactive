@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { changelogData } from "@/lib/changelogData";
 import { ChangelogEntryCard } from "./ChangelogEntryCard";
 import type { ChangelogPublicEntry } from "@/lib/changelog/types";
+import { EMPTY_CHANGELOG_LINKS } from "@/lib/changelog/links";
 
 /**
  * Repli : le journal d'avant le passage en base, lu dans les fichiers de messages.
@@ -23,6 +24,7 @@ export function ChangelogLegacyFeed() {
     title: tEntries(`${entry.key}.title`),
     description: tEntries(`${entry.key}.description`),
     items: tEntries.raw(`${entry.key}.items`) as string[],
+    links: EMPTY_CHANGELOG_LINKS,
     locale,
   }));
 

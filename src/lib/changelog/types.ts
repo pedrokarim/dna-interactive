@@ -1,5 +1,7 @@
 /** Types partagés du changelog. Aucun accès base ici : le client les importe aussi. */
 
+import type { ChangelogLinks } from "./links";
+
 export const CHANGELOG_TYPES = ["feature", "update", "fix", "enhancement", "security"] as const;
 export type ChangelogType = (typeof CHANGELOG_TYPES)[number];
 
@@ -12,6 +14,7 @@ export type ChangelogPublicEntry = {
   title: string;
   description: string;
   items: string[];
+  links: ChangelogLinks;
   /** Langue vraiment servie, pour signaler un repli. */
   locale: string;
 };

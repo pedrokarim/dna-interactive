@@ -6,6 +6,12 @@ import { Eye, EyeOff, Loader2, Pencil, Plus, ScrollText, Trash2, X } from "lucid
 import { cn, useConfirm } from "@/components/dna";
 import { CHANGELOG_TYPES, isValidVersion, type ChangelogType } from "@/lib/changelog/types";
 import {
+  formatSourceLine,
+  normalizeChangelogLinks,
+  parseSourceLine,
+  type ChangelogLinks,
+} from "@/lib/changelog/links";
+import {
   FIELD_WIDTH,
   FORM_MAX_WIDTH,
   AdminActions,
@@ -35,6 +41,7 @@ type Entry = {
   type: ChangelogType;
   translations: Record<string, Translation>;
   hidden: boolean;
+  links?: Partial<ChangelogLinks>;
   updatedAt: string;
 };
 
@@ -55,6 +62,10 @@ type Draft = {
   type: ChangelogType;
   hidden: boolean;
   translations: Record<string, Translation>;
+  /** Liens saisis tels quels, une valeur par ligne ; découpés à l'enregistrement. */
+  sources: string;
+  commits: string;
+  files: string;
 };
 
 function emptyDraft(defaultLocale: string): Draft {
@@ -64,8 +75,17 @@ function emptyDraft(defaultLocale: string): Draft {
     type: "feature",
     hidden: false,
     translations: { [defaultLocale]: { ...EMPTY_TRANSLATION } },
+    sources: "",
+    commits: "",
+    files: "",
   };
 }
+
+const lines = (value: string) =>
+  value
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
 
 function formatDate(iso: string): string {
   const d = new Date(iso);
@@ -130,6 +150,14 @@ export function ChangelogAdminClient() {
       type: entry.type,
       hidden: entry.hidden,
       translations: JSON.parse(JSON.stringify(entry.translations)) as Record<string, Translation>,
+      ...(() => {
+        const links = normalizeChangelogLinks(entry.links);
+        return {
+          sources: links.sources.map(formatSourceLine).join("\n"),
+          commits: links.commits.join("\n"),
+          files: links.files.join("\n"),
+        };
+      })(),
     });
     setTab(entry.translations[defaultLocale] ? defaultLocale : Object.keys(entry.translations)[0] ?? defaultLocale);
   };
@@ -179,6 +207,11 @@ export function ChangelogAdminClient() {
       type: draft.type,
       hidden: draft.hidden,
       translations,
+      links: {
+        sources: lines(draft.sources).map(parseSourceLine),
+        commits: lines(draft.commits),
+        files: lines(draft.files),
+      },
     };
     const response = await fetch("/api/admin/changelog", {
       method: draft.id ? "PATCH" : "POST",
@@ -361,6 +394,58 @@ export function ChangelogAdminClient() {
               <p className="mt-1 font-sans text-[0.7rem] text-muted-2">
                 Une ligne par point. Les emoji sont libres, et <code className="font-mono">**gras**</code> est
                 interprété.
+              </p>
+            </div>
+
+            {/* Liens communs à toutes les langues. */}
+            <div className="sm:col-span-3">
+              <label className={adminLabelClass} htmlFor="cl-sources">
+                Sources officielles, une par ligne
+              </label>
+              <textarea
+                id="cl-sources"
+                rows={3}
+                className={cn(adminInputClass, FIELD_WIDTH.text, "resize-y font-mono text-[0.76rem]")}
+                value={draft.sources}
+                onChange={(e) => setDraft((d) => (d ? { ...d, sources: e.target.value } : d))}
+                placeholder={"https://store.steampowered.com/news/app/3950020/view/… | Notes de la 1.8"}
+              />
+              <p className="mt-1 font-sans text-[0.7rem] text-muted-2">
+                Ce qui appuie ce que l&apos;entrée dit du jeu : notes de mise à jour, post officiel. Libellé facultatif
+                après <code className="font-mono">|</code>, sinon le domaine s&apos;affiche.
+              </p>
+            </div>
+
+            <div>
+              <label className={adminLabelClass} htmlFor="cl-commits">
+                Commits, un par ligne
+              </label>
+              <textarea
+                id="cl-commits"
+                rows={4}
+                className={cn(adminInputClass, FIELD_WIDTH.short, "w-full resize-y font-mono text-[0.76rem]")}
+                value={draft.commits}
+                onChange={(e) => setDraft((d) => (d ? { ...d, commits: e.target.value } : d))}
+                placeholder={"437b2e0\nce55bc3"}
+              />
+              <p className="mt-1 font-sans text-[0.7rem] text-muted-2">Le plus récent en premier.</p>
+            </div>
+
+            <div className="sm:col-span-2">
+              <label className={adminLabelClass} htmlFor="cl-files">
+                Fichiers du dépôt, un par ligne
+              </label>
+              <textarea
+                id="cl-files"
+                rows={4}
+                className={cn(adminInputClass, FIELD_WIDTH.text, "resize-y font-mono text-[0.76rem]")}
+                value={draft.files}
+                onChange={(e) => setDraft((d) => (d ? { ...d, files: e.target.value } : d))}
+                placeholder={"src/lib/planner/compute.ts"}
+              />
+              <p className="mt-1 font-sans text-[0.7rem] text-muted-2">
+                Chemins depuis la racine du dépôt. Les liens montrent chaque fichier tel qu&apos;il était au premier
+                commit de la liste.
               </p>
             </div>
 

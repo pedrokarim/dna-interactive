@@ -533,7 +533,12 @@
     "versionPickerTitle": "버전으로 이동",
     "versionPickerClose": "버전 목록 닫기",
     "backToTop": "맨 위로",
-    "backToLatest": "최신 버전으로 돌아가기"
+    "backToLatest": "최신 버전으로 돌아가기",
+    "links": {
+      "sources": "출처",
+      "commits": "커밋",
+      "files": "파일"
+    }
   },
   "otherProjects": {
     "title": "다른 프로젝트",
@@ -2947,5 +2952,11 @@
     "usageTitle": "사용하는 염료",
     "usageEmpty": "염색된 부위가 없습니다.",
     "zonesCount": "{count, plural, other {#개 부위}}"
+  },
+  "leaveSite": {
+    "title": "DNA Interactive를 떠나려고 합니다",
+    "message": "이 링크는 외부 사이트 {host}(으)로 이동합니다. 해당 사이트의 내용은 DNA Interactive가 관리하지 않습니다.",
+    "confirm": "계속",
+    "cancel": "머무르기"
   }
 }
